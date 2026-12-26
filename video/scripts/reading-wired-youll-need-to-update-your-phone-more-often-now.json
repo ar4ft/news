@@ -1,0 +1,21 @@
+{
+  "hook": "Your phone will nag you to update more",
+  "hookText": "Your phone will nag you to update more",
+  "beats": [
+    {
+      "say": "AI tools are accelerating the discovery of software flaws, so Apple and Google are changing how updates work.",
+      "visual": 0,
+      "stat": "798",
+      "statLabel": "iOS vulnerabilities in 2026"
+    },
+    {
+      "say": "Apple addressed 798 iOS vulnerabilities in 2026, compared with 356 in 2025, and now releases security-only patches when required.",
+      "visual": 1
+    },
+    {
+      "say": "Google's Android fixes rose too, to 755 in 2026, and Chrome moved from a four-week to a two-week release schedule. The December iPhone security upgrade alone included over 130 fixes, a sign of how fast flaws are now being found.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

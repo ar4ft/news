@@ -1,0 +1,19 @@
+{
+  "hook": "This font runs Lua programs",
+  "hookText": "This font runs Lua programs",
+  "beats": [
+    {
+      "say": "Moonotype is a font. Type a line of Lua in it, and the font draws the output underneath.",
+      "visual": 0
+    },
+    {
+      "say": "The interpreter is made of glyph substitution rules, the kind that normally turn fi into a ligature.",
+      "visual": 1
+    },
+    {
+      "say": "It runs while the browser lays out the text, and the page itself has no JavaScript. Every program on the page is plain text, and clicking one lets you change it and watch the output update.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

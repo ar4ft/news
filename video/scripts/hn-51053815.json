@@ -1,0 +1,19 @@
+{
+  "hook": "Your location, from network delay alone",
+  "hookText": "Your location, from network delay alone",
+  "beats": [
+    {
+      "say": "Roughly Here finds roughly where you are from ping times and the speed of light in fiber.",
+      "visual": 0
+    },
+    {
+      "say": "It times public servers around the world and applies that speed limit to estimate your position.",
+      "visual": 1
+    },
+    {
+      "say": "There is no GPS and no IP lookup involved, just network delay and an interactive globe. The result is approximate by design, which is exactly why the project calls itself Roughly Here.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "One file declares every app you want",
+  "hookText": "One file declares every app you want",
+  "beats": [
+    {
+      "say": "Nami is a declarative package manager for Linux and macOS, written in Rust, pitched as a simpler, faster alternative to Nix.",
+      "visual": 0,
+      "stat": "153,230",
+      "statLabel": "packages in nixpkgs"
+    },
+    {
+      "say": "List the apps you want in one file, and it installs them from nixpkgs, Flathub, Homebrew, the AUR and more, in any version.",
+      "visual": 1
+    },
+    {
+      "say": "It saves what you install in one file, and every change can be undone, restoring your configuration and lock file.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

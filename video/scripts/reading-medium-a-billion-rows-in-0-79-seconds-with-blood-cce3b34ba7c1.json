@@ -1,0 +1,21 @@
+{
+  "hook": "A billion rows in 0.79 seconds",
+  "hookText": "A billion rows in 0.79 seconds",
+  "beats": [
+    {
+      "say": "With the file already in the Linux page cache, this Blood program processed a billion rows in 0.788 seconds.",
+      "visual": 0,
+      "stat": "0.788s",
+      "statLabel": "for a billion rows"
+    },
+    {
+      "say": "Eight workers each ran three cursors, so the CPU always knew where two more records began while a load completed.",
+      "visual": 1
+    },
+    {
+      "say": "SIMD scans compared 32 bytes at once to find semicolons and newlines, beating the next fastest entry by 11.4 percent. Starting cold from disk, the same program took a median of 2.082 seconds, which the author reports just as honestly.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

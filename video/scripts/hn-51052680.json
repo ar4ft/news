@@ -1,0 +1,21 @@
+{
+  "hook": "Bazel is moving from Java to Rust",
+  "hookText": "Bazel is moving from Java to Rust",
+  "beats": [
+    {
+      "say": "Project Skymetal is incrementally porting Bazel from Java to Rust.",
+      "visual": 0,
+      "stat": "20",
+      "statLabel": "years on Java and the JVM"
+    },
+    {
+      "say": "Java and the JVM have served Bazel well for twenty years, and recent JVM improvements still deliver solid gains.",
+      "visual": 1
+    },
+    {
+      "say": "But on large monorepos, the team says it is hitting limits, so the port proceeds piece by piece. The proposal is tracked as a public issue in the Bazel repository, open for discussion.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

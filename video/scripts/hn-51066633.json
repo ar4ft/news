@@ -1,0 +1,21 @@
+{
+  "hook": "Swift training 2.4 times faster than MLX",
+  "hookText": "Swift training 2.4 times faster than MLX",
+  "beats": [
+    {
+      "say": "WholeChip is a zero-dependency Swift Metal 4.1 FP8 training toolkit for Apple Silicon, claiming 2.09 to 2.40 times compiled Python MLX.",
+      "visual": 0,
+      "stat": "2.40x",
+      "statLabel": "faster than MLX"
+    },
+    {
+      "say": "In one trial it reached 34,251 tokens per second against 14,263 for MLX, on identical batches.",
+      "visual": 1
+    },
+    {
+      "say": "It also probes the Apple M6 Neural Engine and pipelines distillation between the Neural Engine and GPU. All 32 of its tests pass, and the toolkit is built from scratch for macOS on Apple Silicon.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

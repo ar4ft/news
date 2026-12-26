@@ -1,0 +1,19 @@
+{
+  "hook": "Happy Eyeballs version three reaches Firefox",
+  "hookText": "Happy Eyeballs version three reaches Firefox",
+  "beats": [
+    {
+      "say": "Happy Eyeballs version three is coming to Firefox, according to these IETF meeting slides.",
+      "visual": 0
+    },
+    {
+      "say": "The technique races connection attempts so a browser reaches a working address faster instead of waiting on a slow path.",
+      "visual": 1
+    },
+    {
+      "say": "For users, that means pages can start loading sooner when one network route stalls. The slides were prepared for the IETF meeting numbered 125, where the Firefox work was presented.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "72.9 million parameters, frontier reasoning claims",
+  "hookText": "72.9 million parameters, frontier reasoning claims",
+  "beats": [
+    {
+      "say": "Superintelligence 1 is a 72.9 million parameter reasoning language model trained on just 20 billion tokens.",
+      "visual": 0,
+      "stat": "72.9M",
+      "statLabel": "parameters"
+    },
+    {
+      "say": "Its makers claim it outperforms billion-parameter models up to 2,400 times larger across math and science reasoning.",
+      "visual": 1
+    },
+    {
+      "say": "Eight-try voting reaches 23.58 percent on GSM8K math reasoning and 7.20 percent on MATH-500. The claim is state of the art for the sub-100 million reasoning frontier, using far fewer training tokens than modern small models.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

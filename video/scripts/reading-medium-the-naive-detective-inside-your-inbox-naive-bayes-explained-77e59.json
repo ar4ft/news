@@ -1,0 +1,19 @@
+{
+  "hook": "The naive detective inside your inbox",
+  "hookText": "The naive detective inside your inbox",
+  "beats": [
+    {
+      "say": "Naive Bayes is the classic rule that helps catch junk mail, explained here as a detective inside your inbox.",
+      "visual": 0
+    },
+    {
+      "say": "It starts from a starting guess, then weighs suspicious words as evidence for or against spam.",
+      "visual": 1
+    },
+    {
+      "say": "One suspicious word at a time, a very old probability rule turns into a practical spam filter. The naive part is the simplifying assumption that each word contributes its evidence independently of the others.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

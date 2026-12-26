@@ -1,0 +1,21 @@
+{
+  "hook": "One container console, root on the host",
+  "hookText": "One container console, root on the host",
+  "beats": [
+    {
+      "say": "A Proxmox VE flaw let a user with access to one container console run commands as root on the host.",
+      "visual": 0,
+      "stat": "9.9",
+      "statLabel": "CVSS severity"
+    },
+    {
+      "say": "The bug was an integer overflow in spiceterm, the terminal emulator behind the SPICE console, triggered by an oversized screen size.",
+      "visual": 1
+    },
+    {
+      "say": "Proxmox fixed it on December 22 in spiceterm 3.4.3, one of five vulnerabilities patched together. The flaw carries a CVSS severity of 9.9, rated critical, and researchers reproduced the memory corruption to confirm the fix.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Random noise becomes an image, mathematically",
+  "hookText": "Random noise becomes an image, mathematically",
+  "beats": [
+    {
+      "say": "Diffusion models turn random noise into images, and this piece unpacks the mathematics behind that transformation.",
+      "visual": 0
+    },
+    {
+      "say": "It walks through the probability, statistics, and deep learning that power AI image generation.",
+      "visual": 1
+    },
+    {
+      "say": "Step by step, structure emerges from noise until a coherent picture appears. Understanding that math explains why these models can generate detailed, varied images from pure randomness, one denoising step at a time.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A touch screen for every room",
+  "hookText": "A touch screen for every room",
+  "beats": [
+    {
+      "say": "Tessera builds beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, from 2.8 to 10.1 inches.",
+      "visual": 0,
+      "stat": "25",
+      "statLabel": "tiles on a page"
+    },
+    {
+      "say": "It uses a drag-and-drop editor, with no YAML and no MQTT to configure.",
+      "visual": 1
+    },
+    {
+      "say": "On the ESP32-P4 it can show live cameras, music and Assist, with 25 tiles on a page. The project was formerly called ESP Screens, and existing screens stay exactly as they are after the rename.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

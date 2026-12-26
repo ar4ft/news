@@ -1,0 +1,21 @@
+{
+  "hook": "Just 56 neurons spot buffer overflows",
+  "hookText": "Just 56 neurons spot buffer overflows",
+  "beats": [
+    {
+      "say": "An investigation into Qwen3-32B found just 56 neurons drive buffer overflow detection in the model.",
+      "visual": 0,
+      "stat": "56",
+      "statLabel": "neurons"
+    },
+    {
+      "say": "The author set out to check how code security concepts are represented inside models, following the already clean debate.",
+      "visual": 1
+    },
+    {
+      "say": "It asks whether there is a neuron for each vulnerability, and the answer looks surprisingly concentrated. That concentration suggests security concepts may live in a small, identifiable part of a much larger network.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
