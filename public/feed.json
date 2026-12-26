@@ -75584,6 +75584,252 @@
       "url": "https://www.morningbrew.com/stories/in-memoriam-we-lost-a-world-without-rogue-ai",
       "createdAt": "2026-12-26T10:19:07Z",
       "updatedAt": "2026-12-26T10:19:07Z"
+    },
+    {
+      "id": "hn:51060641",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "description": "A simpler, faster alternative to the Nix package manager, presented as a leaner take on reproducible package management.",
+      "content": "A simpler, faster alternative to the Nix package manager, presented as a leaner take on reproducible package management.\n\n[Read the article](https://namios.dev/#)\n\n[HN discussion](https://news.ycombinator.com/item?id=51060641)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "kunnbb",
+      "url": "https://namios.dev/#",
+      "createdAt": "2026-12-26T13:08:10Z",
+      "updatedAt": "2026-12-26T13:08:10Z"
+    },
+    {
+      "id": "hn:51059526",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "description": "A Show HN project for touch screens for Home Assistant built with ESPHome and LVGL.",
+      "content": "A Show HN project for touch screens for Home Assistant built with ESPHome and LVGL.\n\n[Read the article](https://github.com/MaxGramser/homeassistant_espscreen)\n\n[HN discussion](https://news.ycombinator.com/item?id=51059526)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "tuct",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "createdAt": "2026-12-26T10:26:18Z",
+      "updatedAt": "2026-12-26T10:26:18Z"
+    },
+    {
+      "id": "hn:51062125",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "description": "Superintelligence 1 is presented as a 72.9M-parameter frontier reasoning language model claiming state-of-the-art results.",
+      "content": "Superintelligence 1 is presented as a 72.9M-parameter frontier reasoning language model claiming state-of-the-art results.\n\n[Read the article](https://github.com/CyberTofue/Superintelligence-1)\n\n[HN discussion](https://news.ycombinator.com/item?id=51062125)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "Bluestein",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "createdAt": "2026-12-26T15:29:30Z",
+      "updatedAt": "2026-12-26T15:29:30Z"
+    },
+    {
+      "id": "hn:51053815",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "description": "Roughly Here estimates where you are using network delay alone.",
+      "content": "Roughly Here estimates where you are using network delay alone.\n\n[Read the article](https://roughlyhere.com/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51053815)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "theanonymousone",
+      "url": "https://roughlyhere.com/",
+      "createdAt": "2026-12-25T20:55:43Z",
+      "updatedAt": "2026-12-25T20:55:43Z"
+    },
+    {
+      "id": "hn:51058181",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "description": "Slides on Happy Eyeballs v3 in Firefox, the connection-racing approach for reaching hosts faster.",
+      "content": "Slides on Happy Eyeballs v3 in Firefox, the connection-racing approach for reaching hosts faster.\n\n[Read the article](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)\n\n[HN discussion](https://news.ycombinator.com/item?id=51058181)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "doodlesdev",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "createdAt": "2026-12-26T06:49:32Z",
+      "updatedAt": "2026-12-26T06:49:32Z"
+    },
+    {
+      "id": "hn:51063954",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "description": "A Proxmox VE flaw lets container console users run commands as root on the host.",
+      "content": "A Proxmox VE flaw lets container console users run commands as root on the host.\n\n[Read the article](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)\n\n[HN discussion](https://news.ycombinator.com/item?id=51063954)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "acossta",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "createdAt": "2026-12-26T17:35:31Z",
+      "updatedAt": "2026-12-26T17:35:31Z"
+    },
+    {
+      "id": "hn:51052680",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "description": "Project Skymetal is incrementally porting Bazel from Java to Rust.",
+      "content": "Project Skymetal is incrementally porting Bazel from Java to Rust.\n\n[Read the article](https://github.com/bazelbuild/bazel/issues/32824)\n\n[HN discussion](https://news.ycombinator.com/item?id=51052680)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "ejboy",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "createdAt": "2026-12-25T19:02:26Z",
+      "updatedAt": "2026-12-25T19:02:26Z"
+    },
+    {
+      "id": "hn:51066798",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "description": "An investigation finds just 56 neurons drive buffer overflow detection in Qwen3-32B.",
+      "content": "An investigation finds just 56 neurons drive buffer overflow detection in Qwen3-32B.\n\n[Read the article](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)\n\n[HN discussion](https://news.ycombinator.com/item?id=51066798)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "dguard",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "createdAt": "2026-12-26T21:18:28Z",
+      "updatedAt": "2026-12-26T21:18:28Z"
+    },
+    {
+      "id": "hn:51058779",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Moonotype: A font that runs Lua",
+      "description": "Moonotype is a font that runs Lua.",
+      "content": "Moonotype is a font that runs Lua.\n\n[Read the article](https://moonotype.jross.dev/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51058779)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "namjh",
+      "url": "https://moonotype.jross.dev/",
+      "createdAt": "2026-12-26T08:22:22Z",
+      "updatedAt": "2026-12-26T08:22:22Z"
+    },
+    {
+      "id": "hn:51066633",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "description": "WholeChip is a Show HN Swift Metal 4.1 FP8 training project claiming 2.1–2.4× MLX performance, with M6 probes.",
+      "content": "WholeChip is a Show HN Swift Metal 4.1 FP8 training project claiming 2.1–2.4× MLX performance, with M6 probes.\n\n[Read the article](https://github.com/RavenscarAI/WholeChip)\n\n[HN discussion](https://news.ycombinator.com/item?id=51066633)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "barnabycarter",
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "createdAt": "2026-12-26T21:03:07Z",
+      "updatedAt": "2026-12-26T21:03:07Z"
+    },
+    {
+      "id": "reading:medium-a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "A billion rows in 0.79 seconds with Blood",
+      "description": "How three cursors, a 32-byte scan and a warm Linux page cache changed the cost of reading 15.42 GB — a billion rows in 0.79 seconds with Blood.",
+      "content": "How three cursors, a 32-byte scan and a warm Linux page cache changed the cost of reading 15.42 GB — a billion rows in 0.79 seconds with Blood.\n\n[Read the article](https://medium.com/@zviryatko/a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1?source=rss------programming-5)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Reading",
+      "author": "Oleksandr Davyskyba",
+      "url": "https://medium.com/@zviryatko/a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1?source=rss------programming-5",
+      "createdAt": "2026-12-26T22:07:20Z",
+      "updatedAt": "2026-12-26T22:07:20Z"
+    },
+    {
+      "id": "reading:medium-the-naive-detective-inside-your-inbox-naive-bayes-explained-77e591bb42dd",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The Naive Detective Inside Your Inbox: Naive Bayes Explained",
+      "description": "How one suspicious word, a starting guess and a very old rule — Naive Bayes — catch junk mail.",
+      "content": "How one suspicious word, a starting guess and a very old rule — Naive Bayes — catch junk mail.\n\n[Read the article](https://pub.towardsai.net/the-naive-detective-inside-your-inbox-naive-bayes-explained-77e591bb42dd?source=rss------machine_learning-5)",
+      "topics": [
+        "Machine Learning"
+      ],
+      "source": "Reading",
+      "author": "Sohaib Hasan",
+      "url": "https://pub.towardsai.net/the-naive-detective-inside-your-inbox-naive-bayes-explained-77e591bb42dd?source=rss------machine_learning-5",
+      "createdAt": "2026-12-26T21:31:01Z",
+      "updatedAt": "2026-12-26T21:31:01Z"
+    },
+    {
+      "id": "reading:medium-how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How AI Turns Random Noise Into Images: The Mathematics of Diffusion Models",
+      "description": "The probability, statistics, and deep learning behind AI image generation: the mathematics of diffusion models.",
+      "content": "The probability, statistics, and deep learning behind AI image generation: the mathematics of diffusion models.\n\n[Read the article](https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss------machine_learning-5)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Reading",
+      "author": "Anshika Sahu",
+      "url": "https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss------machine_learning-5",
+      "createdAt": "2026-12-26T21:31:01Z",
+      "updatedAt": "2026-12-26T21:31:01Z"
+    },
+    {
+      "id": "reading:wired-youll-need-to-update-your-phone-more-often-now",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "description": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates.",
+      "content": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates.\n\n[Read the article](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "author": "Kate O'Flaherty",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "createdAt": "2026-12-26T10:00:00Z",
+      "updatedAt": "2026-12-26T10:00:00Z"
     }
   ]
 }
