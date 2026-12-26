@@ -2,6 +2,252 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51052680",
+      "feedId": "hn:51052680",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1d5f75e3be89e8ae6a5af60c36ad8139c92ce33d/hn-51052680.mp4",
+      "poster": "media/videos/hn-51052680.jpg",
+      "captions": "media/videos/hn-51052680.vtt",
+      "duration": 29.85,
+      "transcript": "Bazel is moving from Java to Rust Project Skymetal is incrementally porting Bazel from Java to Rust. Java and the JVM have served Bazel well for twenty years, and recent JVM improvements still deliver solid gains. But on large monorepos, the team says it is hitting limits, so the port proceeds piece by piece. The proposal is tracked as a public issue in the Bazel repository, open for discussion. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:09:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51053815",
+      "feedId": "hn:51053815",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://roughlyhere.com/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@62e4ee72951c71fc9640cf88a533de8e0339cb60/hn-51053815.mp4",
+      "poster": "media/videos/hn-51053815.jpg",
+      "captions": "media/videos/hn-51053815.vtt",
+      "duration": 28.72,
+      "transcript": "Your location, from network delay alone Roughly Here finds roughly where you are from ping times and the speed of light in fiber. It times public servers around the world and applies that speed limit to estimate your position. There is no GPS and no IP lookup involved, just network delay and an interactive globe. The result is approximate by design, which is exactly why the project calls itself Roughly Here. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:09:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51058181",
+      "feedId": "hn:51058181",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@650ce8a620e4c7a28e910563ded40a2cd23ea5d2/hn-51058181.mp4",
+      "poster": "media/videos/hn-51058181.jpg",
+      "captions": "media/videos/hn-51058181.vtt",
+      "duration": 31.05,
+      "transcript": "Happy Eyeballs version three reaches Firefox Happy Eyeballs version three is coming to Firefox, according to these IETF meeting slides. The technique races connection attempts so a browser reaches a working address faster instead of waiting on a slow path. For users, that means pages can start loading sooner when one network route stalls. The slides were prepared for the IETF meeting numbered 125, where the Firefox work was presented. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:09:03Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51058779",
+      "feedId": "hn:51058779",
+      "title": "Moonotype: A font that runs Lua",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://moonotype.jross.dev/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ff818bf91d7458db3c65c5aeaf584baf0c307596/hn-51058779.mp4",
+      "poster": "media/videos/hn-51058779.jpg",
+      "captions": "media/videos/hn-51058779.vtt",
+      "duration": 28.94,
+      "transcript": "This font runs Lua programs Moonotype is a font. Type a line of Lua in it, and the font draws the output underneath. The interpreter is made of glyph substitution rules, the kind that normally turn fi into a ligature. It runs while the browser lays out the text, and the page itself has no JavaScript. Every program on the page is plain text, and clicking one lets you change it and watch the output update. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:08:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-youll-need-to-update-your-phone-more-often-now",
+      "feedId": "reading:wired-youll-need-to-update-your-phone-more-often-now",
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ca9418e23ff6dfb249d19a2ec005ac9b1a2eb5eb/reading-wired-youll-need-to-update-your-phone-more-often-now.mp4",
+      "poster": "media/videos/reading-wired-youll-need-to-update-your-phone-more-often-now.jpg",
+      "captions": "media/videos/reading-wired-youll-need-to-update-your-phone-more-often-now.vtt",
+      "duration": 42.57,
+      "transcript": "Your phone will nag you to update more AI tools are accelerating the discovery of software flaws, so Apple and Google are changing how updates work. Apple addressed 798 iOS vulnerabilities in 2026, compared with 356 in 2025, and now releases security-only patches when required. Google's Android fixes rose too, to 755 in 2026, and Chrome moved from a four-week to a two-week release schedule. The December iPhone security upgrade alone included over 130 fixes, a sign of how fast flaws are now being found. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:08:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51059526",
+      "feedId": "hn:51059526",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f4138e4d31498e998415528dd11f996193e49ed1/hn-51059526.mp4",
+      "poster": "media/videos/hn-51059526.jpg",
+      "captions": "media/videos/hn-51059526.vtt",
+      "duration": 34.22,
+      "transcript": "A touch screen for every room Tessera builds beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, from 2.8 to 10.1 inches. It uses a drag-and-drop editor, with no YAML and no MQTT to configure. On the ESP32-P4 it can show live cameras, music and Assist, with 25 tiles on a page. The project was formerly called ESP Screens, and existing screens stay exactly as they are after the rename. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:07:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51060641",
+      "feedId": "hn:51060641",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://namios.dev/#",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@afa3d98f88d6db54604474c4a50ec403ee47bc86/hn-51060641.mp4",
+      "poster": "media/videos/hn-51060641.jpg",
+      "captions": "media/videos/hn-51060641.vtt",
+      "duration": 30.81,
+      "transcript": "One file declares every app you want Nami is a declarative package manager for Linux and macOS, written in Rust, pitched as a simpler, faster alternative to Nix. List the apps you want in one file, and it installs them from nixpkgs, Flathub, Homebrew, the AUR and more, in any version. It saves what you install in one file, and every change can be undone, restoring your configuration and lock file. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:07:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51062125",
+      "feedId": "hn:51062125",
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@03fefbe8e61d146e58040795947e778e1ff1083c/hn-51062125.mp4",
+      "poster": "media/videos/hn-51062125.jpg",
+      "captions": "media/videos/hn-51062125.vtt",
+      "duration": 40.31,
+      "transcript": "72.9 million parameters, frontier reasoning claims Superintelligence 1 is a 72.9 million parameter reasoning language model trained on just 20 billion tokens. Its makers claim it outperforms billion-parameter models up to 2,400 times larger across math and science reasoning. Eight-try voting reaches 23.58 percent on GSM8K math reasoning and 7.20 percent on MATH-500. The claim is state of the art for the sub-100 million reasoning frontier, using far fewer training tokens than modern small models. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:06:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51063954",
+      "feedId": "hn:51063954",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a6dc51f023902b2683adadd6444e028c507a4e8a/hn-51063954.mp4",
+      "poster": "media/videos/hn-51063954.jpg",
+      "captions": "media/videos/hn-51063954.vtt",
+      "duration": 37.75,
+      "transcript": "One container console, root on the host A Proxmox VE flaw let a user with access to one container console run commands as root on the host. The bug was an integer overflow in spiceterm, the terminal emulator behind the SPICE console, triggered by an oversized screen size. Proxmox fixed it on December 22 in spiceterm 3.4.3, one of five vulnerabilities patched together. The flaw carries a CVSS severity of 9.9, rated critical, and researchers reproduced the memory corruption to confirm the fix. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:06:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51066633",
+      "feedId": "hn:51066633",
+      "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/RavenscarAI/WholeChip",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c18cd342b8876ffe465c34c4e97b7a0a6c35df8e/hn-51066633.mp4",
+      "poster": "media/videos/hn-51066633.jpg",
+      "captions": "media/videos/hn-51066633.vtt",
+      "duration": 41.9,
+      "transcript": "Swift training 2.4 times faster than MLX WholeChip is a zero-dependency Swift Metal 4.1 FP8 training toolkit for Apple Silicon, claiming 2.09 to 2.40 times compiled Python MLX. In one trial it reached 34,251 tokens per second against 14,263 for MLX, on identical batches. It also probes the Apple M6 Neural Engine and pipelines distillation between the Neural Engine and GPU. All 32 of its tests pass, and the toolkit is built from scratch for macOS on Apple Silicon. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:05:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51066798",
+      "feedId": "hn:51066798",
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7c220d2eb1d4091272f8c9425d5c43ee3f1aa4c8/hn-51066798.mp4",
+      "poster": "media/videos/hn-51066798.jpg",
+      "captions": "media/videos/hn-51066798.vtt",
+      "duration": 34.0,
+      "transcript": "Just 56 neurons spot buffer overflows An investigation into Qwen3-32B found just 56 neurons drive buffer overflow detection in the model. The author set out to check how code security concepts are represented inside models, following the already clean debate. It asks whether there is a neuron for each vulnerability, and the answer looks surprisingly concentrated. That concentration suggests security concepts may live in a small, identifiable part of a much larger network. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:05:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-how-ai-turns-random-noise-into-images-the-mathematics-of-diffusio",
+      "feedId": "reading:medium-how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083",
+      "title": "How AI Turns Random Noise Into Images: The Mathematics of Diffusion Models",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@39e3a3150035432671c02f1f31d65580a7bf6c9c/reading-medium-how-ai-turns-random-noise-into-images-the-mathematics-of-diffusio.mp4",
+      "poster": "media/videos/reading-medium-how-ai-turns-random-noise-into-images-the-mathematics-of-diffusio.jpg",
+      "captions": "media/videos/reading-medium-how-ai-turns-random-noise-into-images-the-mathematics-of-diffusio.vtt",
+      "duration": 34.72,
+      "transcript": "Random noise becomes an image, mathematically Diffusion models turn random noise into images, and this piece unpacks the mathematics behind that transformation. It walks through the probability, statistics, and deep learning that power AI image generation. Step by step, structure emerges from noise until a coherent picture appears. Understanding that math explains why these models can generate detailed, varied images from pure randomness, one denoising step at a time. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:04:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-the-naive-detective-inside-your-inbox-naive-bayes-explained-77e59",
+      "feedId": "reading:medium-the-naive-detective-inside-your-inbox-naive-bayes-explained-77e591bb42dd",
+      "title": "The Naive Detective Inside Your Inbox: Naive Bayes Explained",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://pub.towardsai.net/the-naive-detective-inside-your-inbox-naive-bayes-explained-77e591bb42dd?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1aa23bb4e1d14292c0e82584c389002ab9c95eff/reading-medium-the-naive-detective-inside-your-inbox-naive-bayes-explained-77e59.mp4",
+      "poster": "media/videos/reading-medium-the-naive-detective-inside-your-inbox-naive-bayes-explained-77e59.jpg",
+      "captions": "media/videos/reading-medium-the-naive-detective-inside-your-inbox-naive-bayes-explained-77e59.vtt",
+      "duration": 31.82,
+      "transcript": "The naive detective inside your inbox Naive Bayes is the classic rule that helps catch junk mail, explained here as a detective inside your inbox. It starts from a starting guess, then weighs suspicious words as evidence for or against spam. One suspicious word at a time, a very old probability rule turns into a practical spam filter. The naive part is the simplifying assumption that each word contributes its evidence independently of the others. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:04:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1",
+      "feedId": "reading:medium-a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1",
+      "title": "A billion rows in 0.79 seconds with Blood",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@zviryatko/a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c6148f0efa0e37926b931f40397b459de313a5f5/reading-medium-a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1.mp4",
+      "poster": "media/videos/reading-medium-a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1.jpg",
+      "captions": "media/videos/reading-medium-a-billion-rows-in-0-79-seconds-with-blood-cce3b34ba7c1.vtt",
+      "duration": 38.75,
+      "transcript": "A billion rows in 0.79 seconds With the file already in the Linux page cache, this Blood program processed a billion rows in 0.788 seconds. Eight workers each ran three cursors, so the CPU always knew where two more records began while a load completed. SIMD scans compared 32 bytes at once to find semicolons and newlines, beating the next fastest entry by 11.4 percent. Starting cold from disk, the same program took a median of 2.082 seconds, which the author reports just as honestly. Full story on the dashboard.",
+      "createdAt": "2026-12-26T23:03:48Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-morningbrew-in-memoriam-we-lost-a-world-without-rogue-ai",
       "feedId": "reading:morningbrew-in-memoriam-we-lost-a-world-without-rogue-ai",
       "title": "In Memoriam: We lost a world without rogue AI",

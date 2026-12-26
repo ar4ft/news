@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.977
+Just 56 neurons
+
+00:00:01.789 --> 00:00:03.309
+spot buffer overflows
+
+00:00:03.846 --> 00:00:05.225
+An investigation into
+
+00:00:05.037 --> 00:00:07.572
+Qwen3-32B found just
+
+00:00:07.384 --> 00:00:08.928
+56 neurons drive
+
+00:00:08.740 --> 00:00:10.213
+buffer overflow detection
+
+00:00:10.025 --> 00:00:10.791
+in the model
+
+00:00:11.326 --> 00:00:12.234
+The author set
+
+00:00:12.045 --> 00:00:12.717
+out to check
+
+00:00:12.529 --> 00:00:13.660
+how code security
+
+00:00:13.472 --> 00:00:14.946
+concepts are represented
+
+00:00:14.758 --> 00:00:15.818
+inside models
+
+00:00:15.984 --> 00:00:17.139
+following the already
+
+00:00:16.951 --> 00:00:17.847
+clean debate
+
+00:00:18.374 --> 00:00:19.364
+It asks whether
+
+00:00:19.176 --> 00:00:19.718
+there is a
+
+00:00:19.530 --> 00:00:20.602
+neuron for each
+
+00:00:20.414 --> 00:00:21.392
+vulnerability
+
+00:00:21.487 --> 00:00:22.312
+and the answer
+
+00:00:22.124 --> 00:00:23.303
+looks surprisingly
+
+00:00:23.115 --> 00:00:24.128
+concentrated
+
+00:00:24.267 --> 00:00:25.482
+That concentration
+
+00:00:25.293 --> 00:00:26.967
+suggests security concepts
+
+00:00:26.803 --> 00:00:27.486
+may live in
+
+00:00:27.298 --> 00:00:28.029
+a small
+
+00:00:28.218 --> 00:00:29.467
+identifiable part of
+
+00:00:29.279 --> 00:00:30.175
+a much larger
+
+00:00:29.987 --> 00:00:30.717
+network
+
+00:00:31.254 --> 00:00:32.268
+Full story on
+
+00:00:32.079 --> 00:00:32.975
+the dashboard

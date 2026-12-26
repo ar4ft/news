@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.552
+The naive detective
+
+00:00:01.364 --> 00:00:02.673
+inside your inbox
+
+00:00:03.198 --> 00:00:04.377
+Naive Bayes is
+
+00:00:04.189 --> 00:00:05.285
+the classic rule
+
+00:00:05.097 --> 00:00:06.110
+that helps catch
+
+00:00:05.922 --> 00:00:06.771
+junk mail
+
+00:00:06.877 --> 00:00:07.985
+explained here as
+
+00:00:07.797 --> 00:00:08.988
+a detective inside
+
+00:00:08.799 --> 00:00:09.707
+your inbox
+
+00:00:10.246 --> 00:00:11.118
+It starts from
+
+00:00:10.930 --> 00:00:12.026
+a starting guess
+
+00:00:12.097 --> 00:00:13.359
+then weighs suspicious
+
+00:00:13.171 --> 00:00:14.538
+words as evidence
+
+00:00:14.350 --> 00:00:15.363
+for or against
+
+00:00:15.175 --> 00:00:15.847
+spam
+
+00:00:16.382 --> 00:00:17.667
+One suspicious word
+
+00:00:17.479 --> 00:00:18.257
+at a time
+
+00:00:18.481 --> 00:00:19.341
+a very old
+
+00:00:19.153 --> 00:00:20.532
+probability rule turns
+
+00:00:20.344 --> 00:00:21.382
+into a practical
+
+00:00:21.193 --> 00:00:22.231
+spam filter
+
+00:00:22.370 --> 00:00:23.407
+The naive part
+
+00:00:23.313 --> 00:00:24.421
+is the simplifying
+
+00:00:24.233 --> 00:00:25.600
+assumption that each
+
+00:00:25.412 --> 00:00:26.721
+word contributes its
+
+00:00:26.615 --> 00:00:27.876
+evidence independently
+
+00:00:27.688 --> 00:00:28.548
+of the others
+
+00:00:29.070 --> 00:00:30.084
+Full story on
+
+00:00:29.895 --> 00:00:30.791
+the dashboard

@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.753
+Happy Eyeballs version
+
+00:00:01.565 --> 00:00:03.191
+three reaches Firefox
+
+00:00:03.726 --> 00:00:05.046
+Happy Eyeballs version
+
+00:00:04.858 --> 00:00:05.907
+three is coming
+
+00:00:05.719 --> 00:00:07.251
+to Firefox according
+
+00:00:07.063 --> 00:00:08.230
+to these IETF
+
+00:00:08.042 --> 00:00:09.126
+meeting slides
+
+00:00:09.646 --> 00:00:10.719
+The technique races
+
+00:00:10.530 --> 00:00:11.532
+connection attempts
+
+00:00:11.380 --> 00:00:12.334
+so a browser
+
+00:00:12.146 --> 00:00:13.113
+reaches a working
+
+00:00:12.924 --> 00:00:14.445
+address faster instead
+
+00:00:14.257 --> 00:00:15.023
+of waiting on
+
+00:00:14.835 --> 00:00:15.754
+a slow path
+
+00:00:16.286 --> 00:00:17.146
+For users
+
+00:00:17.253 --> 00:00:18.491
+that means pages
+
+00:00:18.302 --> 00:00:19.269
+can start loading
+
+00:00:19.081 --> 00:00:20.153
+sooner when one
+
+00:00:19.965 --> 00:00:21.238
+network route stalls
+
+00:00:21.377 --> 00:00:22.368
+The slides were
+
+00:00:22.179 --> 00:00:23.110
+prepared for the
+
+00:00:22.922 --> 00:00:24.455
+IETF meeting numbered
+
+00:00:24.267 --> 00:00:25.469
+125
+
+00:00:25.564 --> 00:00:26.719
+where the Firefox
+
+00:00:26.531 --> 00:00:27.780
+work was presented
+
+00:00:28.302 --> 00:00:29.316
+Full story on
+
+00:00:29.127 --> 00:00:30.023
+the dashboard
