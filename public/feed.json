@@ -75830,6 +75830,255 @@
       "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "createdAt": "2026-12-26T10:00:00Z",
       "updatedAt": "2026-12-26T10:00:00Z"
+    },
+    {
+      "id": "hn:51061657",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "description": "An essay arguing that in biology, unlike in some AI domains, simply adding more compute does not always win.",
+      "content": "An essay arguing that in biology, unlike in some AI domains, simply adding more compute does not always win.\n\n[Read the article](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology)\n\n[HN discussion](https://news.ycombinator.com/item?id=51061657)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "JohnHammersley",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "createdAt": "2026-12-26T14:51:39Z",
+      "updatedAt": "2026-12-26T14:51:39Z"
+    },
+    {
+      "id": "hn:51065904",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "description": "MIT Media Lab work on filling arbitrary shapes with non-overlapping procedural floral patterns.",
+      "content": "MIT Media Lab work on filling arbitrary shapes with non-overlapping procedural floral patterns.\n\n[Read the article](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51065904)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "ndr",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "createdAt": "2026-12-26T20:01:22Z",
+      "updatedAt": "2026-12-26T20:01:22Z"
+    },
+    {
+      "id": "hn:51067212",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "State of Obsidian 2026",
+      "description": "Obsidian's look back at its year in 2026, covering the note-taking app's development.",
+      "content": "Obsidian's look back at its year in 2026, covering the note-taking app's development.\n\n[Read the article](https://obsidian.md/2026/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51067212)",
+      "topics": [
+        "Technology",
+        "iOS / Mac Apps"
+      ],
+      "source": "Hacker News",
+      "author": "kepano",
+      "url": "https://obsidian.md/2026/",
+      "createdAt": "2026-12-26T21:54:54Z",
+      "updatedAt": "2026-12-26T21:54:54Z"
+    },
+    {
+      "id": "hn:51066178",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "C/C++: Faster Than Light Compiler",
+      "description": "A C/C++ compiler project billed as faster than light, exploring much quicker compilation.",
+      "content": "A C/C++ compiler project billed as faster than light, exploring much quicker compilation.\n\n[Read the article](https://rysana.com/ftlc)\n\n[HN discussion](https://news.ycombinator.com/item?id=51066178)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "magoghm",
+      "url": "https://rysana.com/ftlc",
+      "createdAt": "2026-12-26T20:23:20Z",
+      "updatedAt": "2026-12-26T20:23:20Z"
+    },
+    {
+      "id": "hn:51071146",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Dav1d 1.6.0 Concorde",
+      "description": "The dav1d AV1 decoder reaches version 1.6.0, codenamed Concorde.",
+      "content": "The dav1d AV1 decoder reaches version 1.6.0, codenamed Concorde.\n\n[Read the article](https://jbkempf.com/blog/2026/dav1d-1.6.0/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51071146)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "ksec",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "createdAt": "2026-12-27T06:48:48Z",
+      "updatedAt": "2026-12-27T06:48:48Z"
+    },
+    {
+      "id": "hn:51070142",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Dither is a programming language for creative coding",
+      "description": "Dither is a programming language built for creative coding.",
+      "content": "Dither is a programming language built for creative coding.\n\n[Read the article](https://dither-lang.netlify.app/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51070142)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "droidjj",
+      "url": "https://dither-lang.netlify.app/",
+      "createdAt": "2026-12-27T03:57:34Z",
+      "updatedAt": "2026-12-27T03:57:34Z"
+    },
+    {
+      "id": "hn:51072633",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "description": "New research reports practical collision attacks on reduced-step versions of SHA-512, at 37 and 38 steps.",
+      "content": "New research reports practical collision attacks on reduced-step versions of SHA-512, at 37 and 38 steps.\n\n[Read the article](https://eprint.iacr.org/2026/3595)\n\n[HN discussion](https://news.ycombinator.com/item?id=51072633)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "quantumauditlab",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "createdAt": "2026-12-27T11:10:56Z",
+      "updatedAt": "2026-12-27T11:10:56Z"
+    },
+    {
+      "id": "hn:51072336",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "description": "Asahi Linux reports progress bringing Linux 7.4 to Apple Silicon Macs.",
+      "content": "Asahi Linux reports progress bringing Linux 7.4 to Apple Silicon Macs.\n\n[Read the article](https://asahilinux.org/2026/12/progress-report-7-4/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51072336)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "hjun1052",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "createdAt": "2026-12-27T10:13:54Z",
+      "updatedAt": "2026-12-27T10:13:54Z"
+    },
+    {
+      "id": "hn:51070392",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "description": "WorldFlow presents large-scale text-to-video generation done in representation space.",
+      "content": "WorldFlow presents large-scale text-to-video generation done in representation space.\n\n[Read the article](https://tianxingwu.github.io/pages/WorldFlow/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51070392)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "JDDunn9",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "createdAt": "2026-12-27T04:36:46Z",
+      "updatedAt": "2026-12-27T04:36:46Z"
+    },
+    {
+      "id": "reading:medium-the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa01905562",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The Silent Rack, Part 30: Four Hundred Times Slower for a Tie",
+      "description": "A 2.27 GB multilingual neural reranker ran about 405 times slower than a half-millisecond lexical gate, only to tie it at 77 of 80.",
+      "content": "A 2.27 GB multilingual neural reranker ran about 405 times slower than a half-millisecond lexical gate, only to tie it at 77 of 80.\n\n[Read the article](https://runaker.medium.com/the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa01905562?source=rss------artificial_intelligence-5)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Reading",
+      "author": "Björn Runåker",
+      "url": "https://runaker.medium.com/the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa01905562?source=rss------artificial_intelligence-5",
+      "createdAt": "2026-12-27T12:57:31Z",
+      "updatedAt": "2026-12-27T12:57:31Z"
+    },
+    {
+      "id": "reading:medium-long-prompts-made-short-requests-wait-25-seconds-letting-them-take-turns-cut-that-to-2-a0430db7e07f",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Long prompts made short requests wait 25 seconds. Letting them take turns cut that to 2.",
+      "description": "Serving two small transformer models on a CPU inside a Rust proxy, long prompts made short requests wait 25 seconds; letting them take turns cut that to 2.",
+      "content": "Serving two small transformer models on a CPU inside a Rust proxy, long prompts made short requests wait 25 seconds; letting them take turns cut that to 2.\n\n[Read the article](https://aiadvances.org/long-prompts-made-short-requests-wait-25-seconds-letting-them-take-turns-cut-that-to-2-a0430db7e07f?source=rss------machine_learning-5)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Reading",
+      "author": "Min Htet Myet (Mattral)",
+      "url": "https://aiadvances.org/long-prompts-made-short-requests-wait-25-seconds-letting-them-take-turns-cut-that-to-2-a0430db7e07f?source=rss------machine_learning-5",
+      "createdAt": "2026-12-27T12:45:59Z",
+      "updatedAt": "2026-12-27T12:45:59Z"
+    },
+    {
+      "id": "reading:medium-decision-tree-explained-one-penguin-7a790d77afb2",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Decision Tree Explained by Grabbing Penguins With Your Eyes Shut",
+      "description": "An explanation of decision trees through 500 trees asked about one penguin, where the ones that got her right had met her before.",
+      "content": "An explanation of decision trees through 500 trees asked about one penguin, where the ones that got her right had met her before.\n\n[Read the article](https://pub.towardsai.net/decision-tree-explained-one-penguin-7a790d77afb2?source=rss------machine_learning-5)",
+      "topics": [
+        "Machine Learning"
+      ],
+      "source": "Reading",
+      "author": "Kamrun Nahar",
+      "url": "https://pub.towardsai.net/decision-tree-explained-one-penguin-7a790d77afb2?source=rss------machine_learning-5",
+      "createdAt": "2026-12-27T12:33:39Z",
+      "updatedAt": "2026-12-27T12:33:39Z"
+    },
+    {
+      "id": "reading:medium-automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-connect-api-key-94726355b479",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Automate iOS code signing in CI with nothing but an App Store Connect API key",
+      "description": "Automating iOS code signing in CI using only an App Store Connect API key, instead of exporting certificates and provisioning profiles by hand.",
+      "content": "Automating iOS code signing in CI using only an App Store Connect API key, instead of exporting certificates and provisioning profiles by hand.\n\n[Read the article](https://medium.com/@codeness_dev/automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-connect-api-key-94726355b479?source=rss------ios-5)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "author": "Codeness Dev",
+      "url": "https://medium.com/@codeness_dev/automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-connect-api-key-94726355b479?source=rss------ios-5",
+      "createdAt": "2026-12-27T04:25:08Z",
+      "updatedAt": "2026-12-27T04:25:08Z"
+    },
+    {
+      "id": "reading:wired-expired-tired-wired-ai-home-manufacturing",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "description": "Using AI chatbots and 3D printers, a new movement spent the year making toys, props and housewares at home instead of in factories abroad.",
+      "content": "Using AI chatbots and 3D printers, a new movement spent the year making toys, props and housewares at home instead of in factories abroad.\n\n[Read the article](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "author": "Paresh Dave",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "createdAt": "2026-12-27T11:00:00Z",
+      "updatedAt": "2026-12-27T11:00:00Z"
     }
   ]
 }
