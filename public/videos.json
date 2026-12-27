@@ -2,6 +2,24 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-morningbrew-you-didnt-see-these-big-business-moves-coming",
+      "feedId": "reading:morningbrew-you-didnt-see-these-big-business-moves-coming",
+      "title": "You didn’t see these big business moves coming",
+      "source": "Morning Brew",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.morningbrew.com/stories/you-didnt-see-these-big-business-moves-coming",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@38fce25a96b6254dc2ce095ee5d64a510e1511ce/reading-morningbrew-you-didnt-see-these-big-business-moves-coming.mp4",
+      "poster": "media/videos/reading-morningbrew-you-didnt-see-these-big-business-moves-coming.jpg",
+      "captions": "media/videos/reading-morningbrew-you-didnt-see-these-big-business-moves-coming.vtt",
+      "duration": 40.0,
+      "transcript": "Anthropic pulled off the largest IPO ever Readers got Apple wrong: 64.5 percent said Tim Cook would not retire, but he stepped down September first. John Ternus succeeded him, launching Apple's first foldable iPhone Duo and touchscreen MacBook. Only 11.5 percent predicted Anthropic would go public, yet it was the only major AI company to do so, listing on the Nasdaq in November while OpenAI postponed. The theorized AI bubble did not burst either. Still, the IMF worries about AI circular financing, now exceeding one trillion dollars. Full story on the dashboard.",
+      "createdAt": "2026-12-27T14:39:50Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51061657",
       "feedId": "hn:51061657",
       "title": "The bitter lesson of biology: Compute doesn’t always win",
