@@ -1,0 +1,25 @@
+{
+  "hook": "A C++ compiler five times sooner",
+  "hookText": "A C++ compiler five times sooner",
+  "beats": [
+    {
+      "say": "The Faster Than Light Compiler promises highly reliable, much faster production builds of C and C++, with better optimization and smaller binaries.",
+      "visual": 0,
+      "stat": "1.21×",
+      "statLabel": "faster than GCC"
+    },
+    {
+      "say": "Its makers say the same programs run one point two one times faster and ship one point seven four times smaller than GCC's.",
+      "visual": 0,
+      "stat": "1.74×",
+      "statLabel": "smaller binaries"
+    },
+    {
+      "say": "From source file to answer, they claim it is about five times sooner than GCC or Clang on the same C++.",
+      "visual": 0,
+      "stat": "5×",
+      "statLabel": "sooner to an answer"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

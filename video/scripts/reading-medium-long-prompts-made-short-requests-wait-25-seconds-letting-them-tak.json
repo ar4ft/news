@@ -1,0 +1,23 @@
+{
+  "hook": "Short requests waited twenty-five seconds",
+  "hookText": "Short requests waited twenty-five seconds",
+  "beats": [
+    {
+      "say": "Serving two small transformer models on a CPU inside a Rust proxy, long prompts made short requests wait twenty-five seconds.",
+      "visual": 0,
+      "stat": "25s",
+      "statLabel": "short-request wait"
+    },
+    {
+      "say": "The problem was scheduling: one long job could block everything behind it, even tiny requests that should finish quickly.",
+      "visual": 0,
+      "stat": "2s",
+      "statLabel": "after taking turns"
+    },
+    {
+      "say": "Letting requests take turns instead cut that wait to two seconds, a simple fairness fix with a dramatic payoff. Scheduling, not model size, was the bottleneck.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

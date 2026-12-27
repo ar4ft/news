@@ -1,0 +1,19 @@
+{
+  "hook": "Flowers that fill any shape, perfectly",
+  "hookText": "Flowers that fill any shape, perfectly",
+  "beats": [
+    {
+      "say": "A novel MIT Media Lab algorithm fills arbitrary shapes with interlocking, procedurally generated floral patterns, with applications in typography.",
+      "visual": 0
+    },
+    {
+      "say": "It revives ornate decoration, the kind once found on furniture, fabric, medieval manuscripts and Chinese ceramics, instead of today's minimalism.",
+      "visual": 1
+    },
+    {
+      "say": "As a stress test, the algorithm was applied to every frame of Bad Apple, the popular one-bit video. That makes ornament something an algorithm can generate, not just draw by hand.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

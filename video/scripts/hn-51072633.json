@@ -1,0 +1,23 @@
+{
+  "hook": "Practical collisions, but only reduced SHA-512",
+  "hookText": "Practical collisions, but only reduced SHA-512",
+  "beats": [
+    {
+      "say": "New research reports practical collision attacks on SHA-512, but only on reduced versions of the hash function.",
+      "visual": 0,
+      "stat": "37 steps",
+      "statLabel": "practical collision"
+    },
+    {
+      "say": "The attacks reach thirty-seven and thirty-eight steps, which is the headline result claimed by the paper.",
+      "visual": 0,
+      "stat": "38 steps",
+      "statLabel": "practical collision"
+    },
+    {
+      "say": "That distinction matters: a reduced-step collision is a warning sign for cryptographers, not the same as breaking full SHA-512 in practice. Each extra step reached gives designers less margin for comfort.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

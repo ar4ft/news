@@ -1,0 +1,19 @@
+{
+  "hook": "iOS signing with just an API key",
+  "hookText": "iOS signing with just an API key",
+  "beats": [
+    {
+      "say": "This guide automates iOS code signing in continuous integration using nothing but an App Store Connect API key.",
+      "visual": 0
+    },
+    {
+      "say": "That replaces the tedious routine of exporting a certificate and provisioning profile by hand, then redoing it whenever something changes.",
+      "visual": 0
+    },
+    {
+      "say": "For iOS teams, fewer manual signing steps in CI means fewer broken builds and less credential wrangling. That is the whole pitch: one key, automated signing.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

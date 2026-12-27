@@ -1,0 +1,25 @@
+{
+  "hook": "Dav1d 1.6.0 makes AV1 decoding faster",
+  "hookText": "Dav1d 1.6.0 makes AV1 decoding faster",
+  "beats": [
+    {
+      "say": "Dav1d one point six, codenamed Concorde, is the first release of a new series of VideoLAN's small, fast, portable AV1 decoder.",
+      "visual": 0,
+      "stat": "1.6.0",
+      "statLabel": "Concorde release"
+    },
+    {
+      "say": "Even with only four or eight threads, users still get two to three percent more speed, for free.",
+      "visual": 0,
+      "stat": "2–3%",
+      "statLabel": "faster, 4–8 threads"
+    },
+    {
+      "say": "Packing blocks more tightly makes a buffer four times smaller, cutting cache misses for another two to three percent on a Ryzen chip. That matters on in-order cores in cheap phones and televisions.",
+      "visual": 0,
+      "stat": "4×",
+      "statLabel": "smaller buffer"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

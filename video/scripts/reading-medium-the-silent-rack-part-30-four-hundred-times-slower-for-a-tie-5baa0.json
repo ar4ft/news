@@ -1,0 +1,25 @@
+{
+  "hook": "405 times slower, just to tie",
+  "hookText": "405 times slower, just to tie",
+  "beats": [
+    {
+      "say": "A two point two seven gigabyte multilingual neural reranker was raced against a half-millisecond lexical gate on eighty bilingual questions.",
+      "visual": 0,
+      "stat": "77/80",
+      "statLabel": "both systems"
+    },
+    {
+      "say": "Alone, the neural model collapsed to fifty-five of eighty; behind the frozen gate, it tied lexical retrieval at seventy-seven of eighty.",
+      "visual": 0,
+      "stat": "55/80",
+      "statLabel": "neural model alone"
+    },
+    {
+      "say": "The tie cost a four hundred five-fold increase in median latency, so the team kept the plain lexical gate. Bigger was not better here.",
+      "visual": 0,
+      "stat": "405×",
+      "statLabel": "slower for a tie"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

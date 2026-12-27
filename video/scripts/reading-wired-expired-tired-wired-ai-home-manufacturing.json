@@ -1,0 +1,23 @@
+{
+  "hook": "Vibe printing is home manufacturing",
+  "hookText": "Vibe printing is home manufacturing",
+  "beats": [
+    {
+      "say": "Instead of ordering cheap toys online, one maker used an AI agent and a three D printer to design a keychain for every kid in class.",
+      "visual": 0
+    },
+    {
+      "say": "He calls the process vibe printing, and over a few months he has repeated it for dozens of items at home.",
+      "visual": 1,
+      "stat": "dozens",
+      "statLabel": "items printed"
+    },
+    {
+      "say": "Dozens of new GitHub projects now promise to bring agentic capabilities to three D printing tools, pushing factories into the home.",
+      "visual": 0,
+      "stat": "dozens",
+      "statLabel": "GitHub projects"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

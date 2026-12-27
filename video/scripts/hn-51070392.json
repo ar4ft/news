@@ -1,0 +1,19 @@
+{
+  "hook": "Text-to-video in representation space",
+  "hookText": "Text-to-video in representation space",
+  "beats": [
+    {
+      "say": "WorldFlow generates video from text at large scale, but it works in representation space instead of the usual latent space.",
+      "visual": 0
+    },
+    {
+      "say": "Its features focus on object-level semantics, while conventional latents focus more on color and texture.",
+      "visual": 1
+    },
+    {
+      "say": "In its space, a patch of white cat fur matches a black cat more closely than a white blanket, because meaning beats appearance. Compressing those features for reconstruction makes the similarity look more conventional.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,25 @@
+{
+  "hook": "272,344 data points about note-taking",
+  "hookText": "272,344 data points about note-taking",
+  "beats": [
+    {
+      "say": "In October, three thousand seven hundred eighty-five people shared two hundred seventy-two thousand data points about how they use Obsidian. The survey ran from October first to the twenty-eighth, twenty twenty-six.",
+      "visual": 0,
+      "stat": "3,785",
+      "statLabel": "survey respondents"
+    },
+    {
+      "say": "Most keep two vaults, or three to five, and the main vault usually holds one thousand to five thousand notes.",
+      "visual": 0,
+      "stat": "1,000–5,000",
+      "statLabel": "notes in main vault"
+    },
+    {
+      "say": "Six to fifteen plugins is the most common setup, and nearly as many people work in two languages as in one.",
+      "visual": 0,
+      "stat": "6–15",
+      "statLabel": "plugins, most common"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

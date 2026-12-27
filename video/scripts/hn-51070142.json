@@ -1,0 +1,19 @@
+{
+  "hook": "A programming language for creative coding",
+  "hookText": "A programming language for creative coding",
+  "beats": [
+    {
+      "say": "Dither is a new programming language built specifically for creative coding, from MIT Media Lab's Future Sketches Group. The project is by Lingdong Huang, dating from twenty twenty-five, and its guide walks from basics to graphics.",
+      "visual": 0
+    },
+    {
+      "say": "Its syntax will feel familiar if you know C-like languages, starting from a simple hello world program.",
+      "visual": 0
+    },
+    {
+      "say": "It can also create GPU-accelerated three-dimensional graphics that work across different platforms.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

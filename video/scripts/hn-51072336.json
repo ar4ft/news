@@ -1,0 +1,25 @@
+{
+  "hook": "Asahi Linux 7.4 fixes Mac speakers",
+  "hookText": "Asahi Linux 7.4 fixes Mac speakers",
+  "beats": [
+    {
+      "say": "Asahi Linux's progress report for Linux seven point four includes a fix for speakers on some M1 Macs.",
+      "visual": 0,
+      "stat": "7.4",
+      "statLabel": "Linux version"
+    },
+    {
+      "say": "The M1 MacBook Air and thirteen-inch MacBook Pro use a Texas Instruments amplifier variant that needed its transmit clock edge configured properly. Speaker support originally locked the sample rate to forty-eight kilohertz, mirroring macOS.",
+      "visual": 0,
+      "stat": "48 kHz",
+      "statLabel": "locked sample rate"
+    },
+    {
+      "say": "That patch has been merged upstream for Linux seven point four, after shipping in Asahi's downstream kernel since seven point three point seven.",
+      "visual": 0,
+      "stat": "7.3.7",
+      "statLabel": "downstream since"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

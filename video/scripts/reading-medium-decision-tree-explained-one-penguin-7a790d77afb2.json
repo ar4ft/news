@@ -1,0 +1,23 @@
+{
+  "hook": "Five hundred trees, one penguin",
+  "hookText": "Five hundred trees, one penguin",
+  "beats": [
+    {
+      "say": "This explainer teaches decision trees by grabbing penguins with your eyes shut, asking five hundred trees about a single penguin.",
+      "visual": 0,
+      "stat": "500",
+      "statLabel": "trees asked"
+    },
+    {
+      "say": "The trees that got her right were the ones that had met her before, which is the intuition behind how the model learns.",
+      "visual": 0,
+      "stat": "1",
+      "statLabel": "penguin"
+    },
+    {
+      "say": "It is a playful route into a classic machine learning idea: split by questions, then decide by what the training examples taught you.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

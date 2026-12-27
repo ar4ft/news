@@ -1,0 +1,25 @@
+{
+  "hook": "More compute will not cure biology",
+  "hookText": "More compute will not cure biology",
+  "beats": [
+    {
+      "say": "Dario Amodei and Demis Hassabis have suggested AI could compress a century of biology into five to ten years, curing most human disease.",
+      "visual": 0,
+      "stat": "5–10 years",
+      "statLabel": "century of biology, compressed?"
+    },
+    {
+      "say": "This essay pushes back on Rich Sutton's bitter lesson, arguing biology does not always reward simply scaling compute.",
+      "visual": 0,
+      "stat": "~2,000",
+      "statLabel": "genes heavily studied"
+    },
+    {
+      "say": "Out of roughly twenty thousand human protein-coding genes, scientists focus heavily on only about two thousand, so missing data may matter more than bigger models.",
+      "visual": 0,
+      "stat": "19–20k",
+      "statLabel": "protein-coding genes"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
