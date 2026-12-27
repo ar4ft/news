@@ -76079,6 +76079,24 @@
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "createdAt": "2026-12-27T11:00:00Z",
       "updatedAt": "2026-12-27T11:00:00Z"
+    },
+    {
+      "id": "reading:morningbrew-you-didnt-see-these-big-business-moves-coming",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "You didn’t see these big business moves coming",
+      "description": "Morning Brew's 2026 predictions review: Tim Cook stepped down as Apple CEO on Sept. 1 and was succeeded by John Ternus, Anthropic went public in November in the largest IPO ever, and the theorized AI bubble did not burst even as AI circular financing passed $1 trillion.",
+      "content": "Morning Brew reviews its readers' 2026 predictions. Tim Cook stepped down as Apple CEO effective Sept. 1, succeeded by hardware engineer John Ternus, who presided over Apple's first foldable phone, the iPhone Duo, and its first touchscreen MacBook. Anthropic was the only major AI company to go public this year, listing on the Nasdaq as \"ANT\" in November in the largest IPO ever, while OpenAI postponed a listing. The theorized AI stock market bubble did not burst, though the IMF is concerned about AI \"circular financing\" now exceeding $1 trillion.\n\n[Read the article](https://www.morningbrew.com/stories/you-didnt-see-these-big-business-moves-coming)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Morning Brew",
+      "author": "Holly Van Leuven and Abigail Rubenstein",
+      "url": "https://www.morningbrew.com/stories/you-didnt-see-these-big-business-moves-coming",
+      "createdAt": "2026-12-27T11:05:39Z",
+      "updatedAt": "2026-12-27T11:05:39Z"
     }
   ]
 }
