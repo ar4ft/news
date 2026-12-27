@@ -1,0 +1,25 @@
+{
+  "hook": "Anthropic pulled off the largest IPO ever",
+  "hookText": "Anthropic pulled off the largest IPO ever",
+  "beats": [
+    {
+      "say": "Readers got Apple wrong: 64.5 percent said Tim Cook would not retire, but he stepped down September first. John Ternus succeeded him, launching Apple's first foldable iPhone Duo and touchscreen MacBook.",
+      "visual": 0,
+      "stat": "64.5%",
+      "statLabel": "said Cook would not retire"
+    },
+    {
+      "say": "Only 11.5 percent predicted Anthropic would go public, yet it was the only major AI company to do so, listing on the Nasdaq in November while OpenAI postponed.",
+      "visual": 1,
+      "stat": "11.5%",
+      "statLabel": "predicted an Anthropic IPO"
+    },
+    {
+      "say": "The theorized AI bubble did not burst either. Still, the IMF worries about AI circular financing, now exceeding one trillion dollars.",
+      "visual": 2,
+      "stat": "$1 trillion+",
+      "statLabel": "AI circular financing"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
