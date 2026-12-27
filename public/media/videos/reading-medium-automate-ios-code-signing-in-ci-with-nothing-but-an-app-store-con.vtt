@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.541
+iOS signing with
+
+00:00:01.364 --> 00:00:02.449
+just an API
+
+00:00:02.260 --> 00:00:02.814
+key
+
+00:00:03.342 --> 00:00:04.603
+This guide automates
+
+00:00:04.439 --> 00:00:05.724
+iOS code signing
+
+00:00:05.535 --> 00:00:07.092
+in continuous integration
+
+00:00:06.962 --> 00:00:08.259
+using nothing but
+
+00:00:08.071 --> 00:00:08.884
+an App Store
+
+00:00:08.696 --> 00:00:10.063
+Connect API key
+
+00:00:10.582 --> 00:00:11.761
+That replaces the
+
+00:00:11.573 --> 00:00:12.810
+tedious routine of
+
+00:00:12.622 --> 00:00:14.143
+exporting a certificate
+
+00:00:14.037 --> 00:00:15.393
+and provisioning profile
+
+00:00:15.205 --> 00:00:15.971
+by hand
+
+00:00:16.172 --> 00:00:17.126
+then redoing it
+
+00:00:16.938 --> 00:00:17.905
+whenever something
+
+00:00:17.716 --> 00:00:18.506
+changes
+
+00:00:19.046 --> 00:00:20.413
+For iOS teams
+
+00:00:20.331 --> 00:00:21.557
+fewer manual signing
+
+00:00:21.369 --> 00:00:22.489
+steps in CI
+
+00:00:22.596 --> 00:00:23.892
+means fewer broken
+
+00:00:23.704 --> 00:00:24.788
+builds and less
+
+00:00:24.600 --> 00:00:25.755
+credential wrangling
+
+00:00:25.895 --> 00:00:26.625
+That is the
+
+00:00:26.437 --> 00:00:27.286
+whole pitch
+
+00:00:27.404 --> 00:00:28.913
+one key automated
+
+00:00:28.725 --> 00:00:29.396
+signing
+
+00:00:29.934 --> 00:00:30.948
+Full story on
+
+00:00:30.759 --> 00:00:31.655
+the dashboard

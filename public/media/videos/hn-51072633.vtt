@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.706
+Practical collisions
+
+00:00:01.742 --> 00:00:02.932
+but only reduced
+
+00:00:02.779 --> 00:00:04.324
+SHA-512
+
+00:00:04.854 --> 00:00:06.186
+New research reports
+
+00:00:05.998 --> 00:00:07.094
+practical collision
+
+00:00:06.906 --> 00:00:09.146
+attacks on SHA-512
+
+00:00:09.229 --> 00:00:10.148
+but only on
+
+00:00:09.960 --> 00:00:11.068
+reduced versions of
+
+00:00:10.880 --> 00:00:11.964
+the hash function
+
+00:00:12.502 --> 00:00:13.610
+The attacks reach
+
+00:00:13.422 --> 00:00:14.990
+thirty-seven and thirty-eight
+
+00:00:14.802 --> 00:00:15.414
+steps
+
+00:00:15.474 --> 00:00:16.086
+which is the
+
+00:00:15.898 --> 00:00:17.419
+headline result claimed
+
+00:00:17.231 --> 00:00:18.138
+by the paper
+
+00:00:18.662 --> 00:00:20.124
+That distinction matters
+
+00:00:20.313 --> 00:00:21.739
+a reduced-step collision
+
+00:00:21.587 --> 00:00:22.435
+is a warning
+
+00:00:22.247 --> 00:00:23.744
+sign for cryptographers
+
+00:00:23.851 --> 00:00:24.723
+not the same
+
+00:00:24.535 --> 00:00:25.595
+as breaking full
+
+00:00:25.407 --> 00:00:27.659
+SHA-512 in practice
+
+00:00:27.798 --> 00:00:28.953
+Each extra step
+
+00:00:28.789 --> 00:00:30.121
+reached gives designers
+
+00:00:29.933 --> 00:00:30.911
+less margin for
+
+00:00:30.723 --> 00:00:31.418
+comfort
+
+00:00:31.950 --> 00:00:32.964
+Full story on
+
+00:00:32.775 --> 00:00:33.671
+the dashboard

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.225
+Text-to-video in representation
+
+00:00:02.036 --> 00:00:02.743
+space
+
+00:00:03.270 --> 00:00:04.520
+WorldFlow generates
+
+00:00:04.331 --> 00:00:05.404
+video from text
+
+00:00:05.216 --> 00:00:06.194
+at large scale
+
+00:00:06.312 --> 00:00:07.031
+but it works
+
+00:00:06.843 --> 00:00:08.352
+in representation space
+
+00:00:08.187 --> 00:00:08.989
+instead of the
+
+00:00:08.801 --> 00:00:10.215
+usual latent space
+
+00:00:10.750 --> 00:00:12.106
+Its features focus
+
+00:00:11.941 --> 00:00:13.533
+on object-level semantics
+
+00:00:13.592 --> 00:00:14.547
+while conventional
+
+00:00:14.358 --> 00:00:15.808
+latents focus more
+
+00:00:15.620 --> 00:00:16.575
+on color and
+
+00:00:16.399 --> 00:00:17.117
+texture
+
+00:00:17.654 --> 00:00:18.597
+In its space
+
+00:00:18.633 --> 00:00:19.411
+a patch of
+
+00:00:19.222 --> 00:00:20.212
+white cat fur
+
+00:00:20.024 --> 00:00:21.109
+matches a black
+
+00:00:20.921 --> 00:00:22.241
+cat more closely
+
+00:00:22.064 --> 00:00:22.795
+than a white
+
+00:00:22.607 --> 00:00:23.290
+blanket
+
+00:00:23.314 --> 00:00:24.599
+because meaning beats
+
+00:00:24.411 --> 00:00:25.236
+appearance
+
+00:00:25.375 --> 00:00:26.802
+Compressing those features
+
+00:00:26.613 --> 00:00:27.792
+for reconstruction
+
+00:00:27.887 --> 00:00:29.160
+makes the similarity
+
+00:00:29.043 --> 00:00:30.457
+look more conventional
+
+00:00:30.990 --> 00:00:32.004
+Full story on
+
+00:00:31.815 --> 00:00:32.711
+the dashboard

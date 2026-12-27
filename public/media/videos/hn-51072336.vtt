@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.272
+Asahi Linux 7.4
+
+00:00:02.083 --> 00:00:03.557
+fixes Mac speakers
+
+00:00:04.086 --> 00:00:05.713
+Asahi Linux's progress
+
+00:00:05.525 --> 00:00:06.586
+report for Linux
+
+00:00:06.397 --> 00:00:07.494
+seven point four
+
+00:00:07.317 --> 00:00:08.378
+includes a fix
+
+00:00:08.190 --> 00:00:09.215
+for speakers on
+
+00:00:09.027 --> 00:00:10.430
+some M1 Macs
+
+00:00:10.966 --> 00:00:12.298
+The M1 MacBook
+
+00:00:12.145 --> 00:00:13.654
+Air and thirteen-inch
+
+00:00:13.466 --> 00:00:14.715
+MacBook Pro use
+
+00:00:14.527 --> 00:00:15.730
+a Texas Instruments
+
+00:00:15.600 --> 00:00:16.932
+amplifier variant that
+
+00:00:16.744 --> 00:00:17.982
+needed its transmit
+
+00:00:17.794 --> 00:00:19.267
+clock edge configured
+
+00:00:19.079 --> 00:00:19.869
+properly
+
+00:00:20.008 --> 00:00:21.694
+Speaker support originally
+
+00:00:21.506 --> 00:00:22.543
+locked the sample
+
+00:00:22.355 --> 00:00:23.380
+rate to forty-eight
+
+00:00:23.192 --> 00:00:24.005
+kilohertz
+
+00:00:24.088 --> 00:00:25.444
+mirroring macOS
+
+00:00:25.982 --> 00:00:26.948
+That patch has
+
+00:00:26.760 --> 00:00:27.927
+been merged upstream
+
+00:00:27.739 --> 00:00:28.812
+for Linux seven
+
+00:00:28.623 --> 00:00:29.425
+point four
+
+00:00:29.614 --> 00:00:30.533
+after shipping in
+
+00:00:30.345 --> 00:00:31.642
+Asahi's downstream
+
+00:00:31.454 --> 00:00:32.798
+kernel since seven
+
+00:00:32.609 --> 00:00:33.588
+point three point
+
+00:00:33.399 --> 00:00:34.059
+seven
+
+00:00:34.590 --> 00:00:35.604
+Full story on
+
+00:00:35.415 --> 00:00:36.311
+the dashboard

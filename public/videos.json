@@ -2,6 +2,255 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51061657",
+      "feedId": "hn:51061657",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8d6502598670888a3b2000b10b1da5f0cbf9ca9f/hn-51061657.mp4",
+      "poster": "media/videos/hn-51061657.jpg",
+      "captions": "media/videos/hn-51061657.vtt",
+      "duration": 32.39,
+      "transcript": "More compute will not cure biology Dario Amodei and Demis Hassabis have suggested AI could compress a century of biology into five to ten years, curing most human disease. This essay pushes back on Rich Sutton's bitter lesson, arguing biology does not always reward simply scaling compute. Out of roughly twenty thousand human protein-coding genes, scientists focus heavily on only about two thousand, so missing data may matter more than bigger models. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:17:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51065904",
+      "feedId": "hn:51065904",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2a11838ef651bb9ab60d126fe38bd53494dc2239/hn-51065904.mp4",
+      "poster": "media/videos/hn-51065904.jpg",
+      "captions": "media/videos/hn-51065904.vtt",
+      "duration": 37.41,
+      "transcript": "Flowers that fill any shape, perfectly A novel MIT Media Lab algorithm fills arbitrary shapes with interlocking, procedurally generated floral patterns, with applications in typography. It revives ornate decoration, the kind once found on furniture, fabric, medieval manuscripts and Chinese ceramics, instead of today's minimalism. As a stress test, the algorithm was applied to every frame of Bad Apple, the popular one-bit video. That makes ornament something an algorithm can generate, not just draw by hand. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:16:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51066178",
+      "feedId": "hn:51066178",
+      "title": "C/C++: Faster Than Light Compiler",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://rysana.com/ftlc",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@94bcbda9252899925c82e883083c1078db9c5a48/hn-51066178.mp4",
+      "poster": "media/videos/hn-51066178.jpg",
+      "captions": "media/videos/hn-51066178.vtt",
+      "duration": 32.78,
+      "transcript": "A C++ compiler five times sooner The Faster Than Light Compiler promises highly reliable, much faster production builds of C and C++, with better optimization and smaller binaries. Its makers say the same programs run one point two one times faster and ship one point seven four times smaller than GCC's. From source file to answer, they claim it is about five times sooner than GCC or Clang on the same C++. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:15:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51067212",
+      "feedId": "hn:51067212",
+      "title": "State of Obsidian 2026",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://obsidian.md/2026/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e0c5caa0f51d1ec4ff15ce8bdd065e7ae1ee22f5/hn-51067212.mp4",
+      "poster": "media/videos/hn-51067212.jpg",
+      "captions": "media/videos/hn-51067212.vtt",
+      "duration": 34.12,
+      "transcript": "272,344 data points about note-taking In October, three thousand seven hundred eighty-five people shared two hundred seventy-two thousand data points about how they use Obsidian. The survey ran from October first to the twenty-eighth, twenty twenty-six. Most keep two vaults, or three to five, and the main vault usually holds one thousand to five thousand notes. Six to fifteen plugins is the most common setup, and nearly as many people work in two languages as in one. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:15:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51070142",
+      "feedId": "hn:51070142",
+      "title": "Dither is a programming language for creative coding",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://dither-lang.netlify.app/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@67ad65e23aedd0c2ca29664d40beb1595008117b/hn-51070142.mp4",
+      "poster": "media/videos/hn-51070142.jpg",
+      "captions": "media/videos/hn-51070142.vtt",
+      "duration": 32.78,
+      "transcript": "A programming language for creative coding Dither is a new programming language built specifically for creative coding, from MIT Media Lab's Future Sketches Group. The project is by Lingdong Huang, dating from twenty twenty-five, and its guide walks from basics to graphics. Its syntax will feel familiar if you know C-like languages, starting from a simple hello world program. It can also create GPU-accelerated three-dimensional graphics that work across different platforms. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:14:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-con",
+      "feedId": "reading:medium-automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-connect-api-key-94726355b479",
+      "title": "Automate iOS code signing in CI with nothing but an App Store Connect API key",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@codeness_dev/automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-connect-api-key-94726355b479?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@281e6bac7b14e86f2dae862272094398d8e8dc1b/reading-medium-automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-con.mp4",
+      "poster": "media/videos/reading-medium-automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-con.jpg",
+      "captions": "media/videos/reading-medium-automate-ios-code-signing-in-ci-with-nothing-but-an-app-store-con.vtt",
+      "duration": 32.68,
+      "transcript": "iOS signing with just an API key This guide automates iOS code signing in continuous integration using nothing but an App Store Connect API key. That replaces the tedious routine of exporting a certificate and provisioning profile by hand, then redoing it whenever something changes. For iOS teams, fewer manual signing steps in CI means fewer broken builds and less credential wrangling. That is the whole pitch: one key, automated signing. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:13:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51070392",
+      "feedId": "hn:51070392",
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@08f80a4678f8e35d9fbaf8662c203932408ea997/hn-51070392.mp4",
+      "poster": "media/videos/hn-51070392.jpg",
+      "captions": "media/videos/hn-51070392.vtt",
+      "duration": 33.74,
+      "transcript": "Text-to-video in representation space WorldFlow generates video from text at large scale, but it works in representation space instead of the usual latent space. Its features focus on object-level semantics, while conventional latents focus more on color and texture. In its space, a patch of white cat fur matches a black cat more closely than a white blanket, because meaning beats appearance. Compressing those features for reconstruction makes the similarity look more conventional. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:13:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51071146",
+      "feedId": "hn:51071146",
+      "title": "Dav1d 1.6.0 Concorde",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8c556594c5b4cb9f56e154fb121105c6f44538a5/hn-51071146.mp4",
+      "poster": "media/videos/hn-51071146.jpg",
+      "captions": "media/videos/hn-51071146.vtt",
+      "duration": 36.33,
+      "transcript": "Dav1d 1.6.0 makes AV1 decoding faster Dav1d one point six, codenamed Concorde, is the first release of a new series of VideoLAN's small, fast, portable AV1 decoder. Even with only four or eight threads, users still get two to three percent more speed, for free. Packing blocks more tightly makes a buffer four times smaller, cutting cache misses for another two to three percent on a Ryzen chip. That matters on in-order cores in cheap phones and televisions. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:12:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51072336",
+      "feedId": "hn:51072336",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@db5e99e16ee36511b02e76674a27002169b5bd93/hn-51072336.mp4",
+      "poster": "media/videos/hn-51072336.jpg",
+      "captions": "media/videos/hn-51072336.vtt",
+      "duration": 37.34,
+      "transcript": "Asahi Linux 7.4 fixes Mac speakers Asahi Linux's progress report for Linux seven point four includes a fix for speakers on some M1 Macs. The M1 MacBook Air and thirteen-inch MacBook Pro use a Texas Instruments amplifier variant that needed its transmit clock edge configured properly. Speaker support originally locked the sample rate to forty-eight kilohertz, mirroring macOS. That patch has been merged upstream for Linux seven point four, after shipping in Asahi's downstream kernel since seven point three point seven. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:11:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-expired-tired-wired-ai-home-manufacturing",
+      "feedId": "reading:wired-expired-tired-wired-ai-home-manufacturing",
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@28f0b8182f5f12e60a4f14a56412ee5c5f251d05/reading-wired-expired-tired-wired-ai-home-manufacturing.mp4",
+      "poster": "media/videos/reading-wired-expired-tired-wired-ai-home-manufacturing.jpg",
+      "captions": "media/videos/reading-wired-expired-tired-wired-ai-home-manufacturing.vtt",
+      "duration": 28.39,
+      "transcript": "Vibe printing is home manufacturing Instead of ordering cheap toys online, one maker used an AI agent and a three D printer to design a keychain for every kid in class. He calls the process vibe printing, and over a few months he has repeated it for dozens of items at home. Dozens of new GitHub projects now promise to bring agentic capabilities to three D printing tools, pushing factories into the home. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:11:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51072633",
+      "feedId": "hn:51072633",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://eprint.iacr.org/2026/3595",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1cf1c88e30af451699b5d92e02802d7478b95a80/hn-51072633.mp4",
+      "poster": "media/videos/hn-51072633.jpg",
+      "captions": "media/videos/hn-51072633.vtt",
+      "duration": 34.7,
+      "transcript": "Practical collisions, but only reduced SHA-512 New research reports practical collision attacks on SHA-512, but only on reduced versions of the hash function. The attacks reach thirty-seven and thirty-eight steps, which is the headline result claimed by the paper. That distinction matters: a reduced-step collision is a warning sign for cryptographers, not the same as breaking full SHA-512 in practice. Each extra step reached gives designers less margin for comfort. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:10:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-decision-tree-explained-one-penguin-7a790d77afb2",
+      "feedId": "reading:medium-decision-tree-explained-one-penguin-7a790d77afb2",
+      "title": "Decision Tree Explained by Grabbing Penguins With Your Eyes Shut",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://pub.towardsai.net/decision-tree-explained-one-penguin-7a790d77afb2?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4e481b3bda348f234230dba286a213d635f023b7/reading-medium-decision-tree-explained-one-penguin-7a790d77afb2.mp4",
+      "poster": "media/videos/reading-medium-decision-tree-explained-one-penguin-7a790d77afb2.jpg",
+      "captions": "media/videos/reading-medium-decision-tree-explained-one-penguin-7a790d77afb2.vtt",
+      "duration": 27.93,
+      "transcript": "Five hundred trees, one penguin This explainer teaches decision trees by grabbing penguins with your eyes shut, asking five hundred trees about a single penguin. The trees that got her right were the ones that had met her before, which is the intuition behind how the model learns. It is a playful route into a classic machine learning idea: split by questions, then decide by what the training examples taught you. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:09:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-long-prompts-made-short-requests-wait-25-seconds-letting-them-tak",
+      "feedId": "reading:medium-long-prompts-made-short-requests-wait-25-seconds-letting-them-take-turns-cut-that-to-2-a0430db7e07f",
+      "title": "Long prompts made short requests wait 25 seconds. Letting them take turns cut that to 2.",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://aiadvances.org/long-prompts-made-short-requests-wait-25-seconds-letting-them-take-turns-cut-that-to-2-a0430db7e07f?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@3332fa4f7d5c97fd54a3e30afa8d75ed974d4e65/reading-medium-long-prompts-made-short-requests-wait-25-seconds-letting-them-tak.mp4",
+      "poster": "media/videos/reading-medium-long-prompts-made-short-requests-wait-25-seconds-letting-them-tak.jpg",
+      "captions": "media/videos/reading-medium-long-prompts-made-short-requests-wait-25-seconds-letting-them-tak.vtt",
+      "duration": 32.73,
+      "transcript": "Short requests waited twenty-five seconds Serving two small transformer models on a CPU inside a Rust proxy, long prompts made short requests wait twenty-five seconds. The problem was scheduling: one long job could block everything behind it, even tiny requests that should finish quickly. Letting requests take turns instead cut that wait to two seconds, a simple fairness fix with a dramatic payoff. Scheduling, not model size, was the bottleneck. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:09:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa0",
+      "feedId": "reading:medium-the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa01905562",
+      "title": "The Silent Rack, Part 30: Four Hundred Times Slower for a Tie",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://runaker.medium.com/the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa01905562?source=rss------artificial_intelligence-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@30611dc8887d377b6266922604de1e98338ca19b/reading-medium-the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa0.mp4",
+      "poster": "media/videos/reading-medium-the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa0.jpg",
+      "captions": "media/videos/reading-medium-the-silent-rack-part-30-four-hundred-times-slower-for-a-tie-5baa0.vtt",
+      "duration": 32.42,
+      "transcript": "405 times slower, just to tie A two point two seven gigabyte multilingual neural reranker was raced against a half-millisecond lexical gate on eighty bilingual questions. Alone, the neural model collapsed to fifty-five of eighty; behind the frozen gate, it tied lexical retrieval at seventy-seven of eighty. The tie cost a four hundred five-fold increase in median latency, so the team kept the plain lexical gate. Bigger was not better here. Full story on the dashboard.",
+      "createdAt": "2026-12-27T13:08:34Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51052680",
       "feedId": "hn:51052680",
       "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
