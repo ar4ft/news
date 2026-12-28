@@ -76516,6 +76516,236 @@
       "url": "https://zyphra.com/models/zonos3-small",
       "createdAt": "2026-12-27T15:15:16Z",
       "updatedAt": "2026-12-27T15:15:16Z"
+    },
+    {
+      "id": "hn:51090336",
+      "section": "news",
+      "type": "news",
+      "title": "Claymation with Three.js",
+      "description": "A Three.js project that brings a handmade claymation look to real-time 3D in the browser.",
+      "content": "A Three.js project that brings a handmade claymation look to real-time 3D in the browser.\n\n[Read the article](https://github.com/fournarin/claymation)\n\n[HN discussion](https://news.ycombinator.com/item?id=51090336)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "_doctor_love",
+      "url": "https://github.com/fournarin/claymation",
+      "createdAt": "2026-12-28T16:52:49Z",
+      "updatedAt": "2026-12-28T16:52:49Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51093501",
+      "section": "news",
+      "type": "news",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "description": "The Linux man-pages project says it is no longer maintained, citing a lack of funding for the documentation work.",
+      "content": "The Linux man-pages project says it is no longer maintained, citing a lack of funding for the documentation work.\n\n[Read the article](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51093501)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "LawnGnome",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "createdAt": "2026-12-28T20:16:25Z",
+      "updatedAt": "2026-12-28T20:16:25Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51090466",
+      "section": "news",
+      "type": "news",
+      "title": "Major breach of Ansible's official registry",
+      "description": "A security report details a major breach of Ansible's official Galaxy registry.",
+      "content": "A security report details a major breach of Ansible's official Galaxy registry.\n\n[Read the article](https://lava.security/blog/ansible-galaxy-compromise)\n\n[HN discussion](https://news.ycombinator.com/item?id=51090466)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "geerlingguy",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "createdAt": "2026-12-28T17:00:54Z",
+      "updatedAt": "2026-12-28T17:00:54Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51086720",
+      "section": "news",
+      "type": "news",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "description": "FastAPI now supports the Model Context Protocol, powered by FastMCP, letting APIs expose tools to AI clients.",
+      "content": "FastAPI now supports the Model Context Protocol, powered by FastMCP, letting APIs expose tools to AI clients.\n\n[Read the article](https://fastapi.tiangolo.com/tutorial/mcp/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51086720)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "tiangolo",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "createdAt": "2026-12-28T12:43:26Z",
+      "updatedAt": "2026-12-28T12:43:26Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51093131",
+      "section": "news",
+      "type": "news",
+      "title": "The Mind of a DeepSeek Engineer",
+      "description": "A look inside how a DeepSeek engineer thinks about building and shipping AI systems.",
+      "content": "A look inside how a DeepSeek engineer thinks about building and shipping AI systems.\n\n[Read the article](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer)\n\n[HN discussion](https://news.ycombinator.com/item?id=51093131)",
+      "topics": [
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "airhangerf15",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "createdAt": "2026-12-28T19:51:59Z",
+      "updatedAt": "2026-12-28T19:51:59Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51091536",
+      "section": "news",
+      "type": "news",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "description": "Mistral AI has disclosed a breach and is asking affected users to rotate their credentials.",
+      "content": "Mistral AI has disclosed a breach and is asking affected users to rotate their credentials.\n\n[Read the article](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51091536)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "pluc",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "createdAt": "2026-12-28T18:06:20Z",
+      "updatedAt": "2026-12-28T18:06:20Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51036649",
+      "section": "news",
+      "type": "news",
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "description": "AI analysis of a 1968 photograph from space has turned up the flash of a nuclear test.",
+      "content": "AI analysis of a 1968 photograph from space has turned up the flash of a nuclear test.\n\n[Read the article](https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51036649)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "droidjj",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "createdAt": "2026-12-24T12:23:51Z",
+      "updatedAt": "2026-12-24T12:23:51Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51055323",
+      "section": "news",
+      "type": "news",
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "description": "Outfit is a portable Ruby that runs across computers and smartphones.",
+      "content": "Outfit is a portable Ruby that runs across computers and smartphones.\n\n[Read the article](https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51055323)",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "source": "Hacker News",
+      "author": "Kerrick",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "createdAt": "2026-12-25T23:54:59Z",
+      "updatedAt": "2026-12-25T23:54:59Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generic-apis-c1c11393a87b",
+      "section": "news",
+      "type": "news",
+      "title": "C# 13: The allows ref struct Constraint — Bringing Span Into Generic APIs",
+      "description": "C# 13's allows ref struct constraint finally lets Span-like types flow through generic APIs.",
+      "content": "C# 13's allows ref struct constraint finally lets Span-like types flow through generic APIs.\n\n[Read the article](https://medium.com/@ravikumar.makwana/c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generic-apis-c1c11393a87b)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Reading",
+      "author": "Ravikumar Makwana",
+      "url": "https://medium.com/@ravikumar.makwana/c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generic-apis-c1c11393a87b",
+      "createdAt": "2026-12-28T22:31:01Z",
+      "updatedAt": "2026-12-28T22:31:01Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-how-to-test-an-analytics-agent-the-grader-moved-one-agents-score-from-41-to-92-864fa9725431",
+      "section": "news",
+      "type": "news",
+      "title": "How to Test an Analytics Agent: The Grader Moved One Agent’s Score From 41% to 92%",
+      "description": "A simulated analytics agent that answers 85.4% of 240 known-answer questions scored 41.0% under strict text matching and 91.8% with a better grader.",
+      "content": "A simulated analytics agent that answers 85.4% of 240 known-answer questions scored 41.0% under strict text matching and 91.8% with a better grader.\n\n[Read the article](https://medium.com/@brian-curry-research/how-to-test-an-analytics-agent-the-grader-moved-one-agents-score-from-41-to-92-864fa9725431)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Reading",
+      "author": "Brian James Curry",
+      "url": "https://medium.com/@brian-curry-research/how-to-test-an-analytics-agent-the-grader-moved-one-agents-score-from-41-to-92-864fa9725431",
+      "createdAt": "2026-12-28T22:49:14Z",
+      "updatedAt": "2026-12-28T22:49:14Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363bfdd99",
+      "section": "news",
+      "type": "news",
+      "title": "I put my Flutter app on a real iPhone without owning a Mac",
+      "description": "Using a Windows laptop, a free Apple ID and one GitHub Actions workflow to get a Flutter app onto a real iPhone.",
+      "content": "Using a Windows laptop, a free Apple ID and one GitHub Actions workflow to get a Flutter app onto a real iPhone.\n\n[Read the article](https://medium.com/@m.osamanoor/i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363bfdd99)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "author": "Muhammad Osama Noor",
+      "url": "https://medium.com/@m.osamanoor/i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363bfdd99",
+      "createdAt": "2026-12-28T20:37:11Z",
+      "updatedAt": "2026-12-28T20:37:11Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:wired-why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station",
+      "section": "news",
+      "type": "news",
+      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+      "description": "Self-driving trash cans are roaming Japan's busiest train station, deliberately cute rather than industrial.",
+      "content": "Self-driving trash cans are roaming Japan's busiest train station, deliberately cute rather than industrial.\n\n[Read the article](https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "author": "Kazuya Nagao",
+      "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+      "createdAt": "2026-12-28T10:30:00Z",
+      "updatedAt": "2026-12-28T10:30:00Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:inc-91460535",
+      "section": "news",
+      "type": "news",
+      "title": "After 2 Months, the iPhone Duo is Still Weird and Quirky. That’s Why It’s So Good",
+      "description": "Two months with Apple's foldable iPhone Duo: still weird and quirky, and that's exactly why it works.",
+      "content": "Two months with Apple's foldable iPhone Duo: still weird and quirky, and that's exactly why it works.\n\n[Read the article](https://www.inc.com/jason-aten/after-2-months-the-iphone-duo-is-still-weird-and-quirky-thats-why-its-so-good/91460535)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "source": "Reading",
+      "author": "Jason Aten",
+      "url": "https://www.inc.com/jason-aten/after-2-months-the-iphone-duo-is-still-weird-and-quirky-thats-why-its-so-good/91460535",
+      "createdAt": "2026-12-28T14:14:15Z",
+      "updatedAt": "2026-12-28T14:14:15Z",
+      "status": "inbox"
     }
   ]
 }
