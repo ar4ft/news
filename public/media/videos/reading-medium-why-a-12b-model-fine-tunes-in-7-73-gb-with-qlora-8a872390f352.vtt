@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.682
+Twelve billion weights
+
+00:00:01.588 --> 00:00:02.791
+seven gigabytes
+
+00:00:03.318 --> 00:00:04.450
+Full fine-tuning a
+
+00:00:04.261 --> 00:00:05.346
+twelve-billion-weight
+
+00:00:05.158 --> 00:00:06.336
+model needs one
+
+00:00:06.148 --> 00:00:07.268
+hundred ninety-two
+
+00:00:07.080 --> 00:00:08.518
+gigabytes of GPU
+
+00:00:08.330 --> 00:00:08.990
+memory
+
+00:00:09.085 --> 00:00:10.251
+because every weight
+
+00:00:10.063 --> 00:00:11.419
+carries gradients and
+
+00:00:11.372 --> 00:00:12.645
+optimizer states
+
+00:00:13.174 --> 00:00:14.258
+LoRA freezes the
+
+00:00:14.070 --> 00:00:15.025
+base weights and
+
+00:00:14.837 --> 00:00:16.322
+trains small adapters
+
+00:00:16.134 --> 00:00:16.829
+instead
+
+00:00:16.995 --> 00:00:17.914
+cutting the total
+
+00:00:17.726 --> 00:00:18.857
+to twenty-five point
+
+00:00:18.669 --> 00:00:20.013
+five four gigabytes
+
+00:00:20.534 --> 00:00:21.996
+QLoRA stores the
+
+00:00:21.808 --> 00:00:22.798
+frozen base in
+
+00:00:22.609 --> 00:00:23.446
+four bits
+
+00:00:23.518 --> 00:00:24.413
+bringing the total
+
+00:00:24.225 --> 00:00:25.192
+to seven point
+
+00:00:25.003 --> 00:00:26.312
+seven three gigabytes
+
+00:00:26.513 --> 00:00:28.057
+fitting a sixteen-gigabyte
+
+00:00:27.869 --> 00:00:29.284
+GPU with room
+
+00:00:29.095 --> 00:00:29.885
+to spare
+
+00:00:30.414 --> 00:00:31.428
+Full story on
+
+00:00:31.239 --> 00:00:32.135
+the dashboard

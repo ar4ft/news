@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.824
+Eleven checks vanished
+
+00:00:01.635 --> 00:00:02.602
+in migration
+
+00:00:03.126 --> 00:00:04.493
+Agents migrated about
+
+00:00:04.305 --> 00:00:05.779
+twelve thousand iOS
+
+00:00:05.591 --> 00:00:06.852
+unit tests across
+
+00:00:06.664 --> 00:00:07.913
+twenty-five modules
+
+00:00:07.725 --> 00:00:09.234
+from XCTest to
+
+00:00:09.046 --> 00:00:10.107
+Swift Testing
+
+00:00:10.190 --> 00:00:10.979
+with a judge
+
+00:00:10.791 --> 00:00:11.970
+script checking each
+
+00:00:11.782 --> 00:00:12.548
+module
+
+00:00:13.078 --> 00:00:14.221
+Mutations aimed at
+
+00:00:14.033 --> 00:00:15.094
+the migration's own
+
+00:00:14.906 --> 00:00:16.155
+rules found eleven
+
+00:00:15.967 --> 00:00:17.476
+places where migrated
+
+00:00:17.288 --> 00:00:18.761
+tests stopped checking
+
+00:00:18.573 --> 00:00:19.540
+what the originals
+
+00:00:19.352 --> 00:00:20.165
+verified
+
+00:00:20.425 --> 00:00:21.851
+eight involving callbacks
+
+00:00:21.663 --> 00:00:22.688
+firing twice
+
+00:00:23.222 --> 00:00:23.941
+The build
+
+00:00:24.000 --> 00:00:25.226
+outcome diff and
+
+00:00:25.038 --> 00:00:26.453
+coverage report all
+
+00:00:26.264 --> 00:00:27.160
+passed on those
+
+00:00:26.972 --> 00:00:27.667
+tests
+
+00:00:27.806 --> 00:00:28.455
+None of the
+
+00:00:28.266 --> 00:00:29.127
+eleven was a
+
+00:00:28.938 --> 00:00:29.881
+flipped value
+
+00:00:30.071 --> 00:00:31.190
+the failures hid
+
+00:00:31.002 --> 00:00:31.827
+in waits and
+
+00:00:31.639 --> 00:00:32.370
+counts
+
+00:00:32.910 --> 00:00:33.924
+Full story on
+
+00:00:33.735 --> 00:00:34.631
+the dashboard

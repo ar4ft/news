@@ -2,6 +2,238 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51079804",
+      "feedId": "hn:51079804",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@18be3882485df4cb4053cc34d1a018bfc30057ba/hn-51079804.mp4",
+      "poster": "media/videos/hn-51079804.jpg",
+      "captions": "media/videos/hn-51079804.vtt",
+      "duration": 37.31,
+      "transcript": "AI in 2050, imagined as a utopia A Royal Society opinion piece imagines twenty fifty, where AI has turned out exceptionally beneficial to society and medicine has come a long way. Looking back, the mid twenty twenties seemed uncertain, and the first decade of agentic AI brought safety incidents, tighter identity mechanisms and soaring insurance premiums. The piece argues the first industrial revolutions replaced our muscles, while this one reached for what makes us human, yet the old worries now seem exaggerated. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:15:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51079811",
+      "feedId": "hn:51079811",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://echo.ls/smb1-ace/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f1f73266d52e24dbde3275048ab2e791e9241503/hn-51079811.mp4",
+      "poster": "media/videos/hn-51079811.jpg",
+      "captions": "media/videos/hn-51079811.vtt",
+      "duration": 36.09,
+      "transcript": "A neural net runs inside Super Mario Bros. This project runs a tiny quantized four-input perceptron inside the unmodified Super Mario Bros. game loop, reading the game's memory live. It works through arbitrary code execution, and the entire upload uses one thousand seven hundred ninety-seven bytes of the NES console's two thousand forty-eight bytes of CPU memory. That memory is allocated in eight non-contiguous segments, squeezing a working neural network into a nineteen eighty-five game never designed for one. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:14:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51080118",
+      "feedId": "hn:51080118",
+      "title": "Why people don't use RSS readers",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://dynomight.net/feed-readers/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@99a3925ba2ef10272c071949d41e83c801cf6dd1/hn-51080118.mp4",
+      "poster": "media/videos/hn-51080118.jpg",
+      "captions": "media/videos/hn-51080118.vtt",
+      "duration": 31.79,
+      "transcript": "Why nobody uses RSS readers An essay asks why people don't use RSS readers, and proposes laws for feed readers: first, thou shalt not have unread counts. Second, never show a flat list of all recent posts. Third, avoid forcing the user to make difficult or annoying choices. The argument is that tiny snippets can't handle complicated stuff, while formal papers can, but they are slow and kind of boring. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:13:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51080492",
+      "feedId": "hn:51080492",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2612.32252",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9bade20387e826528fff9647af4f651817b8d583/hn-51080492.mp4",
+      "poster": "media/videos/hn-51080492.jpg",
+      "captions": "media/videos/hn-51080492.vtt",
+      "duration": 40.79,
+      "transcript": "Qwen's math jumped with verified proofs Researchers turned a Lean formalization of the Riemann Hypothesis, spanning more than seventeen million lines, into training problems from intermediate theorems and unfinished proofs. The resulting Riemann-8K dataset pairs reasoning with verified formal answers: eight thousand fifty-eight demonstrations drawn from four thousand one hundred thirty-nine theorems. For Qwen3.8-27B, pass at four rose from thirty-nine percent to over seventy percent on miniF2F, and from under nine to twenty-two percent on ProofNet. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:13:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51080911",
+      "feedId": "hn:51080911",
+      "title": "My Little Software Factory",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@017bf1357f7257568d895d38816fbc27a12f079d/hn-51080911.mp4",
+      "poster": "media/videos/hn-51080911.jpg",
+      "captions": "media/videos/hn-51080911.vtt",
+      "duration": 33.5,
+      "transcript": "A home server became his software factory One developer runs a single-node k3s cluster on a physical home server, with Forgejo hosting git repos for all his apps and the cluster configuration itself. He interacts with coding agents through an app, mostly on an Android tablet, while a daemon runs inside the dev container. All his apps moved to the cluster, including a reader, a budgeting app and the publishing app behind his website, and he calls the workflow super convenient. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:12:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91459097",
+      "feedId": "reading:inc-91459097",
+      "title": "A New Rival to .com Is Arriving After 30 Years, but Most Businesses Can’t Buy It Yet",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.inc.com/ray-fernandez/web-domain-extension-com-small-businesses-cant-buy/91459097",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@43303d8a114749336a0f37471360b5c5c2187e8b/reading-inc-91459097.mp4",
+      "poster": "media/videos/reading-inc-91459097.jpg",
+      "captions": "media/videos/reading-inc-91459097.vtt",
+      "duration": 27.83,
+      "transcript": "A rival to dot-com, after thirty years A new rival to the dot-com domain is arriving after thirty years, and it is called dot-web. But there is a catch in the headline: most businesses can't buy these new sites yet, even as the new domains roll out. Businesses are moving early to buy up dot-web sites anyway, betting the new extension could really matter for their presence online in the years ahead. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:12:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51083908",
+      "feedId": "hn:51083908",
+      "title": "Playing Chess with Astra and Fable",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c38853aa60b899472d689652d56d779e9cec4cd5/hn-51083908.mp4",
+      "poster": "media/videos/hn-51083908.jpg",
+      "captions": "media/videos/hn-51083908.vtt",
+      "duration": 30.71,
+      "transcript": "Chess against AI, illegal moves included A player recounts chess games against the Astra and Fable models, including one game that ended early when Fable answered a check with an illegal move. In another game, Fable returned an illegal move on move twenty-four, then had to be asked for a legal move without self-reflection. Despite blundering mate in one game, the author estimates Astra's classical chess strength at about nineteen hundred Elo. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:11:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-",
+      "feedId": "reading:medium-grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-50c25ed3f6a4",
+      "title": "Grading an agent migration with mutations aimed at its own rules",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI",
+        "Programming"
+      ],
+      "url": "https://medium.com/ios-ic-weekly/grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-50c25ed3f6a4?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b178a89ef3ba526283477510ec61d20d369e92dc/reading-medium-grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-.mp4",
+      "poster": "media/videos/reading-medium-grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-.jpg",
+      "captions": "media/videos/reading-medium-grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-.vtt",
+      "duration": 35.66,
+      "transcript": "Eleven checks vanished in migration Agents migrated about twelve thousand iOS unit tests across twenty-five modules from XCTest to Swift Testing, with a judge script checking each module. Mutations aimed at the migration's own rules found eleven places where migrated tests stopped checking what the originals verified, eight involving callbacks firing twice. The build, outcome diff and coverage report all passed on those tests. None of the eleven was a flipped value; the failures hid in waits and counts. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:11:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51085152",
+      "feedId": "hn:51085152",
+      "title": "Exploring CPU Caches",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bec950f1a314083b58bc116cd00d4e9aa8e74d7b/hn-51085152.mp4",
+      "poster": "media/videos/hn-51085152.jpg",
+      "captions": "media/videos/hn-51085152.vtt",
+      "duration": 34.51,
+      "transcript": "Memory access is four hundred cycles away Modern hardware ticks past four gigahertz, but a main memory access takes about one hundred nanoseconds, roughly four hundred processor cycles. Each core here has thirty-two kibibytes of L1 data cache, one mebibyte of L2, and eight cores share sixteen mebibytes of L3. Measured node times climb from under a nanosecond in L1 to one hundred seven nanoseconds once data spills past L3 into DRAM. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:10:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-expired-tired-wired-ai-has-made-math-spicy",
+      "feedId": "reading:wired-expired-tired-wired-ai-has-made-math-spicy",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@858b05ae43719310dd10169f776585a3328e1ae5/reading-wired-expired-tired-wired-ai-has-made-math-spicy.mp4",
+      "poster": "media/videos/reading-wired-expired-tired-wired-ai-has-made-math-spicy.jpg",
+      "captions": "media/videos/reading-wired-expired-tired-wired-ai-has-made-math-spicy.vtt",
+      "duration": 34.79,
+      "transcript": "AI came for the mathematicians Wired calls math drama the sexiest drama of the year: in twenty twenty-six, AI came for the mathematicians, and nobody feels safe. Math's most famous open problem, the one hundred sixty-seven-year-old Riemann hypothesis, reportedly fell to an AI-generated proof the Friday before Thanksgiving. A separate all-human but incomplete attempt circulated too, and volunteers raced to fix it, proving humans still have something real to contribute this year. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:10:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-more-tools-made-the-agent-worse-70be8df5fbdc",
+      "feedId": "reading:medium-more-tools-made-the-agent-worse-70be8df5fbdc",
+      "title": "More Tools Made the Agent Worse",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://medium.com/@huraizart123/more-tools-made-the-agent-worse-70be8df5fbdc?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d05855d31e91e6468eec564ed03f9ee76677eee1/reading-medium-more-tools-made-the-agent-worse-70be8df5fbdc.mp4",
+      "poster": "media/videos/reading-medium-more-tools-made-the-agent-worse-70be8df5fbdc.jpg",
+      "captions": "media/videos/reading-medium-more-tools-made-the-agent-worse-70be8df5fbdc.vtt",
+      "duration": 31.17,
+      "transcript": "More tools made the agent worse This account starts with a simple experiment: connect seven servers to an AI agent in a single afternoon, expecting it to get smarter. Instead, by dinner, the agent had gotten worse. The title says it plainly: more tools made the agent worse, not better. It is a cautionary tale for anyone wiring up agents: adding capability is not the same as adding competence, and every tool has a cost. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:09:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51086408",
+      "feedId": "hn:51086408",
+      "title": "Backdoor in Debian Linux",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4f4396033f7b41d5ecb42e301afb30d3eacfb2f6/hn-51086408.mp4",
+      "poster": "media/videos/hn-51086408.jpg",
+      "captions": "media/videos/hn-51086408.vtt",
+      "duration": 34.65,
+      "transcript": "A backdoor hid inside Debian's anacron Google discovered a backdoor in Debian Linux during an audit of Debian packages, affecting anacron versions two point three dash forty-six through fifty-three. The backdoor lets an attacker run a four-kilobyte payload matching a specific hash as root. The payload itself is unknown, presumably a stager for more code. It arrived inside a bug fix adding hash checking, and Bruce Schneier hopes automatic AI vulnerability finding will make such backdoors far harder to slip in. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:09:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352",
+      "feedId": "reading:medium-why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352",
+      "title": "Why a 12B Model Fine Tunes in 7.73 GB With QLoRA",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@rajeshmane711/why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7b4d1b3e8b11341ae0a80292554afa8c71cc6cb3/reading-medium-why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352.mp4",
+      "poster": "media/videos/reading-medium-why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352.jpg",
+      "captions": "media/videos/reading-medium-why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352.vtt",
+      "duration": 33.16,
+      "transcript": "Twelve billion weights, seven gigabytes Full fine-tuning a twelve-billion-weight model needs one hundred ninety-two gigabytes of GPU memory, because every weight carries gradients and optimizer states. LoRA freezes the base weights and trains small adapters instead, cutting the total to twenty-five point five four gigabytes. QLoRA stores the frozen base in four bits, bringing the total to seven point seven three gigabytes, fitting a sixteen-gigabyte GPU with room to spare. Full story on the dashboard.",
+      "createdAt": "2026-12-28T13:08:36Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-morningbrew-you-didnt-see-these-big-business-moves-coming",
       "feedId": "reading:morningbrew-you-didnt-see-these-big-business-moves-coming",
       "title": "You didn’t see these big business moves coming",

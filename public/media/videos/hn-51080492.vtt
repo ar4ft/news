@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.765
+Qwen's math jumped
+
+00:00:01.576 --> 00:00:03.062
+with verified proofs
+
+00:00:03.582 --> 00:00:04.796
+Researchers turned
+
+00:00:04.632 --> 00:00:06.105
+a Lean formalization
+
+00:00:05.917 --> 00:00:06.671
+of the Riemann
+
+00:00:06.483 --> 00:00:07.438
+Hypothesis
+
+00:00:07.662 --> 00:00:08.747
+spanning more than
+
+00:00:08.558 --> 00:00:10.079
+seventeen million lines
+
+00:00:10.233 --> 00:00:11.518
+into training problems
+
+00:00:11.330 --> 00:00:12.909
+from intermediate theorems
+
+00:00:12.721 --> 00:00:14.383
+and unfinished proofs
+
+00:00:14.902 --> 00:00:16.918
+The resulting Riemann-8K
+
+00:00:16.730 --> 00:00:18.274
+dataset pairs reasoning
+
+00:00:18.086 --> 00:00:19.442
+with verified formal
+
+00:00:19.253 --> 00:00:19.937
+answers
+
+00:00:20.197 --> 00:00:21.458
+eight thousand fifty-eight
+
+00:00:21.270 --> 00:00:22.602
+demonstrations drawn
+
+00:00:22.414 --> 00:00:23.616
+from four thousand
+
+00:00:23.428 --> 00:00:24.890
+one hundred thirty-nine
+
+00:00:24.702 --> 00:00:25.503
+theorems
+
+00:00:26.030 --> 00:00:27.338
+For Qwen3 .
+
+00:00:27.162 --> 00:00:28.730
+8-27B
+
+00:00:28.931 --> 00:00:29.992
+pass at four
+
+00:00:29.804 --> 00:00:31.065
+rose from thirty-nine
+
+00:00:30.877 --> 00:00:31.961
+percent to over
+
+00:00:31.773 --> 00:00:33.070
+seventy percent on
+
+00:00:32.881 --> 00:00:34.048
+miniF2F
+
+00:00:34.249 --> 00:00:35.251
+and from under
+
+00:00:35.063 --> 00:00:36.183
+nine to twenty-two
+
+00:00:35.995 --> 00:00:37.515
+percent on ProofNet
+
+00:00:38.046 --> 00:00:39.060
+Full story on
+
+00:00:38.871 --> 00:00:39.767
+the dashboard

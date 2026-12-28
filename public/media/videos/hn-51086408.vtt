@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.423
+A backdoor hid
+
+00:00:01.234 --> 00:00:02.897
+inside Debian's anacron
+
+00:00:03.414 --> 00:00:04.522
+Google discovered a
+
+00:00:04.334 --> 00:00:05.607
+backdoor in Debian
+
+00:00:05.419 --> 00:00:06.468
+Linux during an
+
+00:00:06.303 --> 00:00:07.246
+audit of Debian
+
+00:00:07.058 --> 00:00:07.777
+packages
+
+00:00:07.907 --> 00:00:09.534
+affecting anacron versions
+
+00:00:09.346 --> 00:00:10.265
+two point three
+
+00:00:10.077 --> 00:00:11.562
+dash forty-six through
+
+00:00:11.374 --> 00:00:12.281
+fifty-three
+
+00:00:12.814 --> 00:00:13.851
+The backdoor lets
+
+00:00:13.663 --> 00:00:14.653
+an attacker run
+
+00:00:14.465 --> 00:00:15.962
+a four-kilobyte payload
+
+00:00:15.821 --> 00:00:16.976
+matching a specific
+
+00:00:16.788 --> 00:00:17.790
+hash as root
+
+00:00:17.929 --> 00:00:19.084
+The payload itself
+
+00:00:18.896 --> 00:00:19.756
+is unknown
+
+00:00:19.839 --> 00:00:21.195
+presumably a stager
+
+00:00:21.007 --> 00:00:21.950
+for more code
+
+00:00:22.478 --> 00:00:23.562
+It arrived inside
+
+00:00:23.374 --> 00:00:24.199
+a bug fix
+
+00:00:24.023 --> 00:00:25.237
+adding hash checking
+
+00:00:25.131 --> 00:00:26.263
+and Bruce Schneier
+
+00:00:26.075 --> 00:00:27.572
+hopes automatic AI
+
+00:00:27.384 --> 00:00:28.692
+vulnerability finding
+
+00:00:28.504 --> 00:00:29.305
+will make such
+
+00:00:29.117 --> 00:00:30.661
+backdoors far harder
+
+00:00:30.473 --> 00:00:31.369
+to slip in
+
+00:00:31.902 --> 00:00:32.916
+Full story on
+
+00:00:32.727 --> 00:00:33.623
+the dashboard
