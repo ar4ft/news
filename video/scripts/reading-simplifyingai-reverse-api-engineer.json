@@ -1,0 +1,21 @@
+{
+  "hook": "Any website, turned into an API",
+  "hookText": "Any website, turned into an API",
+  "beats": [
+    {
+      "say": "Reverse API Engineer records how a website talks to its servers, then has an AI model write a clean, typed API client for it.",
+      "visual": 0
+    },
+    {
+      "say": "You ask in plain English from Claude Code, Codex, Cursor, or OpenCode, and get a working client in Python, TypeScript, Go, or other languages.",
+      "visual": 1
+    },
+    {
+      "say": "Version 0.19.0 adds isolated runs, plus a command-line tool and an MCP server for every site it reverse engineers. The tool itself is free.",
+      "visual": 0,
+      "stat": "0.19.0",
+      "statLabel": "latest version"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

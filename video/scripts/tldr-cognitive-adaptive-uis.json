@@ -1,0 +1,19 @@
+{
+  "hook": "Interfaces that read your headspace",
+  "hookText": "Interfaces that read your headspace",
+  "beats": [
+    {
+      "say": "Cognitive-Adaptive UIs infer your current cognitive mode from subtle browser behavioral signals, then use an AI to adapt the interface over multiple interactions.",
+      "visual": 0
+    },
+    {
+      "say": "The same person browses casually one moment and verifies carefully the next, and these interfaces shift between atmosphere and structured detail to match.",
+      "visual": 1
+    },
+    {
+      "say": "They fit multi-screen, high-consideration web apps best; for focused single-purpose utilities, a fixed muscle-memory layout is almost always the better design choice.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

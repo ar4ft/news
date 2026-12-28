@@ -1,0 +1,19 @@
+{
+  "hook": "An agent in a sandbox, keys outside",
+  "hookText": "An agent in a sandbox, keys outside",
+  "beats": [
+    {
+      "say": "NVIDIA open-sourced NOCA, a toolkit for AI agents that use a computer the way a person does: desktop, browser, and terminal included.",
+      "visual": 0
+    },
+    {
+      "say": "The agent runs inside an OpenShell sandbox with file and network limits, controlling a separate target machine instead of the computer it runs on.",
+      "visual": 0
+    },
+    {
+      "say": "API keys and credentials stay on the host and never enter the sandbox, so the agent itself never holds them. NVIDIA calls it experimental research tooling.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

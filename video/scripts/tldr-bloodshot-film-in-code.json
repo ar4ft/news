@@ -1,0 +1,21 @@
+{
+  "hook": "Write a film. Compile it.",
+  "hookText": "Write a film. Compile it.",
+  "beats": [
+    {
+      "say": "Bloodshot puts 3D modeling, path tracing, simulation, 2D motion graphics, compositing, editing, and sound mixing into one codebase, so you write a film in code.",
+      "visual": 0
+    },
+    {
+      "say": "Each film compiles into a single native binary of about five megabytes, instead of clicking through five different apps to assemble the same result.",
+      "visual": 0,
+      "stat": "~5 MB",
+      "statLabel": "per compiled film"
+    },
+    {
+      "say": "Every frame renders independently with deterministic output, so frames can be previewed, verified, or split across machines in any order with identical pixels and audio.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

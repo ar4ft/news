@@ -1,0 +1,19 @@
+{
+  "hook": "Amazon may let rival agents shop",
+  "hookText": "Amazon may let rival agents shop",
+  "beats": [
+    {
+      "say": "Amazon is discussing deals to connect its store to AI agents built by Meta and OpenAI, two companies whose agents it currently blocks.",
+      "visual": 0
+    },
+    {
+      "say": "No agreement has been announced, progress is reportedly slow, and the talks center on data collection, fees, and advertising.",
+      "visual": 1
+    },
+    {
+      "say": "Its first outside deal, with Instinct, lets the assistant recommend products while shoppers still pay on Amazon, showing the terms Amazon accepts so far.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

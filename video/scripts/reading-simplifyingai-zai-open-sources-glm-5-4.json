@@ -1,0 +1,23 @@
+{
+  "hook": "A looped model, now open weights",
+  "hookText": "A looped model, now open weights",
+  "beats": [
+    {
+      "say": "Z.ai has put the weights of GLM-5.4 on Hugging Face, a month after launching the model in its own apps and API.",
+      "visual": 0
+    },
+    {
+      "say": "Its Loop Transformer runs the twenty-eight middle layers twice for every token, reaching intelligence comparable to models of two to three trillion parameters.",
+      "visual": 1,
+      "stat": "28 layers",
+      "statLabel": "run twice per token"
+    },
+    {
+      "say": "The seven-hundred-fifty-four-billion-parameter model handles one million tokens of context and image input, and ranks first among open-weight models on KingBench 4.",
+      "visual": 0,
+      "stat": "754B",
+      "statLabel": "parameters, 1M context"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

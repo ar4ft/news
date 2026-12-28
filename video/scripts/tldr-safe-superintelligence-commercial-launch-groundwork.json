@@ -1,0 +1,21 @@
+{
+  "hook": "The secretive lab is filing trademarks",
+  "hookText": "The secretive lab is filing trademarks",
+  "beats": [
+    {
+      "say": "Safe Superintelligence, founded by former OpenAI chief scientist Ilya Sutskever, has spent two years saying it would skip conventional product cycles entirely.",
+      "visual": 0,
+      "stat": "2 years",
+      "statLabel": "of saying no products"
+    },
+    {
+      "say": "Now a growing series of trademark filings in the US, UK, and Europe covers AI software and services, including software-as-a-service and AI-as-a-service offerings.",
+      "visual": 1
+    },
+    {
+      "say": "No product launch has been announced, and the filings may simply extend existing protections, but they suggest the secretive company is preparing for a possible commercial offering.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

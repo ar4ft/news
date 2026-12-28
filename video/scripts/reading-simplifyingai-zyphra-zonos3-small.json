@@ -1,0 +1,23 @@
+{
+  "hook": "One open model speaks and listens",
+  "hookText": "One open model speaks and listens",
+  "beats": [
+    {
+      "say": "Zyphra's ZONOS3-Small turns text into speech, transcribes recordings, and answers questions about what it hears, all from one single open-weight model.",
+      "visual": 1
+    },
+    {
+      "say": "It clones a voice from up to two hundred forty seconds of reference audio, or designs a brand new one from a written description.",
+      "visual": 2,
+      "stat": "240s",
+      "statLabel": "of reference audio"
+    },
+    {
+      "say": "The sixty-one-billion-parameter mixture-of-experts model scores 79.4 percent on Big Bench Audio, though running it yourself takes an eighty-gigabyte GPU.",
+      "visual": 3,
+      "stat": "79.4%",
+      "statLabel": "Big Bench Audio"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

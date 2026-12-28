@@ -1,0 +1,19 @@
+{
+  "hook": "Nvidia wants to rival its customers",
+  "hookText": "Nvidia wants to rival its customers",
+  "beats": [
+    {
+      "say": "Jensen Huang says Nvidia is going to be a frontier AI model company, frontier not just in language but in physical AI, robotics, biology, and transportation.",
+      "visual": 0
+    },
+    {
+      "say": "Nvidia plans open foundation models close to leading proprietary systems, while retaining ownership of its AI hardware and renting it out to customers.",
+      "visual": 1
+    },
+    {
+      "say": "That could put Nvidia in direct competition with its largest customers, and potentially turn it into one of the world's biggest recipients of recurring revenue.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
