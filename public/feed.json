@@ -76097,6 +76097,238 @@
       "url": "https://www.morningbrew.com/stories/you-didnt-see-these-big-business-moves-coming",
       "createdAt": "2026-12-27T11:05:39Z",
       "updatedAt": "2026-12-27T11:05:39Z"
+    },
+    {
+      "id": "hn:51080492",
+      "section": "news",
+      "type": "news",
+      "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+      "description": "Researchers use a Lean formalization of the Riemann Hypothesis to push Qwen's math abilities further, according to the paper's title.",
+      "content": "Researchers use a Lean formalization of the Riemann Hypothesis to push Qwen's math abilities further, according to the paper's title.\n\n[Read the article](https://arxiv.org/abs/2612.32252)\n\n[HN discussion](https://news.ycombinator.com/item?id=51080492)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "kakedadaba",
+      "url": "https://arxiv.org/abs/2612.32252",
+      "createdAt": "2026-12-28T01:49:16Z",
+      "updatedAt": "2026-12-28T01:49:16Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51079804",
+      "section": "news",
+      "type": "news",
+      "title": "AI in 2050: Three obsessions and a utopia",
+      "description": "A Royal Society opinion piece looks ahead to AI in 2050 through three obsessions and a utopia.",
+      "content": "A Royal Society opinion piece looks ahead to AI in 2050 through three obsessions and a utopia.\n\n[Read the article](https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51079804)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "andsoitis",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "createdAt": "2026-12-28T00:19:36Z",
+      "updatedAt": "2026-12-28T00:19:36Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51080911",
+      "section": "news",
+      "type": "news",
+      "title": "My Little Software Factory",
+      "description": "A developer describes their little software factory and how they build software with it.",
+      "content": "A developer describes their little software factory and how they build software with it.\n\n[Read the article](https://obryant.dev/p/little-software-factory/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51080911)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "jacobobryant",
+      "url": "https://obryant.dev/p/little-software-factory/",
+      "createdAt": "2026-12-28T02:42:00Z",
+      "updatedAt": "2026-12-28T02:42:00Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51079811",
+      "section": "news",
+      "type": "news",
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "description": "A project runs neural networks inside Super Mario Bros. by exploiting arbitrary code execution.",
+      "content": "A project runs neural networks inside Super Mario Bros. by exploiting arbitrary code execution.\n\n[Read the article](https://echo.ls/smb1-ace/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51079811)",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "maplet",
+      "url": "https://echo.ls/smb1-ace/",
+      "createdAt": "2026-12-28T00:21:13Z",
+      "updatedAt": "2026-12-28T00:21:13Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51080118",
+      "section": "news",
+      "type": "news",
+      "title": "Why people don't use RSS readers",
+      "description": "An essay asks why people don't use RSS readers, despite the format's long history.",
+      "content": "An essay asks why people don't use RSS readers, despite the format's long history.\n\n[Read the article](https://dynomight.net/feed-readers/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51080118)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "Curiositry",
+      "url": "https://dynomight.net/feed-readers/",
+      "createdAt": "2026-12-28T01:08:01Z",
+      "updatedAt": "2026-12-28T01:08:01Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51085152",
+      "section": "news",
+      "type": "news",
+      "title": "Exploring CPU Caches",
+      "description": "A hands-on exploration of how CPU caches behave and why they matter for performance.",
+      "content": "A hands-on exploration of how CPU caches behave and why they matter for performance.\n\n[Read the article](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51085152)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "dalvrosa",
+      "url": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+      "createdAt": "2026-12-28T10:30:31Z",
+      "updatedAt": "2026-12-28T10:30:31Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51086408",
+      "section": "news",
+      "type": "news",
+      "title": "Backdoor in Debian Linux",
+      "description": "Bruce Schneier writes about a backdoor found in Debian Linux.",
+      "content": "Bruce Schneier writes about a backdoor found in Debian Linux.\n\n[Read the article](https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51086408)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "ndr",
+      "url": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "createdAt": "2026-12-28T12:22:57Z",
+      "updatedAt": "2026-12-28T12:22:57Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51083908",
+      "section": "news",
+      "type": "news",
+      "title": "Playing Chess with Astra and Fable",
+      "description": "An account of playing chess with the Astra and Fable AI models.",
+      "content": "An account of playing chess with the Astra and Fable AI models.\n\n[Read the article](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51083908)",
+      "topics": [
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "NigelTufnel",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "createdAt": "2026-12-28T08:31:20Z",
+      "updatedAt": "2026-12-28T08:31:20Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352",
+      "section": "news",
+      "type": "news",
+      "title": "Why a 12B Model Fine Tunes in 7.73 GB With QLoRA",
+      "description": "Full fine-tuning, LoRA and QLoRA compared on one 12B model, bringing memory use down from 192 GB to 7.73 GB.",
+      "content": "Full fine-tuning, LoRA and QLoRA compared on one 12B model, bringing memory use down from 192 GB to 7.73 GB.\n\n[Read the article](https://medium.com/@rajeshmane711/why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352?source=rss------machine_learning-5)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@rajeshmane711/why-a-12b-model-fine-tunes-in-7-73-gb-with-qlora-8a872390f352?source=rss------machine_learning-5",
+      "createdAt": "2026-12-28T12:31:02Z",
+      "updatedAt": "2026-12-28T12:31:02Z",
+      "status": "inbox",
+      "author": "Rajesh Mane"
+    },
+    {
+      "id": "reading:medium-grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-50c25ed3f6a4",
+      "section": "news",
+      "type": "news",
+      "title": "Grading an agent migration with mutations aimed at its own rules",
+      "description": "Eleven lost checks across 25 modules migrated from XCTest to Swift Testing, all hiding in waits and counts.",
+      "content": "Eleven lost checks across 25 modules migrated from XCTest to Swift Testing, all hiding in waits and counts.\n\n[Read the article](https://medium.com/ios-ic-weekly/grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-50c25ed3f6a4?source=rss------ios-5)",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/ios-ic-weekly/grading-an-agent-migration-with-mutations-aimed-at-its-own-rules-50c25ed3f6a4?source=rss------ios-5",
+      "createdAt": "2026-12-28T09:36:01Z",
+      "updatedAt": "2026-12-28T09:36:01Z",
+      "status": "inbox",
+      "author": "Xiangyu"
+    },
+    {
+      "id": "reading:medium-more-tools-made-the-agent-worse-70be8df5fbdc",
+      "section": "news",
+      "type": "news",
+      "title": "More Tools Made the Agent Worse",
+      "description": "Connecting seven servers to an agent in one afternoon made it worse, not smarter, by dinner.",
+      "content": "Connecting seven servers to an agent in one afternoon made it worse, not smarter, by dinner.\n\n[Read the article](https://medium.com/@huraizart123/more-tools-made-the-agent-worse-70be8df5fbdc?source=rss------machine_learning-5)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@huraizart123/more-tools-made-the-agent-worse-70be8df5fbdc?source=rss------machine_learning-5",
+      "createdAt": "2026-12-28T12:19:45Z",
+      "updatedAt": "2026-12-28T12:19:45Z",
+      "status": "inbox",
+      "author": "Muhammad Huraiz Asghar"
+    },
+    {
+      "id": "reading:wired-expired-tired-wired-ai-has-made-math-spicy",
+      "section": "news",
+      "type": "news",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "description": "In 2026, AI came for the mathematicians, raising the question of whether anyone is safe.",
+      "content": "In 2026, AI came for the mathematicians, raising the question of whether anyone is safe.\n\n[Read the article](https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "createdAt": "2026-12-28T11:00:00Z",
+      "updatedAt": "2026-12-28T11:00:00Z",
+      "status": "inbox",
+      "author": "Paresh Dave, Isabella Ward"
+    },
+    {
+      "id": "reading:inc-91459097",
+      "section": "news",
+      "type": "news",
+      "title": "A New Rival to .com Is Arriving After 30 Years, but Most Businesses Can’t Buy It Yet",
+      "description": "A new rival to .com is arriving after 30 years, but most businesses can't buy .web sites yet.",
+      "content": "A new rival to .com is arriving after 30 years, but most businesses can't buy .web sites yet.\n\n[Read the article](https://www.inc.com/ray-fernandez/web-domain-extension-com-small-businesses-cant-buy/91459097)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.inc.com/ray-fernandez/web-domain-extension-com-small-businesses-cant-buy/91459097",
+      "createdAt": "2026-12-28T06:00:00Z",
+      "updatedAt": "2026-12-28T06:00:00Z",
+      "status": "inbox",
+      "author": "Ray Fernandez"
     }
   ]
 }
