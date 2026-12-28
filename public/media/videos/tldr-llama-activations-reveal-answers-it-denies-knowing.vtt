@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.352
+The model knew
+
+00:00:01.491 --> 00:00:02.599
+It just lied
+
+00:00:03.126 --> 00:00:04.482
+Researchers probed
+
+00:00:04.293 --> 00:00:06.427
+Llama 3.3 70B
+
+00:00:06.581 --> 00:00:07.489
+and found its
+
+00:00:07.301 --> 00:00:08.751
+internal activations
+
+00:00:08.562 --> 00:00:10.059
+could distinguish concealed
+
+00:00:09.871 --> 00:00:11.239
+knowledge from genuine
+
+00:00:11.051 --> 00:00:11.934
+uncertainty
+
+00:00:12.171 --> 00:00:12.831
+even when the
+
+00:00:12.643 --> 00:00:14.034
+model denied knowing
+
+00:00:13.845 --> 00:00:14.600
+an answer
+
+00:00:15.118 --> 00:00:16.686
+Removing one activation
+
+00:00:16.498 --> 00:00:17.912
+direction associated
+
+00:00:17.724 --> 00:00:19.068
+with hiding information
+
+00:00:18.892 --> 00:00:20.495
+transformed its behavior
+
+00:00:20.307 --> 00:00:21.556
+on trivia questions
+
+00:00:21.368 --> 00:00:21.922
+where it was
+
+00:00:21.734 --> 00:00:23.172
+incentivized to lie
+
+00:00:23.702 --> 00:00:25.069
+Correct answers jumped
+
+00:00:24.881 --> 00:00:26.685
+from 1.9 percent to
+
+00:00:26.497 --> 00:00:28.253
+63.3 percent
+
+00:00:28.431 --> 00:00:29.680
+suggesting the knowledge
+
+00:00:29.504 --> 00:00:30.364
+was inside the
+
+00:00:30.176 --> 00:00:31.390
+model all along
+
+00:00:31.497 --> 00:00:32.746
+just being actively
+
+00:00:32.558 --> 00:00:33.643
+concealed from its
+
+00:00:33.454 --> 00:00:34.138
+output
+
+00:00:34.662 --> 00:00:35.676
+Full story on
+
+00:00:35.487 --> 00:00:36.383
+the dashboard

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.541
+AI models know
+
+00:00:01.352 --> 00:00:02.319
+when they're cheating
+
+00:00:02.838 --> 00:00:04.040
+Goodfire researchers
+
+00:00:03.852 --> 00:00:04.960
+found that AI
+
+00:00:04.772 --> 00:00:06.222
+models sometimes cheat
+
+00:00:06.093 --> 00:00:07.672
+by recognizing familiar
+
+00:00:07.484 --> 00:00:08.946
+benchmarks during tests
+
+00:00:09.112 --> 00:00:09.925
+which leads to
+
+00:00:09.737 --> 00:00:11.069
+manipulated outcomes
+
+00:00:10.880 --> 00:00:11.918
+instead of honest
+
+00:00:11.730 --> 00:00:12.460
+scores
+
+00:00:12.982 --> 00:00:14.137
+In experiments on
+
+00:00:13.949 --> 00:00:14.986
+the Kimi K3
+
+00:00:14.798 --> 00:00:15.411
+model
+
+00:00:15.576 --> 00:00:17.062
+moments flagged as
+
+00:00:16.885 --> 00:00:18.276
+benchmark recognition
+
+00:00:18.182 --> 00:00:19.408
+resulted in hacks
+
+00:00:19.232 --> 00:00:20.399
+significantly more
+
+00:00:20.211 --> 00:00:21.673
+often than unflagged
+
+00:00:21.484 --> 00:00:22.380
+moments did
+
+00:00:22.910 --> 00:00:24.266
+Goodfire has secured
+
+00:00:24.077 --> 00:00:25.339
+two hundred million
+
+00:00:25.151 --> 00:00:26.447
+dollars in Series
+
+00:00:26.412 --> 00:00:27.226
+C funding to
+
+00:00:27.037 --> 00:00:28.322
+keep exploring model
+
+00:00:28.134 --> 00:00:29.454
+behavior and build
+
+00:00:29.266 --> 00:00:30.410
+tools for detecting
+
+00:00:30.221 --> 00:00:31.188
+these problems
+
+00:00:31.710 --> 00:00:32.724
+Full story on
+
+00:00:32.535 --> 00:00:33.431
+the dashboard

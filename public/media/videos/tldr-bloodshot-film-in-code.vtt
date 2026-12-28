@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.364
+Write a film
+
+00:00:01.503 --> 00:00:02.375
+Compile it
+
+00:00:02.910 --> 00:00:04.384
+Bloodshot puts 3D
+
+00:00:04.195 --> 00:00:05.952
+modeling path tracing
+
+00:00:05.893 --> 00:00:06.801
+simulation
+
+00:00:07.037 --> 00:00:08.593
+2D motion graphics
+
+00:00:08.677 --> 00:00:09.525
+compositing
+
+00:00:09.643 --> 00:00:10.928
+editing and sound
+
+00:00:10.740 --> 00:00:11.695
+mixing into one
+
+00:00:11.507 --> 00:00:12.214
+codebase
+
+00:00:12.391 --> 00:00:13.016
+so you write
+
+00:00:12.827 --> 00:00:13.487
+a film in
+
+00:00:13.299 --> 00:00:13.924
+code
+
+00:00:14.446 --> 00:00:15.719
+Each film compiles
+
+00:00:15.531 --> 00:00:16.474
+into a single
+
+00:00:16.286 --> 00:00:17.311
+native binary of
+
+00:00:17.123 --> 00:00:18.502
+about five megabytes
+
+00:00:18.632 --> 00:00:19.705
+instead of clicking
+
+00:00:19.517 --> 00:00:20.589
+through five different
+
+00:00:20.401 --> 00:00:21.486
+apps to assemble
+
+00:00:21.297 --> 00:00:22.394
+the same result
+
+00:00:22.934 --> 00:00:24.148
+Every frame renders
+
+00:00:23.972 --> 00:00:24.985
+independently with
+
+00:00:24.797 --> 00:00:26.176
+deterministic output
+
+00:00:26.377 --> 00:00:27.474
+so frames can
+
+00:00:27.285 --> 00:00:28.146
+be previewed
+
+00:00:28.276 --> 00:00:29.903
+verified or split
+
+00:00:29.715 --> 00:00:30.929
+across machines in
+
+00:00:30.823 --> 00:00:31.742
+any order with
+
+00:00:31.554 --> 00:00:33.063
+identical pixels and
+
+00:00:32.875 --> 00:00:33.523
+audio
+
+00:00:34.062 --> 00:00:35.076
+Full story on
+
+00:00:34.887 --> 00:00:35.783
+the dashboard
