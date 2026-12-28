@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.541
+Ansible's official
+
+00:00:01.352 --> 00:00:02.814
+registry was breached
+
+00:00:03.342 --> 00:00:04.780
+On December twenty-sixth
+
+00:00:04.840 --> 00:00:06.207
+security firm Lava
+
+00:00:06.019 --> 00:00:07.103
+found an attacker
+
+00:00:07.116 --> 00:00:07.775
+had used a
+
+00:00:07.587 --> 00:00:09.132
+zero-day to compromise
+
+00:00:09.026 --> 00:00:10.759
+Ansible Galaxy's production
+
+00:00:10.571 --> 00:00:11.514
+infrastructure
+
+00:00:12.046 --> 00:00:12.989
+That raises the
+
+00:00:12.801 --> 00:00:13.956
+risk of malicious
+
+00:00:13.768 --> 00:00:15.123
+updates flowing through
+
+00:00:14.935 --> 00:00:16.137
+trusted collections
+
+00:00:15.973 --> 00:00:16.951
+across the whole
+
+00:00:16.763 --> 00:00:17.600
+registry
+
+00:00:18.134 --> 00:00:19.254
+Lava reported it
+
+00:00:19.066 --> 00:00:19.832
+to Red Hat
+
+00:00:19.643 --> 00:00:20.622
+the same day
+
+00:00:20.740 --> 00:00:21.683
+and users should
+
+00:00:21.507 --> 00:00:23.098
+audit collections downloaded
+
+00:00:22.910 --> 00:00:24.242
+since December seventh
+
+00:00:24.396 --> 00:00:25.563
+including automated
+
+00:00:25.375 --> 00:00:26.412
+pipeline pulls
+
+00:00:26.551 --> 00:00:28.107
+Verify checksums against
+
+00:00:27.919 --> 00:00:29.192
+the values recorded
+
+00:00:29.287 --> 00:00:30.407
+when each release
+
+00:00:30.218 --> 00:00:31.668
+was originally approved
+
+00:00:31.480 --> 00:00:32.376
+by your team
+
+00:00:32.910 --> 00:00:33.924
+Full story on
+
+00:00:33.735 --> 00:00:34.631
+the dashboard

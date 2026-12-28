@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.812
+Span finally works
+
+00:00:01.635 --> 00:00:03.534
+inside generic APIs
+
+00:00:04.062 --> 00:00:06.031
+Span and ReadOnlySpan
+
+00:00:05.843 --> 00:00:06.762
+could never be
+
+00:00:06.574 --> 00:00:08.047
+generic type arguments
+
+00:00:08.189 --> 00:00:09.415
+because ref structs
+
+00:00:09.227 --> 00:00:10.441
+must not escape
+
+00:00:10.253 --> 00:00:11.090
+to the managed
+
+00:00:10.902 --> 00:00:11.432
+heap
+
+00:00:11.950 --> 00:00:13.341
+C sharp thirteen
+
+00:00:13.153 --> 00:00:14.131
+adds the allows
+
+00:00:13.943 --> 00:00:15.240
+ref struct constraint
+
+00:00:15.323 --> 00:00:16.454
+telling the compiler
+
+00:00:16.266 --> 00:00:17.398
+a type parameter
+
+00:00:17.221 --> 00:00:18.412
+might be stack-only
+
+00:00:18.271 --> 00:00:19.143
+while keeping the
+
+00:00:18.955 --> 00:00:20.051
+safety rules
+
+00:00:20.582 --> 00:00:21.879
+That lets libraries
+
+00:00:21.691 --> 00:00:22.905
+like string Create
+
+00:00:22.716 --> 00:00:24.202
+accept span-based state
+
+00:00:24.132 --> 00:00:25.581
+without heap allocations
+
+00:00:25.653 --> 00:00:27.044
+cutting garbage collection
+
+00:00:26.856 --> 00:00:28.329
+pressure in high-throughput
+
+00:00:28.141 --> 00:00:28.942
+systems
+
+00:00:29.082 --> 00:00:30.437
+For library authors
+
+00:00:30.249 --> 00:00:31.852
+building performance-sensitive
+
+00:00:31.664 --> 00:00:32.548
+infrastructure
+
+00:00:32.808 --> 00:00:33.987
+this small constraint
+
+00:00:33.810 --> 00:00:35.331
+removes a long-standing
+
+00:00:35.143 --> 00:00:36.440
+design limitation
+
+00:00:36.966 --> 00:00:37.980
+Full story on
+
+00:00:37.791 --> 00:00:38.687
+the dashboard

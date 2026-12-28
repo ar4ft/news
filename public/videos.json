@@ -2,6 +2,200 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51055323",
+      "feedId": "hn:51055323",
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@544778b1c34bf27e3735a57f0e81e7716097661c/hn-51055323.mp4",
+      "poster": "media/videos/hn-51055323.jpg",
+      "captions": "media/videos/hn-51055323.vtt",
+      "duration": 32.95,
+      "transcript": "Portable Ruby for computers and smartphones Making Ruby software for people who cannot or will not install Ruby has always been difficult, outside of web apps. Outfit one point zero launches with builds for Ruby four point one, plus a daily build of Ruby's latest master. The builds cover GNU Linux and Windows on ARM and x86, and macOS on Apple Silicon, with more announcements through January fifth. It is Ruby you can hand to people who just want it to run. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:43:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans",
+      "feedId": "reading:wired-why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station",
+      "title": "Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@23c2c2f60a60147c7783fdff708ab4d64fe5b6e7/reading-wired-why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans.mp4",
+      "poster": "media/videos/reading-wired-why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans.jpg",
+      "captions": "media/videos/reading-wired-why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans.vtt",
+      "duration": 37.24,
+      "transcript": "Self-driving trash cans with puppy-dog eyes This fall, brightly colored self-driving trash cans were set loose inside the ticket gates at Tokyo's Shinjuku Station. They roll on four wheels with separate recycling receptacles and animated puppy-dog eyes, wandering between platforms during daylight hours. They move at about zero point six miles per hour, stop for obstacles within one meter, and run about twelve hours per charge. Their slow, gentle pace makes crowded-station testing possible while gathering real data on autonomous navigation. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:42:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51086720",
+      "feedId": "hn:51086720",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0bfb4855b93f606952e759f3205f3cd33df4d8f2/hn-51086720.mp4",
+      "poster": "media/videos/hn-51086720.jpg",
+      "captions": "media/videos/hn-51086720.vtt",
+      "duration": 37.58,
+      "transcript": "FastAPI now speaks MCP natively FastAPI now supports the Model Context Protocol, powered by FastMCP, so you can add an MCP server to your application. MCP lets AI applications discover and use tools a server provides, like checking how many units of an item are in stock. For simple functions, the same code can serve as both an MCP tool and a regular API path operation. That makes exposing existing API functions to AI agents remarkably straightforward for Python developers everywhere. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:42:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91460535",
+      "feedId": "reading:inc-91460535",
+      "title": "After 2 Months, the iPhone Duo is Still Weird and Quirky. That’s Why It’s So Good",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://www.inc.com/jason-aten/after-2-months-the-iphone-duo-is-still-weird-and-quirky-thats-why-its-so-good/91460535",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a6b21bf1c2905e8ad06f5bc782dad239528cdda5/reading-inc-91460535.mp4",
+      "poster": "media/videos/reading-inc-91460535.jpg",
+      "captions": "media/videos/reading-inc-91460535.vtt",
+      "duration": 31.82,
+      "transcript": "Two months with Apple's foldable iPhone Duo Two months in, Apple's foldable iPhone Duo is still weird and quirky, and this review says that is exactly why it is so good. The foldable iPhone is not perfect, but it is delightful for all the right reasons, according to the verdict. Sometimes the strange first-generation device is the one people actually love using every day. After two months of daily use, the quirks have become the charm rather than the compromise. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:41:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51090336",
+      "feedId": "hn:51090336",
+      "title": "Claymation with Three.js",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/fournarin/claymation",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c689ae732e76e485448f42e02b4002517029aed2/hn-51090336.mp4",
+      "poster": "media/videos/hn-51090336.jpg",
+      "captions": "media/videos/hn-51090336.vtt",
+      "duration": 28.96,
+      "transcript": "Claymation, rendered live in your browser This is a clay kit for Three.js and your coding agent, bringing a handmade claymation look to real-time 3D scenes. You can draw your own scene in the browser with nothing to install and nothing uploaded, and it even works on a phone. In the author's test runs, an agent built a scene in three to twenty-one minutes, making its films without a browser or a screen. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:41:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51090466",
+      "feedId": "hn:51090466",
+      "title": "Major breach of Ansible's official registry",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e9f21e2939a90e6c9ab6978644b0f622db9f2a05/hn-51090466.mp4",
+      "poster": "media/videos/hn-51090466.jpg",
+      "captions": "media/videos/hn-51090466.vtt",
+      "duration": 35.66,
+      "transcript": "Ansible's official registry was breached On December twenty-sixth, security firm Lava found an attacker had used a zero-day to compromise Ansible Galaxy's production infrastructure. That raises the risk of malicious updates flowing through trusted collections across the whole registry. Lava reported it to Red Hat the same day, and users should audit collections downloaded since December seventh, including automated pipeline pulls. Verify checksums against the values recorded when each release was originally approved by your team. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:40:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51091536",
+      "feedId": "hn:51091536",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fe4781b0fbdb97026195f111af044fdc332be8dd/hn-51091536.mp4",
+      "poster": "media/videos/hn-51091536.jpg",
+      "captions": "media/videos/hn-51091536.vtt",
+      "duration": 34.87,
+      "transcript": "Mistral breach: rotate your credentials Mistral AI has confirmed unauthorized access to a limited number of its Vibe sandboxes created on November third and fourth. Only sandboxes active during the attack could be reached; ones created before or after were not affected. Mistral began emailing affected customers on December twenty-fourth, urging them to revoke or rotate any secrets stored in those temporary environments. Anyone who stored secrets there should treat them as exposed and rotate them right away. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:39:54Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51093131",
+      "feedId": "hn:51093131",
+      "title": "The Mind of a DeepSeek Engineer",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b24b2efad5a331b866a55d968843b81d3a565596/hn-51093131.mp4",
+      "poster": "media/videos/hn-51093131.jpg",
+      "captions": "media/videos/hn-51093131.vtt",
+      "duration": 37.84,
+      "transcript": "Inside the mind of a DeepSeek engineer Liu Shengyu is a DeepSeek researcher specializing in kernel development, and his year-end reflection is a window into Chinese AI engineering. He joined DeepSeek in April twenty twenty-five and delivered the primary attention kernel for DeepSeek V4.1. He writes about open versus closed models, the China-US AI race, and predicts AI will barrel through industry after industry in twenty twenty-seven. His perspective offers a rare, candid look from inside one of China's leading AI labs today. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:39:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51093501",
+      "feedId": "hn:51093501",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eb4239c3bcecad544b2ffcf60cb238533256effa/hn-51093501.mp4",
+      "poster": "media/videos/hn-51093501.jpg",
+      "captions": "media/videos/hn-51093501.vtt",
+      "duration": 32.87,
+      "transcript": "Linux man pages just lost their maintainer The Linux man-pages project is no longer maintained, and the reason is funding that never grew. Maintainer Alejandro Colomar says sponsorship stayed flat while inflation rose, and the sponsor count fell from five to three. He is asking companies that depend on the man pages, or his shadow project work, to step up and sponsor it. The documentation millions of developers rely on daily now depends on someone funding it. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:38:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363",
+      "feedId": "reading:medium-i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363bfdd99",
+      "title": "I put my Flutter app on a real iPhone without owning a Mac",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@m.osamanoor/i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363bfdd99",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@738a570b2023985bc5e86573d1222fc729448790/reading-medium-i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363.mp4",
+      "poster": "media/videos/reading-medium-i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363.jpg",
+      "captions": "media/videos/reading-medium-i-put-my-flutter-app-on-a-real-iphone-without-owning-a-mac-ea2363.vtt",
+      "duration": 30.23,
+      "transcript": "A Flutter iPhone app, no Mac required This developer builds a Flutter app on a Windows laptop, owns an iPhone seven, and has neither a Mac nor a paid developer account. GitHub Actions runs the build on a macOS machine, skipping signing; then Sideloadly on Windows signs it with a free Apple ID. The catch: with a free account the app stops opening after seven days, and you can sideload at most three apps at a time. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:37:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generi",
+      "feedId": "reading:medium-c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generic-apis-c1c11393a87b",
+      "title": "C# 13: The allows ref struct Constraint — Bringing Span Into Generic APIs",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@ravikumar.makwana/c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generic-apis-c1c11393a87b",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f9c2c67cf03bc96cfc806a6084dff9235c77b1dd/reading-medium-c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generi.mp4",
+      "poster": "media/videos/reading-medium-c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generi.jpg",
+      "captions": "media/videos/reading-medium-c-13-the-allows-ref-struct-constraint-bringing-span-t-into-generi.vtt",
+      "duration": 39.71,
+      "transcript": "Span finally works inside generic APIs Span and ReadOnlySpan could never be generic type arguments, because ref structs must not escape to the managed heap. C sharp thirteen adds the allows ref struct constraint, telling the compiler a type parameter might be stack-only while keeping the safety rules. That lets libraries like string Create accept span-based state without heap allocations, cutting garbage collection pressure in high-throughput systems. For library authors building performance-sensitive infrastructure, this small constraint removes a long-standing design limitation. Full story on the dashboard.",
+      "createdAt": "2026-12-28T23:37:26Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-simplifyingai-zyphra-zonos3-small",
       "feedId": "reading:simplifyingai-zyphra-zonos3-small",
       "title": "Zyphra Releases ZONOS3-Small, One Open Model That Speaks, Transcribes, and Understands Audio",
