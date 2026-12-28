@@ -1,0 +1,25 @@
+{
+  "hook": "Qwen's math jumped with verified proofs",
+  "hookText": "Qwen's math jumped with verified proofs",
+  "beats": [
+    {
+      "say": "Researchers turned a Lean formalization of the Riemann Hypothesis, spanning more than seventeen million lines, into training problems from intermediate theorems and unfinished proofs.",
+      "visual": 0,
+      "stat": "17M+",
+      "statLabel": "lines of Lean"
+    },
+    {
+      "say": "The resulting Riemann-8K dataset pairs reasoning with verified formal answers: eight thousand fifty-eight demonstrations drawn from four thousand one hundred thirty-nine theorems.",
+      "visual": 1,
+      "stat": "8,058",
+      "statLabel": "demonstrations"
+    },
+    {
+      "say": "For Qwen3.8-27B, pass at four rose from thirty-nine percent to over seventy percent on miniF2F, and from under nine to twenty-two percent on ProofNet.",
+      "visual": 0,
+      "stat": "70.49%",
+      "statLabel": "miniF2F pass@4"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

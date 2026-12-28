@@ -1,0 +1,21 @@
+{
+  "hook": "A rival to dot-com, after thirty years",
+  "hookText": "A rival to dot-com, after thirty years",
+  "beats": [
+    {
+      "say": "A new rival to the dot-com domain is arriving after thirty years, and it is called dot-web.",
+      "visual": 0,
+      "stat": "30 years",
+      "statLabel": "wait for a rival"
+    },
+    {
+      "say": "But there is a catch in the headline: most businesses can't buy these new sites yet, even as the new domains roll out.",
+      "visual": 0
+    },
+    {
+      "say": "Businesses are moving early to buy up dot-web sites anyway, betting the new extension could really matter for their presence online in the years ahead.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

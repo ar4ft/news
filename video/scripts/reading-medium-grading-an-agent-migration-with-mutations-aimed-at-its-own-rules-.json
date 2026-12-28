@@ -1,0 +1,25 @@
+{
+  "hook": "Eleven checks vanished in migration",
+  "hookText": "Eleven checks vanished in migration",
+  "beats": [
+    {
+      "say": "Agents migrated about twelve thousand iOS unit tests across twenty-five modules from XCTest to Swift Testing, with a judge script checking each module.",
+      "visual": 0,
+      "stat": "12,000",
+      "statLabel": "tests migrated"
+    },
+    {
+      "say": "Mutations aimed at the migration's own rules found eleven places where migrated tests stopped checking what the originals verified, eight involving callbacks firing twice.",
+      "visual": 0,
+      "stat": "11",
+      "statLabel": "lost checks"
+    },
+    {
+      "say": "The build, outcome diff and coverage report all passed on those tests. None of the eleven was a flipped value; the failures hid in waits and counts.",
+      "visual": 0,
+      "stat": "8 of 11",
+      "statLabel": "callback fired twice"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

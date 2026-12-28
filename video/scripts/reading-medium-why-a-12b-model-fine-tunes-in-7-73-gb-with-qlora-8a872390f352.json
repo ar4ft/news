@@ -1,0 +1,25 @@
+{
+  "hook": "Twelve billion weights, seven gigabytes",
+  "hookText": "Twelve billion weights, seven gigabytes",
+  "beats": [
+    {
+      "say": "Full fine-tuning a twelve-billion-weight model needs one hundred ninety-two gigabytes of GPU memory, because every weight carries gradients and optimizer states.",
+      "visual": 0,
+      "stat": "192 GB",
+      "statLabel": "full fine-tuning"
+    },
+    {
+      "say": "LoRA freezes the base weights and trains small adapters instead, cutting the total to twenty-five point five four gigabytes.",
+      "visual": 0,
+      "stat": "25.54 GB",
+      "statLabel": "with LoRA"
+    },
+    {
+      "say": "QLoRA stores the frozen base in four bits, bringing the total to seven point seven three gigabytes, fitting a sixteen-gigabyte GPU with room to spare.",
+      "visual": 0,
+      "stat": "7.73 GB",
+      "statLabel": "with QLoRA"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

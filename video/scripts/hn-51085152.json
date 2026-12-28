@@ -1,0 +1,25 @@
+{
+  "hook": "Memory access is four hundred cycles away",
+  "hookText": "Memory access is four hundred cycles away",
+  "beats": [
+    {
+      "say": "Modern hardware ticks past four gigahertz, but a main memory access takes about one hundred nanoseconds, roughly four hundred processor cycles.",
+      "visual": 0,
+      "stat": "100 ns",
+      "statLabel": "main memory access"
+    },
+    {
+      "say": "Each core here has thirty-two kibibytes of L1 data cache, one mebibyte of L2, and eight cores share sixteen mebibytes of L3.",
+      "visual": 0,
+      "stat": "16 MiB",
+      "statLabel": "shared L3"
+    },
+    {
+      "say": "Measured node times climb from under a nanosecond in L1 to one hundred seven nanoseconds once data spills past L3 into DRAM.",
+      "visual": 0,
+      "stat": "107 ns",
+      "statLabel": "DRAM node time"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

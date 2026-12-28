@@ -1,0 +1,23 @@
+{
+  "hook": "AI came for the mathematicians",
+  "hookText": "AI came for the mathematicians",
+  "beats": [
+    {
+      "say": "Wired calls math drama the sexiest drama of the year: in twenty twenty-six, AI came for the mathematicians, and nobody feels safe.",
+      "visual": 0,
+      "stat": "2026",
+      "statLabel": "year AI hit math"
+    },
+    {
+      "say": "Math's most famous open problem, the one hundred sixty-seven-year-old Riemann hypothesis, reportedly fell to an AI-generated proof the Friday before Thanksgiving.",
+      "visual": 1,
+      "stat": "167 years",
+      "statLabel": "age of the problem"
+    },
+    {
+      "say": "A separate all-human but incomplete attempt circulated too, and volunteers raced to fix it, proving humans still have something real to contribute this year.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

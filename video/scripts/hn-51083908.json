@@ -1,0 +1,23 @@
+{
+  "hook": "Chess against AI, illegal moves included",
+  "hookText": "Chess against AI, illegal moves included",
+  "beats": [
+    {
+      "say": "A player recounts chess games against the Astra and Fable models, including one game that ended early when Fable answered a check with an illegal move.",
+      "visual": 0
+    },
+    {
+      "say": "In another game, Fable returned an illegal move on move twenty-four, then had to be asked for a legal move without self-reflection.",
+      "visual": 0,
+      "stat": "24",
+      "statLabel": "move of illegal reply"
+    },
+    {
+      "say": "Despite blundering mate in one game, the author estimates Astra's classical chess strength at about nineteen hundred Elo.",
+      "visual": 0,
+      "stat": "~1900",
+      "statLabel": "estimated Elo"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

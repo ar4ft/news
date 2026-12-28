@@ -1,0 +1,25 @@
+{
+  "hook": "A neural net runs inside Super Mario Bros.",
+  "hookText": "A neural net runs inside Super Mario Bros.",
+  "beats": [
+    {
+      "say": "This project runs a tiny quantized four-input perceptron inside the unmodified Super Mario Bros. game loop, reading the game's memory live.",
+      "visual": 0,
+      "stat": "4-input",
+      "statLabel": "perceptron"
+    },
+    {
+      "say": "It works through arbitrary code execution, and the entire upload uses one thousand seven hundred ninety-seven bytes of the NES console's two thousand forty-eight bytes of CPU memory.",
+      "visual": 0,
+      "stat": "1,797",
+      "statLabel": "bytes used"
+    },
+    {
+      "say": "That memory is allocated in eight non-contiguous segments, squeezing a working neural network into a nineteen eighty-five game never designed for one.",
+      "visual": 0,
+      "stat": "8",
+      "statLabel": "memory segments"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

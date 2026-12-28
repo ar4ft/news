@@ -1,0 +1,23 @@
+{
+  "hook": "A backdoor hid inside Debian's anacron",
+  "hookText": "A backdoor hid inside Debian's anacron",
+  "beats": [
+    {
+      "say": "Google discovered a backdoor in Debian Linux during an audit of Debian packages, affecting anacron versions two point three dash forty-six through fifty-three.",
+      "visual": 0,
+      "stat": "2.3-46–53",
+      "statLabel": "affected versions"
+    },
+    {
+      "say": "The backdoor lets an attacker run a four-kilobyte payload matching a specific hash as root. The payload itself is unknown, presumably a stager for more code.",
+      "visual": 0,
+      "stat": "4 KB",
+      "statLabel": "payload size"
+    },
+    {
+      "say": "It arrived inside a bug fix adding hash checking, and Bruce Schneier hopes automatic AI vulnerability finding will make such backdoors far harder to slip in.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

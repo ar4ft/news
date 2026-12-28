@@ -1,0 +1,21 @@
+{
+  "hook": "AI in 2050, imagined as a utopia",
+  "hookText": "AI in 2050, imagined as a utopia",
+  "beats": [
+    {
+      "say": "A Royal Society opinion piece imagines twenty fifty, where AI has turned out exceptionally beneficial to society and medicine has come a long way.",
+      "visual": 0,
+      "stat": "2050",
+      "statLabel": "the year imagined"
+    },
+    {
+      "say": "Looking back, the mid twenty twenties seemed uncertain, and the first decade of agentic AI brought safety incidents, tighter identity mechanisms and soaring insurance premiums.",
+      "visual": 1
+    },
+    {
+      "say": "The piece argues the first industrial revolutions replaced our muscles, while this one reached for what makes us human, yet the old worries now seem exaggerated.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

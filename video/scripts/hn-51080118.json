@@ -1,0 +1,19 @@
+{
+  "hook": "Why nobody uses RSS readers",
+  "hookText": "Why nobody uses RSS readers",
+  "beats": [
+    {
+      "say": "An essay asks why people don't use RSS readers, and proposes laws for feed readers: first, thou shalt not have unread counts.",
+      "visual": 0
+    },
+    {
+      "say": "Second, never show a flat list of all recent posts. Third, avoid forcing the user to make difficult or annoying choices.",
+      "visual": 1
+    },
+    {
+      "say": "The argument is that tiny snippets can't handle complicated stuff, while formal papers can, but they are slow and kind of boring.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

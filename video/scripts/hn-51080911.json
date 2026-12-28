@@ -1,0 +1,19 @@
+{
+  "hook": "A home server became his software factory",
+  "hookText": "A home server became his software factory",
+  "beats": [
+    {
+      "say": "One developer runs a single-node k3s cluster on a physical home server, with Forgejo hosting git repos for all his apps and the cluster configuration itself.",
+      "visual": 0
+    },
+    {
+      "say": "He interacts with coding agents through an app, mostly on an Android tablet, while a daemon runs inside the dev container.",
+      "visual": 1
+    },
+    {
+      "say": "All his apps moved to the cluster, including a reader, a budgeting app and the publishing app behind his website, and he calls the workflow super convenient.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

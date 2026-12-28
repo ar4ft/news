@@ -1,0 +1,21 @@
+{
+  "hook": "More tools made the agent worse",
+  "hookText": "More tools made the agent worse",
+  "beats": [
+    {
+      "say": "This account starts with a simple experiment: connect seven servers to an AI agent in a single afternoon, expecting it to get smarter.",
+      "visual": 0,
+      "stat": "7",
+      "statLabel": "servers connected"
+    },
+    {
+      "say": "Instead, by dinner, the agent had gotten worse. The title says it plainly: more tools made the agent worse, not better.",
+      "visual": 0
+    },
+    {
+      "say": "It is a cautionary tale for anyone wiring up agents: adding capability is not the same as adding competence, and every tool has a cost.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
