@@ -1,0 +1,21 @@
+{
+  "hook": "AI found a nuclear flash in a 1968 photo",
+  "hookText": "A 1968 photo, a nuclear flash",
+  "beats": [
+    {
+      "say": "A photograph taken from space in nineteen sixty-eight held a secret nobody had spotted for decades.",
+      "visual": 0,
+      "stat": "1968",
+      "statLabel": "photo from space"
+    },
+    {
+      "say": "New AI analysis of that image has turned up the flash of a nuclear test, hiding in plain sight in the frame.",
+      "visual": 0
+    },
+    {
+      "say": "It is a reminder that archives are full of unexamined data, and machine vision can still find firsts in very old pictures. Old photographs may still be hiding discoveries that nobody thought to look for until now.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

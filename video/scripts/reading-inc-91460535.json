@@ -1,0 +1,21 @@
+{
+  "hook": "Two months with Apple's foldable iPhone Duo",
+  "hookText": "iPhone Duo after 2 months",
+  "beats": [
+    {
+      "say": "Two months in, Apple's foldable iPhone Duo is still weird and quirky, and this review says that is exactly why it is so good.",
+      "visual": 0,
+      "stat": "2 months",
+      "statLabel": "with the iPhone Duo"
+    },
+    {
+      "say": "The foldable iPhone is not perfect, but it is delightful for all the right reasons, according to the verdict.",
+      "visual": 0
+    },
+    {
+      "say": "Sometimes the strange first-generation device is the one people actually love using every day. After two months of daily use, the quirks have become the charm rather than the compromise.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

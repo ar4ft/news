@@ -1,0 +1,21 @@
+{
+  "hook": "Claymation, rendered live in your browser",
+  "hookText": "Claymation with Three.js",
+  "beats": [
+    {
+      "say": "This is a clay kit for Three.js and your coding agent, bringing a handmade claymation look to real-time 3D scenes.",
+      "visual": 0
+    },
+    {
+      "say": "You can draw your own scene in the browser with nothing to install and nothing uploaded, and it even works on a phone.",
+      "visual": 1
+    },
+    {
+      "say": "In the author's test runs, an agent built a scene in three to twenty-one minutes, making its films without a browser or a screen.",
+      "visual": 2,
+      "stat": "3–21 min",
+      "statLabel": "per agent-built scene"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

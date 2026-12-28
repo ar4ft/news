@@ -1,0 +1,25 @@
+{
+  "hook": "The grader moved the score, not the agent",
+  "hookText": "41% to 92%: grading agents",
+  "beats": [
+    {
+      "say": "A simulated analytics agent with true accuracy of eighty-five point four percent on two hundred forty questions scored just forty-one percent under strict text matching.",
+      "visual": 0,
+      "stat": "41.0%",
+      "statLabel": "strict text matching"
+    },
+    {
+      "say": "A five percent tolerance reported ninety-one point eight percent, but it passed forty-three point six percent of the wrong answers.",
+      "visual": 0,
+      "stat": "91.8%",
+      "statLabel": "with 5% tolerance"
+    },
+    {
+      "say": "A trap-aware grader that knows plausible wrong answers landed at eighty-four point one percent, closest to the truth.",
+      "visual": 0,
+      "stat": "84.1%",
+      "statLabel": "trap-aware grader"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

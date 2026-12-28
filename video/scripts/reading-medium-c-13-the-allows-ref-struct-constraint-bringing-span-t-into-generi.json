@@ -1,0 +1,21 @@
+{
+  "hook": "Span finally works inside generic APIs",
+  "hookText": "C# 13 allows ref struct",
+  "beats": [
+    {
+      "say": "Span and ReadOnlySpan could never be generic type arguments, because ref structs must not escape to the managed heap.",
+      "visual": 0
+    },
+    {
+      "say": "C sharp thirteen adds the allows ref struct constraint, telling the compiler a type parameter might be stack-only while keeping the safety rules.",
+      "visual": 0,
+      "stat": "C# 13",
+      "statLabel": "adds the constraint"
+    },
+    {
+      "say": "That lets libraries like string Create accept span-based state without heap allocations, cutting garbage collection pressure in high-throughput systems. For library authors building performance-sensitive infrastructure, this small constraint removes a long-standing design limitation.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

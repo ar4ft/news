@@ -1,0 +1,23 @@
+{
+  "hook": "Ansible's official registry was breached",
+  "hookText": "Ansible Galaxy breach",
+  "beats": [
+    {
+      "say": "On December twenty-sixth, security firm Lava found an attacker had used a zero-day to compromise Ansible Galaxy's production infrastructure.",
+      "visual": 0,
+      "stat": "Dec 26",
+      "statLabel": "breach discovered"
+    },
+    {
+      "say": "That raises the risk of malicious updates flowing through trusted collections across the whole registry.",
+      "visual": 1
+    },
+    {
+      "say": "Lava reported it to Red Hat the same day, and users should audit collections downloaded since December seventh, including automated pipeline pulls. Verify checksums against the values recorded when each release was originally approved by your team.",
+      "visual": 2,
+      "stat": "Dec 7",
+      "statLabel": "audit downloads since"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "FastAPI now speaks MCP natively",
+  "hookText": "FastAPI adds MCP support",
+  "beats": [
+    {
+      "say": "FastAPI now supports the Model Context Protocol, powered by FastMCP, so you can add an MCP server to your application.",
+      "visual": 0
+    },
+    {
+      "say": "MCP lets AI applications discover and use tools a server provides, like checking how many units of an item are in stock.",
+      "visual": 0
+    },
+    {
+      "say": "For simple functions, the same code can serve as both an MCP tool and a regular API path operation. That makes exposing existing API functions to AI agents remarkably straightforward for Python developers everywhere.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

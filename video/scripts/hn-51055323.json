@@ -1,0 +1,21 @@
+{
+  "hook": "Portable Ruby for computers and smartphones",
+  "hookText": "Outfit: portable Ruby",
+  "beats": [
+    {
+      "say": "Making Ruby software for people who cannot or will not install Ruby has always been difficult, outside of web apps.",
+      "visual": 0
+    },
+    {
+      "say": "Outfit one point zero launches with builds for Ruby four point one, plus a daily build of Ruby's latest master.",
+      "visual": 0,
+      "stat": "Ruby 4.1",
+      "statLabel": "in Outfit 1.0"
+    },
+    {
+      "say": "The builds cover GNU Linux and Windows on ARM and x86, and macOS on Apple Silicon, with more announcements through January fifth. It is Ruby you can hand to people who just want it to run.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Self-driving trash cans with puppy-dog eyes",
+  "hookText": "Trash cans roam Shinjuku Station",
+  "beats": [
+    {
+      "say": "This fall, brightly colored self-driving trash cans were set loose inside the ticket gates at Tokyo's Shinjuku Station.",
+      "visual": 0
+    },
+    {
+      "say": "They roll on four wheels with separate recycling receptacles and animated puppy-dog eyes, wandering between platforms during daylight hours.",
+      "visual": 1
+    },
+    {
+      "say": "They move at about zero point six miles per hour, stop for obstacles within one meter, and run about twelve hours per charge. Their slow, gentle pace makes crowded-station testing possible while gathering real data on autonomous navigation.",
+      "visual": 2,
+      "stat": "0.6 mph",
+      "statLabel": "top speed"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

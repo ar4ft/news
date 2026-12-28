@@ -1,0 +1,21 @@
+{
+  "hook": "Linux man pages just lost their maintainer",
+  "hookText": "Linux man-pages unmaintained",
+  "beats": [
+    {
+      "say": "The Linux man-pages project is no longer maintained, and the reason is funding that never grew.",
+      "visual": 0
+    },
+    {
+      "say": "Maintainer Alejandro Colomar says sponsorship stayed flat while inflation rose, and the sponsor count fell from five to three.",
+      "visual": 0,
+      "stat": "5 → 3",
+      "statLabel": "sponsors remaining"
+    },
+    {
+      "say": "He is asking companies that depend on the man pages, or his shadow project work, to step up and sponsor it. The documentation millions of developers rely on daily now depends on someone funding it.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

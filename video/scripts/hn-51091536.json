@@ -1,0 +1,23 @@
+{
+  "hook": "Mistral breach: rotate your credentials",
+  "hookText": "Mistral AI discloses breach",
+  "beats": [
+    {
+      "say": "Mistral AI has confirmed unauthorized access to a limited number of its Vibe sandboxes created on November third and fourth.",
+      "visual": 0,
+      "stat": "Nov 3–4",
+      "statLabel": "sandboxes accessed"
+    },
+    {
+      "say": "Only sandboxes active during the attack could be reached; ones created before or after were not affected.",
+      "visual": 0
+    },
+    {
+      "say": "Mistral began emailing affected customers on December twenty-fourth, urging them to revoke or rotate any secrets stored in those temporary environments. Anyone who stored secrets there should treat them as exposed and rotate them right away.",
+      "visual": 0,
+      "stat": "Dec 24",
+      "statLabel": "customers notified"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Inside the mind of a DeepSeek engineer",
+  "hookText": "The Mind of a DeepSeek Engineer",
+  "beats": [
+    {
+      "say": "Liu Shengyu is a DeepSeek researcher specializing in kernel development, and his year-end reflection is a window into Chinese AI engineering.",
+      "visual": 0
+    },
+    {
+      "say": "He joined DeepSeek in April twenty twenty-five and delivered the primary attention kernel for DeepSeek V4.1.",
+      "visual": 0,
+      "stat": "Apr 2025",
+      "statLabel": "joined DeepSeek"
+    },
+    {
+      "say": "He writes about open versus closed models, the China-US AI race, and predicts AI will barrel through industry after industry in twenty twenty-seven. His perspective offers a rare, candid look from inside one of China's leading AI labs today.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

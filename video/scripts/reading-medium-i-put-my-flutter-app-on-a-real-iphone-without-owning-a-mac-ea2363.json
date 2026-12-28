@@ -1,0 +1,21 @@
+{
+  "hook": "A Flutter iPhone app, no Mac required",
+  "hookText": "Flutter on iPhone, no Mac",
+  "beats": [
+    {
+      "say": "This developer builds a Flutter app on a Windows laptop, owns an iPhone seven, and has neither a Mac nor a paid developer account.",
+      "visual": 0
+    },
+    {
+      "say": "GitHub Actions runs the build on a macOS machine, skipping signing; then Sideloadly on Windows signs it with a free Apple ID.",
+      "visual": 0
+    },
+    {
+      "say": "The catch: with a free account the app stops opening after seven days, and you can sideload at most three apps at a time.",
+      "visual": 0,
+      "stat": "7 days",
+      "statLabel": "free sideload limit"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
