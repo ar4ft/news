@@ -77216,6 +77216,177 @@
       "url": "https://medium.com/@hasan.huraira704/what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-transaction-97c726ba0a97?source=rss------machine_learning-5",
       "createdAt": "2026-12-28T01:31:01Z",
       "updatedAt": "2026-12-28T01:31:01Z"
+    },
+    {
+      "id": "tldr:amazon-bedrock-managed-agents-openai",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Amazon Bedrock Introduces Managed Agents for OpenAI",
+      "description": "AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock. Bedrock handles inference and session persistence while customers retain control over tool execution, infrastructure, and permissions.",
+      "content": "AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock. Bedrock handles inference and session persistence while customers retain control over tool execution, infrastructure, and permissions.\n\n[Read the article](https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "createdAt": "2026-12-29T14:01:23Z",
+      "updatedAt": "2026-12-29T14:01:23Z"
+    },
+    {
+      "id": "tldr:learner-1-dreamer-model",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Introducing Learner-1",
+      "description": "Learner-1 is a dreamer model that pushes the Pareto frontier of capabilities and cost, trained only to write and consolidate agent memory so more expensive task models do not have to. Dreaming merges notes, corrects wrong ones, and removes stale ones, but doing it with the main model is expensive and does not scale well.",
+      "content": "Learner-1 is a dreamer model that pushes the Pareto frontier of capabilities and cost, trained only to write and consolidate agent memory so more expensive task models do not have to. Dreaming merges notes, corrects wrong ones, and removes stale ones, but doing it with the main model is expensive and does not scale well.\n\n[Read the article](https://supermemory.ai/learner-1/)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://supermemory.ai/learner-1/",
+      "createdAt": "2026-12-29T14:01:23Z",
+      "updatedAt": "2026-12-29T14:01:23Z"
+    },
+    {
+      "id": "tldr:mistral-vibe-sandboxes-breach",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
+      "description": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and session histories.",
+      "content": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. The temporary workspaces may have held customer source code, uploaded files, and session histories.\n\n[Read the article](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "createdAt": "2026-12-29T14:01:23Z",
+      "updatedAt": "2026-12-29T14:01:23Z"
+    },
+    {
+      "id": "tldr:openai-codex-iphone-ipad-previews",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenAI Adds iPhone and iPad App Previews to Codex Cloud",
+      "description": "Live iPhone and iPad previews are now available on Codex Cloud, letting ChatGPT Plus, Pro, and Business users build and preview iOS apps without setting up Xcode. Apple Watch previews are not supported, and users still need a Mac with Xcode to build, sign, and install apps.",
+      "content": "Live iPhone and iPad previews are now available on Codex Cloud, letting ChatGPT Plus, Pro, and Business users build and preview iOS apps without setting up Xcode. Apple Watch previews are not supported, and users still need a Mac with Xcode to build, sign, and install apps.\n\n[Read the article](https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/)",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+      "createdAt": "2026-12-29T11:02:41Z",
+      "updatedAt": "2026-12-29T11:02:41Z"
+    },
+    {
+      "id": "tldr:anthropic-claude-desktop-metadata",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Anthropic Under Fire for Hoovering Up Metadata on Claude Users",
+      "description": "The Windows and macOS versions of Claude Desktop previously included a device inspection module that collected large volumes of data from users, potentially enough to build a detailed profile. Anthropic confirmed the module but says current versions no longer contain it, and that it was a test to catch account farms and access resellers that did not read chats.",
+      "content": "The Windows and macOS versions of Claude Desktop previously included a device inspection module that collected large volumes of data from users, potentially enough to build a detailed profile. Anthropic confirmed the module but says current versions no longer contain it, and that it was a test to catch account farms and access resellers that did not read chats.\n\n[Read the article](https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "createdAt": "2026-12-29T11:02:41Z",
+      "updatedAt": "2026-12-29T11:02:41Z"
+    },
+    {
+      "id": "tldr:open-source-repos-closing-pull-requests",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Why Open Source Repos Are Closing Pull Requests",
+      "description": "Some open source maintainers are now only accepting issues and not pull requests, as AI is clogging up their trackers with bugs nobody has hit in production. Dismissing those diffs safely is expensive and draining, so an issues-only workflow skips external diffs completely.",
+      "content": "Some open source maintainers are now only accepting issues and not pull requests, as AI is clogging up their trackers with bugs nobody has hit in production. Dismissing those diffs safely is expensive and draining, so an issues-only workflow skips external diffs completely.\n\n[Read the article](https://flaviocopes.com/issues-only/)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://flaviocopes.com/issues-only/",
+      "createdAt": "2026-12-29T11:02:41Z",
+      "updatedAt": "2026-12-29T11:02:41Z"
+    },
+    {
+      "id": "reading:simplifyingai-unsloth-qwen4-35b-16gb",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Unsloth Releases Qwen4 35B for 16GB Computers",
+      "description": "Unsloth released GGUF files of Alibaba's Qwen4 35B that it says run on 16GB of RAM, free on Hugging Face under Apache 2.0. The smallest file is 12.5 GB, the 4-bit file keeps about 97% of the full model's task performance in Unsloth's tests, and the model keeps its 1M-token context and image input.",
+      "content": "Unsloth released GGUF files of Alibaba's Qwen4 35B that it says run on 16GB of RAM, free on Hugging Face under Apache 2.0. The smallest file is 12.5 GB, the 4-bit file keeps about 97% of the full model's task performance in Unsloth's tests, and the model keeps its 1M-token context and image input.\n\n[Read the article](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "createdAt": "2026-12-29T12:06:05Z",
+      "updatedAt": "2026-12-29T12:06:05Z"
+    },
+    {
+      "id": "reading:simplifyingai-google-antigravity-apps",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Google Launches Antigravity Apps",
+      "description": "Google launched Antigravity Apps, which takes a web app from a prompt to a live .cloud.run address, setting up hosting, a database, and Google Sign-In. It works with personal Google AI Pro and Ultra plans, and eligible accounts can keep up to 10 apps online at no cost.",
+      "content": "Google launched Antigravity Apps, which takes a web app from a prompt to a live .cloud.run address, setting up hosting, a database, and Google Sign-In. It works with personal Google AI Pro and Ultra plans, and eligible accounts can keep up to 10 apps online at no cost.\n\n[Read the article](https://antigravity.google/docs/apps/)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://antigravity.google/docs/apps/",
+      "createdAt": "2026-12-28T15:08:46Z",
+      "updatedAt": "2026-12-28T15:08:46Z"
+    },
+    {
+      "id": "reading:simplifyingai-openai-birch-swinnerton-dyer-proof",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenAI Claims Proof of $1M Math Problem",
+      "description": "OpenAI published eight papers it says prove the full Birch and Swinnerton-Dyer conjecture, produced by an unreleased model, following an earlier 896-page paper on the half carrying a $1 million prize. OpenAI calls the files raw research data, about 42 percent is in Lean for computer checking, and independent mathematicians have yet to publish a review of the new papers.",
+      "content": "OpenAI published eight papers it says prove the full Birch and Swinnerton-Dyer conjecture, produced by an unreleased model, following an earlier 896-page paper on the half carrying a $1 million prize. OpenAI calls the files raw research data, about 42 percent is in Lean for computer checking, and independent mathematicians have yet to publish a review of the new papers.\n\n[Read the article](https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+      "createdAt": "2026-12-28T15:08:46Z",
+      "updatedAt": "2026-12-28T15:08:46Z"
+    },
+    {
+      "id": "reading:simplifyingai-ling-3-3-flash",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Ant Group Releases Ling-3.3-flash as Open Weights",
+      "description": "Ant Group released Ling-3.3-flash, an open-weight MIT-licensed model that reads text, images, and video with up to 1 million tokens of context. It has 560B parameters but uses 25B at a time, and Ant reports hallucinations dropped from 34.7 to 20.8 percent on one test.",
+      "content": "Ant Group released Ling-3.3-flash, an open-weight MIT-licensed model that reads text, images, and video with up to 1 million tokens of context. It has 560B parameters but uses 25B at a time, and Ant reports hallucinations dropped from 34.7 to 20.8 percent on one test.\n\n[Read the article](https://huggingface.co/inclusionAI/Ling-3.3-flash)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "createdAt": "2026-12-28T15:08:46Z",
+      "updatedAt": "2026-12-28T15:08:46Z"
     }
   ]
 }
