@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.059
+OpenAI agents now
+
+00:00:01.871 --> 00:00:03.569
+managed inside Amazon
+
+00:00:03.381 --> 00:00:04.100
+Bedrock
+
+00:00:04.638 --> 00:00:06.159
+AWS launched a
+
+00:00:05.971 --> 00:00:07.267
+preview of managed
+
+00:00:07.079 --> 00:00:08.199
+agents that run
+
+00:00:08.011 --> 00:00:09.626
+OpenAI's Codex harness
+
+00:00:09.473 --> 00:00:10.899
+on Amazon Bedrock
+
+00:00:11.422 --> 00:00:12.919
+Bedrock handles inference
+
+00:00:12.731 --> 00:00:14.205
+and session persistence
+
+00:00:14.276 --> 00:00:15.537
+so agent sessions
+
+00:00:15.349 --> 00:00:16.374
+keep their memory
+
+00:00:16.186 --> 00:00:17.247
+across turns
+
+00:00:17.774 --> 00:00:19.330
+Customers still control
+
+00:00:19.142 --> 00:00:20.403
+tool execution
+
+00:00:20.474 --> 00:00:21.783
+infrastructure and
+
+00:00:21.595 --> 00:00:22.420
+permissions
+
+00:00:22.574 --> 00:00:23.587
+keeping the risky
+
+00:00:23.399 --> 00:00:24.342
+parts in their
+
+00:00:24.154 --> 00:00:25.085
+own hands
+
+00:00:25.614 --> 00:00:26.628
+Full story on
+
+00:00:26.439 --> 00:00:27.335
+the dashboard

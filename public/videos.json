@@ -2,6 +2,187 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-simplifyingai-ling-3-3-flash",
+      "feedId": "reading:simplifyingai-ling-3-3-flash",
+      "title": "Ant Group Releases Ling-3.3-flash as Open Weights",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ddcbe83451cc7d124d53238d1a48f4800b41039a/reading-simplifyingai-ling-3-3-flash.mp4",
+      "poster": "media/videos/reading-simplifyingai-ling-3-3-flash.jpg",
+      "captions": "media/videos/reading-simplifyingai-ling-3-3-flash.vtt",
+      "duration": 31.46,
+      "transcript": "560 billion parameters, only 25 billion awake Ant Group released Ling-3.3-flash, an open-weight model reading text, images, and video. It has 560 billion parameters but uses 25 billion at a time, with up to 1 million tokens of context. Ant reports hallucinations fell from 34.7 to 20.8 percent on one test, under an MIT license. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:52:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-openai-birch-swinnerton-dyer-proof",
+      "feedId": "reading:simplifyingai-openai-birch-swinnerton-dyer-proof",
+      "title": "OpenAI Claims Proof of $1M Math Problem",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ae0d03afd61fdf32e8a095e897ca4f8cddc5d6a9/reading-simplifyingai-openai-birch-swinnerton-dyer-proof.mp4",
+      "poster": "media/videos/reading-simplifyingai-openai-birch-swinnerton-dyer-proof.jpg",
+      "captions": "media/videos/reading-simplifyingai-openai-birch-swinnerton-dyer-proof.vtt",
+      "duration": 27.04,
+      "transcript": "OpenAI claims a million-dollar math proof OpenAI published eight papers it says prove the full Birch and Swinnerton-Dyer conjecture, from an unreleased model. An earlier 896-page paper covered the half carrying a 1 million dollar prize. About 42 percent is in Lean for computer checking, but independent mathematicians have yet to review the new work. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:51:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-google-antigravity-apps",
+      "feedId": "reading:simplifyingai-google-antigravity-apps",
+      "title": "Google Launches Antigravity Apps",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://antigravity.google/docs/apps/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b605c22d68efd53c9427b5e53a5bffdb67b0e94c/reading-simplifyingai-google-antigravity-apps.mp4",
+      "poster": "media/videos/reading-simplifyingai-google-antigravity-apps.jpg",
+      "captions": "media/videos/reading-simplifyingai-google-antigravity-apps.vtt",
+      "duration": 25.03,
+      "transcript": "Prompt to live web app, hosting included Google launched Antigravity Apps, taking a web app from a prompt to a live cloud dot run address. It sets up hosting, a database, and Google Sign-In, and updates the live app when you ask for changes. Eligible Google AI Pro and Ultra accounts can keep up to 10 apps online at no cost. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:51:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-open-source-repos-closing-pull-requests",
+      "feedId": "tldr:open-source-repos-closing-pull-requests",
+      "title": "Why Open Source Repos Are Closing Pull Requests",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://flaviocopes.com/issues-only/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a530a33f358666bb77002a98b62e7cadcf972152/tldr-open-source-repos-closing-pull-requests.mp4",
+      "poster": "media/videos/tldr-open-source-repos-closing-pull-requests.jpg",
+      "captions": "media/videos/tldr-open-source-repos-closing-pull-requests.vtt",
+      "duration": 27.19,
+      "transcript": "Open source maintainers are closing pull requests Some maintainers now accept only issues, not pull requests, as AI clogs their trackers. AI is finding bugs nobody has ever hit in production, and dismissing those diffs safely is expensive and draining. An issues-only workflow skips external diffs completely, flipping a rule that once filtered out half-baked requests. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:50:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-anthropic-claude-desktop-metadata",
+      "feedId": "tldr:anthropic-claude-desktop-metadata",
+      "title": "Anthropic Under Fire for Hoovering Up Metadata on Claude Users",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@e1f933dc42a6ce484761e0a6e69192b9dd84fa08/tldr-anthropic-claude-desktop-metadata.mp4",
+      "poster": "media/videos/tldr-anthropic-claude-desktop-metadata.jpg",
+      "captions": "media/videos/tldr-anthropic-claude-desktop-metadata.vtt",
+      "duration": 26.44,
+      "transcript": "Claude Desktop quietly collected device metadata Claude Desktop on Windows and macOS previously included a device inspection module collecting large volumes of user data. The data could be enough to build a detailed profile of a customer, critics say. Anthropic confirmed the module, says current versions removed it, and claims it targeted account farms without reading chats. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:50:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-codex-iphone-ipad-previews",
+      "feedId": "tldr:openai-codex-iphone-ipad-previews",
+      "title": "OpenAI Adds iPhone and iPad App Previews to Codex Cloud",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5def4ca2b25f7c0e0ed12f1b3174ec70427bf95d/tldr-openai-codex-iphone-ipad-previews.mp4",
+      "poster": "media/videos/tldr-openai-codex-iphone-ipad-previews.jpg",
+      "captions": "media/videos/tldr-openai-codex-iphone-ipad-previews.vtt",
+      "duration": 27.71,
+      "transcript": "Build iPhone apps in Codex, no Xcode setup OpenAI added live iPhone and iPad app previews to Codex Cloud, right alongside the chat. ChatGPT Plus, Pro, and Business users can describe an iOS app and tap through a live preview as they iterate. Apple Watch previews are not supported, and you still need a Mac with Xcode to build, sign, and install. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:49:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-unsloth-qwen4-35b-16gb",
+      "feedId": "reading:simplifyingai-unsloth-qwen4-35b-16gb",
+      "title": "Unsloth Releases Qwen4 35B for 16GB Computers",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@de45850b313caa47d90369bcd268694b9f3adeca/reading-simplifyingai-unsloth-qwen4-35b-16gb.mp4",
+      "poster": "media/videos/reading-simplifyingai-unsloth-qwen4-35b-16gb.jpg",
+      "captions": "media/videos/reading-simplifyingai-unsloth-qwen4-35b-16gb.vtt",
+      "duration": 31.29,
+      "transcript": "Qwen4 35B, squeezed onto 16 gigabytes of RAM Unsloth released GGUF files of Alibaba's Qwen4 35B that it says run on 16 gigabytes of RAM. The smallest file is 12.5 gigabytes, and the 4-bit file keeps about 97 percent of full model performance in Unsloth's tests. It is free on Hugging Face under Apache 2.0, keeping a 1 million token context and image input. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:49:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-mistral-vibe-sandboxes-breach",
+      "feedId": "tldr:mistral-vibe-sandboxes-breach",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0f54cd83eff43be1b9b1d2d483ac9237db74d669/tldr-mistral-vibe-sandboxes-breach.mp4",
+      "poster": "media/videos/tldr-mistral-vibe-sandboxes-breach.jpg",
+      "captions": "media/videos/tldr-mistral-vibe-sandboxes-breach.vtt",
+      "duration": 27.33,
+      "transcript": "An intruder reached Mistral's Vibe coding sandboxes An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers. Those temporary workspaces may have held customer source code, uploaded files, and session histories. Only sandboxes created on November 3 and 4 and active during the attack could be reached, Mistral says. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:48:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-learner-1-dreamer-model",
+      "feedId": "tldr:learner-1-dreamer-model",
+      "title": "Introducing Learner-1",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://supermemory.ai/learner-1/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f57d8dbe8be1ac2572f43a45e19124710a98aa62/tldr-learner-1-dreamer-model.mp4",
+      "poster": "media/videos/tldr-learner-1-dreamer-model.jpg",
+      "captions": "media/videos/tldr-learner-1-dreamer-model.vtt",
+      "duration": 31.07,
+      "transcript": "A model whose only job is remembering for agents Learner-1 is a dreamer model trained only to write and consolidate agent memory, not to do the task itself. Dreaming merges notes, corrects the wrong ones, and removes stale ones, but doing it with the main model is expensive. On a large code corpus, dreaming took an agent from 13 percent to 48 percent of grading criteria over 128 sessions. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:47:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-amazon-bedrock-managed-agents-openai",
+      "feedId": "tldr:amazon-bedrock-managed-agents-openai",
+      "title": "Amazon Bedrock Introduces Managed Agents for OpenAI",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@7aa64b3d962554905d40b6868d40a26700b2c6ef/tldr-amazon-bedrock-managed-agents-openai.mp4",
+      "poster": "media/videos/tldr-amazon-bedrock-managed-agents-openai.jpg",
+      "captions": "media/videos/tldr-amazon-bedrock-managed-agents-openai.vtt",
+      "duration": 28.36,
+      "transcript": "OpenAI agents, now managed inside Amazon Bedrock AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock. Bedrock handles inference and session persistence, so agent sessions keep their memory across turns. Customers still control tool execution, infrastructure, and permissions, keeping the risky parts in their own hands. Full story on the dashboard.",
+      "createdAt": "2026-12-29T14:47:02Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51072023",
       "feedId": "hn:51072023",
       "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
