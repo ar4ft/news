@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.835
+Command-S screenshots
+
+00:00:01.647 --> 00:00:02.578
+the simulator
+
+00:00:02.650 --> 00:00:03.640
+not the window
+
+00:00:04.158 --> 00:00:05.691
+On Xcode twenty-six
+
+00:00:05.502 --> 00:00:06.386
+and earlier
+
+00:00:06.505 --> 00:00:07.849
+the iOS Simulator
+
+00:00:07.660 --> 00:00:08.945
+screenshot shortcut
+
+00:00:08.910 --> 00:00:10.278
+is Command-S with
+
+00:00:10.090 --> 00:00:11.209
+the Simulator app
+
+00:00:11.021 --> 00:00:11.846
+frontmost
+
+00:00:11.929 --> 00:00:12.849
+under File
+
+00:00:12.908 --> 00:00:13.839
+Save Screen
+
+00:00:14.374 --> 00:00:15.140
+It dumps the
+
+00:00:14.952 --> 00:00:16.166
+device framebuffer
+
+00:00:15.978 --> 00:00:16.874
+at full pixel
+
+00:00:16.685 --> 00:00:17.522
+resolution
+
+00:00:17.758 --> 00:00:18.890
+no window shadow
+
+00:00:19.020 --> 00:00:20.034
+no title bar
+
+00:00:19.940 --> 00:00:21.142
+no hardware bezel
+
+00:00:21.202 --> 00:00:21.874
+saved to the
+
+00:00:21.685 --> 00:00:23.076
+desktop by default
+
+00:00:23.603 --> 00:00:25.018
+Current Xcode moves
+
+00:00:24.830 --> 00:00:25.796
+that control into
+
+00:00:25.608 --> 00:00:26.504
+Device Hub
+
+00:00:26.634 --> 00:00:27.317
+and the same
+
+00:00:27.129 --> 00:00:28.331
+capture is available
+
+00:00:28.143 --> 00:00:29.027
+from a terminal
+
+00:00:29.040 --> 00:00:30.053
+before any store
+
+00:00:29.865 --> 00:00:30.678
+formatting
+
+00:00:31.686 --> 00:00:32.700
+Full story on
+
+00:00:32.511 --> 00:00:33.407
+the dashboard

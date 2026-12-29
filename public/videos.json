@@ -2,6 +2,216 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51072023",
+      "feedId": "hn:51072023",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@19a9cdb59bf7da9455e13679436fb7c064fb508e/hn-51072023.mp4",
+      "poster": "media/videos/hn-51072023.jpg",
+      "captions": "media/videos/hn-51072023.vtt",
+      "duration": 27.23,
+      "transcript": "Japan has a word for AI job loss. Japan's word of the year is gyurareru, a term for losing your job to AI. A word of the year is a snapshot of what a country has been thinking and worrying about, and this one points straight at anxiety over artificial intelligence in the workplace. When a fear gets its own everyday word, it has stopped being hypothetical. Gyurareru is that word. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:56:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-its-official-im-a-widget-guy-now-anthropic-claude",
+      "feedId": "reading:wired-its-official-im-a-widget-guy-now-anthropic-claude",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@8ea4b3a9d195cfb38627b3c6b54458e36e723061/reading-wired-its-official-im-a-widget-guy-now-anthropic-claude.mp4",
+      "poster": "media/videos/reading-wired-its-official-im-a-widget-guy-now-anthropic-claude.jpg",
+      "captions": "media/videos/reading-wired-its-official-im-a-widget-guy-now-anthropic-claude.vtt",
+      "duration": 33.76,
+      "transcript": "Claude vibe-coded his home screen widgets. Anthropic's Claude can now generate personalized home screen widgets, in beta on iOS and Android for paid plans starting at twenty dollars a month. One widget shows only the latest uploads from four favorite YouTube channels; another tracks Golden State Warriors ticket deals, styled in team colors unasked. The catch is speed: one widget took about thirty minutes to generate. But after a week, the author is officially a widget guy. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:56:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-can-the-dream-of-cold-fusion-return-from-the-dead",
+      "feedId": "reading:wired-can-the-dream-of-cold-fusion-return-from-the-dead",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@72d62ba3112b8d69f2936ed60a926ea0692b7d34/reading-wired-can-the-dream-of-cold-fusion-return-from-the-dead.mp4",
+      "poster": "media/videos/reading-wired-can-the-dream-of-cold-fusion-return-from-the-dead.jpg",
+      "captions": "media/videos/reading-wired-can-the-dream-of-cold-fusion-return-from-the-dead.vtt",
+      "duration": 33.47,
+      "transcript": "Cold fusion is rising from the dead. In March nineteen eighty-nine, two chemists announced a tabletop experiment releasing too much energy to be chemistry, promising limitless clean, cheap power. Labs worldwide could not replicate it, mistakes and a fudged graph surfaced, and the whole episode collapsed within a few months. Now some physicists and philosophers argue science has been overly dismissive, and are reviving cold fusion in the search for new fundamental laws. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:55:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51073598",
+      "feedId": "hn:51073598",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@334e9eaef1cd1b581be849b88b12343b05c96e5d/hn-51073598.mp4",
+      "poster": "media/videos/hn-51073598.jpg",
+      "captions": "media/videos/hn-51073598.vtt",
+      "duration": 34.72,
+      "transcript": "Nvidia now eats up to nine percent of EUV. Epoch estimates Nvidia's flagship AI chips now need six to nine percent of the world's EUV lithography capacity, up from about one percent in 2023. The estimate counts wafer exposures for the chips' logic dies and their high-bandwidth memory, including defective dies and repeated exposures. It is built from chip sales data and per-chip manufacturing inputs, with forecasts running to mid twenty twenty-seven based on Nvidia's growth guidance. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:54:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51073734",
+      "feedId": "hn:51073734",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://tinyapps.org/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a9f6d65fec1d18f6ca18b9c560cf3f87acb92623/hn-51073734.mp4",
+      "poster": "media/videos/hn-51073734.jpg",
+      "captions": "media/videos/hn-51073734.vtt",
+      "duration": 32.49,
+      "transcript": "Software that fits on a floppy disk. Tinyapps.org is an aging catalog of tiny, well-made software, primarily for Windows, with programs that fit in under one point four four megabytes. That is the size of a single floppy disk, a constraint modern apps abandoned long ago, and the catalog still celebrates it. Today the site serves mainly as an irregular tech blog and document vault, explorable by search, with a FAQ for first-time visitors. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:54:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51074546",
+      "feedId": "hn:51074546",
+      "title": "Pulling up the ladder, locking down the future",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@083ea4669e0e11cd7965a1eec6b82529c70d8e6e/hn-51074546.mp4",
+      "poster": "media/videos/hn-51074546.jpg",
+      "captions": "media/videos/hn-51074546.vtt",
+      "duration": 33.62,
+      "transcript": "AI giants are pulling up the ladder. Technology used to be an equalizer: with enough time and effort, one person could figure out how something worked and replicate it. Now, this essay argues, Anthropic and OpenAI decide what their models may be used for, including blocking help to build competing models, under the guise of safety. The author compares it to Intel detecting chip design and shutting down your CPU, and warns that knowledge is power they want to keep. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:53:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51075712",
+      "feedId": "hn:51075712",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eef405ddd093797655ec3ba3a26e3fa30444b908/hn-51075712.mp4",
+      "poster": "media/videos/hn-51075712.jpg",
+      "captions": "media/videos/hn-51075712.vtt",
+      "duration": 36.62,
+      "transcript": "Parsing JSON entirely on a GPU. Parsing looks sequential: in a JSON document, one comma separates values and another sits inside a string, and each byte needs to know what came before it. JSON Huang reduces the problem to parallel primitives, building a flat tape of tokens in six steps, starting with one GPU thread per byte. It identifies strings, token boundaries, and nesting depth, then verifies everything against the JSON grammar, implemented with a Rust library for GPU programming. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:53:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51075782",
+      "feedId": "hn:51075782",
+      "title": "Windows 3.1 source code leaked",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f5fc89055cf97ffe7c29ec972e5570e7d947a626/hn-51075782.mp4",
+      "poster": "media/videos/hn-51075782.jpg",
+      "captions": "media/videos/hn-51075782.vtt",
+      "duration": 35.37,
+      "transcript": "Windows 3.1 source code just leaked. Over Christmas, someone leaked the Windows 3.1 source code to archive.org, specifically the version included in IBM's OS/2 two point x. OS/2 shipped a full copy of Windows 3.x that ran inside it, even several copies at once, billed as a better Windows than Windows. The leak seems to include both the operating system and various applications, raising hopes for insights and a proper open version for modern hardware. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:52:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8",
+      "feedId": "reading:medium-ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8b7a6",
+      "title": "iOS Simulator screenshot shortcut: Cmd+S, simctl, and alpha",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@keymakertechnologies/ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8b7a6?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@eab518cc94bf9798d162816baff65af7daf69f49/reading-medium-ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8.mp4",
+      "poster": "media/videos/reading-medium-ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8.jpg",
+      "captions": "media/videos/reading-medium-ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8.vtt",
+      "duration": 34.43,
+      "transcript": "Command-S screenshots the simulator, not the window. On Xcode twenty-six and earlier, the iOS Simulator screenshot shortcut is Command-S with the Simulator app frontmost, under File, Save Screen. It dumps the device framebuffer at full pixel resolution: no window shadow, no title bar, no hardware bezel, saved to the desktop by default. Current Xcode moves that control into Device Hub, and the same capture is available from a terminal, before any store formatting. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:51:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51080048",
+      "feedId": "hn:51080048",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@35d1713d20f6d0bfa1963abdff9cc8ac3a396711/hn-51080048.mp4",
+      "poster": "media/videos/hn-51080048.jpg",
+      "captions": "media/videos/hn-51080048.vtt",
+      "duration": 33.35,
+      "transcript": "Linux doubles an M4 Max MacBook's battery. Running Linux on a sixteen-inch M4 Max MacBook Pro cuts power use by thirty-two to sixty-four percent, for up to two point eight times the battery life. The display hardware now repeats still pictures on its own at twenty-four frames a second, so the GPU can stay asleep. Video in a window also skips the GPU, and even an empty HDMI port can switch off while still noticing when you plug something in. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:51:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-",
+      "feedId": "reading:medium-what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-transaction-97c726ba0a97",
+      "title": "What My Fraud Model Was “Thinking”: Reading SHAP Values on a Single Transaction",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@hasan.huraira704/what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-transaction-97c726ba0a97?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@f27fde9177acfbe18ea7c4991ea9004b8b705b9a/reading-medium-what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-.mp4",
+      "poster": "media/videos/reading-medium-what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-.jpg",
+      "captions": "media/videos/reading-medium-what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-.vtt",
+      "duration": 32.18,
+      "transcript": "A fraud model explains one flagged transaction. A ninety-nine point seven seven percent fraud probability sounds confident, but it does not say why that specific transaction was flagged. SHAP borrows from game theory to split the prediction among the model's thirty input features, showing which pushed toward fraud and which pushed back. That explanation matters: a bank declining a customer's card, or answering a regulator, needs more than the model said so. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:50:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-t",
+      "feedId": "reading:medium-voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-them-08ed239e1d45",
+      "title": "Voyager 2 Crossed Two Invisible Borders. I Asked K-Means to Find Them.",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning"
+      ],
+      "url": "https://medium.com/@guerradiego2020/voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-them-08ed239e1d45?source=rss------machine_learning-5",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@93290c491906eed7673558af9bb167c496f45ead/reading-medium-voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-t.mp4",
+      "poster": "media/videos/reading-medium-voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-t.jpg",
+      "captions": "media/videos/reading-medium-voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-t.vtt",
+      "duration": 34.1,
+      "transcript": "K-Means found Voyager 2's invisible borders. Voyager 2 crossed the termination shock in two thousand seven and the heliopause in twenty eighteen, leaving the Sun's bubble for interstellar space. The author asked K-Means clustering to find those three regions from measurements alone, and it matched the real regions on ninety-seven point six percent of labelled days. But first it failed: two features of six accounted for eighty-six percent of what the model measured, so the author's own data preparation was hiding the borders. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:50:07Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51069475",
       "feedId": "hn:51069475",
       "title": "Lockfree Programming: A Mental Model",

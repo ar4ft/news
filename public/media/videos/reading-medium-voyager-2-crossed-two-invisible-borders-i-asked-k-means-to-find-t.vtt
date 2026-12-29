@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.717
+K-Means found Voyager
+
+00:00:01.529 --> 00:00:03.074
+2's invisible borders
+
+00:00:03.606 --> 00:00:04.914
+Voyager 2 crossed
+
+00:00:04.726 --> 00:00:05.917
+the termination shock
+
+00:00:05.740 --> 00:00:06.695
+in two thousand
+
+00:00:06.507 --> 00:00:07.120
+seven
+
+00:00:07.156 --> 00:00:08.264
+and the heliopause
+
+00:00:08.075 --> 00:00:09.101
+in twenty eighteen
+
+00:00:09.325 --> 00:00:10.245
+leaving the Sun's
+
+00:00:10.056 --> 00:00:11.353
+bubble for interstellar
+
+00:00:11.165 --> 00:00:11.896
+space
+
+00:00:12.430 --> 00:00:13.503
+The author asked
+
+00:00:13.314 --> 00:00:14.529
+K-Means clustering
+
+00:00:14.340 --> 00:00:15.142
+to find those
+
+00:00:14.954 --> 00:00:16.026
+three regions from
+
+00:00:15.838 --> 00:00:16.887
+measurements alone
+
+00:00:17.100 --> 00:00:17.937
+and it matched
+
+00:00:17.748 --> 00:00:18.727
+the real regions
+
+00:00:18.538 --> 00:00:19.847
+on ninety-seven point
+
+00:00:19.659 --> 00:00:20.767
+six percent of
+
+00:00:20.579 --> 00:00:21.522
+labelled days
+
+00:00:22.046 --> 00:00:22.906
+But first it
+
+00:00:22.718 --> 00:00:23.331
+failed
+
+00:00:23.508 --> 00:00:24.416
+two features of
+
+00:00:24.228 --> 00:00:25.324
+six accounted for
+
+00:00:25.242 --> 00:00:26.373
+eighty-six percent
+
+00:00:26.197 --> 00:00:26.762
+of what the
+
+00:00:26.574 --> 00:00:27.529
+model measured
+
+00:00:27.706 --> 00:00:28.602
+so the author's
+
+00:00:28.414 --> 00:00:29.711
+own data preparation
+
+00:00:29.522 --> 00:00:30.300
+was hiding the
+
+00:00:30.112 --> 00:00:30.831
+borders
+
+00:00:31.350 --> 00:00:32.364
+Full story on
+
+00:00:32.175 --> 00:00:33.071
+the dashboard

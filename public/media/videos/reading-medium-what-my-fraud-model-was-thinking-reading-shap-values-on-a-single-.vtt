@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.411
+A fraud model
+
+00:00:01.223 --> 00:00:02.649
+explains one flagged
+
+00:00:02.461 --> 00:00:03.416
+transaction
+
+00:00:03.939 --> 00:00:05.153
+A ninety-nine point
+
+00:00:04.965 --> 00:00:06.226
+seven seven percent
+
+00:00:06.038 --> 00:00:07.465
+fraud probability sounds
+
+00:00:07.276 --> 00:00:08.031
+confident
+
+00:00:08.173 --> 00:00:08.750
+but it does
+
+00:00:08.562 --> 00:00:09.458
+not say why
+
+00:00:09.269 --> 00:00:10.778
+that specific transaction
+
+00:00:10.590 --> 00:00:11.486
+was flagged
+
+00:00:12.502 --> 00:00:13.905
+SHAP borrows from
+
+00:00:13.717 --> 00:00:14.718
+game theory to
+
+00:00:14.530 --> 00:00:15.603
+split the prediction
+
+00:00:15.415 --> 00:00:16.346
+among the model's
+
+00:00:16.169 --> 00:00:17.478
+thirty input features
+
+00:00:17.549 --> 00:00:18.657
+showing which pushed
+
+00:00:18.469 --> 00:00:19.636
+toward fraud and
+
+00:00:19.448 --> 00:00:20.568
+which pushed back
+
+00:00:21.086 --> 00:00:22.725
+That explanation matters
+
+00:00:22.808 --> 00:00:23.857
+a bank declining
+
+00:00:23.669 --> 00:00:24.894
+a customer's card
+
+00:00:25.036 --> 00:00:26.050
+or answering a
+
+00:00:25.862 --> 00:00:26.663
+regulator
+
+00:00:26.911 --> 00:00:27.854
+needs more than
+
+00:00:27.666 --> 00:00:28.527
+the model said
+
+00:00:28.338 --> 00:00:28.904
+so
+
+00:00:29.430 --> 00:00:30.444
+Full story on
+
+00:00:30.255 --> 00:00:31.151
+the dashboard
