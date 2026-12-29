@@ -1,0 +1,21 @@
+{
+  "hook": "Remote desktop in half a megabyte.",
+  "hookText": "Tailremote",
+  "beats": [
+    {
+      "say": "Tailremote is a native remote desktop host of about half a megabyte for macOS, Windows, and Linux, small enough to fit on a floppy.",
+      "visual": 0,
+      "stat": "0.5 MB",
+      "statLabel": "native host"
+    },
+    {
+      "say": "It streams over Tailscale or your local network using WebRTC, at up to one hundred twenty frames per second, peer to peer.",
+      "visual": 0
+    },
+    {
+      "say": "There is no viewer app and no cloud account: open a link or scan a QR code in any browser, and your screen is right there.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

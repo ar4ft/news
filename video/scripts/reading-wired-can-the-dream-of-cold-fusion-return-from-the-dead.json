@@ -1,0 +1,19 @@
+{
+  "hook": "Cold fusion is rising from the dead.",
+  "hookText": "Cold fusion returns",
+  "beats": [
+    {
+      "say": "In March nineteen eighty-nine, two chemists announced a tabletop experiment releasing too much energy to be chemistry, promising limitless clean, cheap power.",
+      "visual": 0
+    },
+    {
+      "say": "Labs worldwide could not replicate it, mistakes and a fudged graph surfaced, and the whole episode collapsed within a few months.",
+      "visual": 1
+    },
+    {
+      "say": "Now some physicists and philosophers argue science has been overly dismissive, and are reviving cold fusion in the search for new fundamental laws.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

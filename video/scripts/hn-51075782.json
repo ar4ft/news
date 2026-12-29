@@ -1,0 +1,19 @@
+{
+  "hook": "Windows 3.1 source code just leaked.",
+  "hookText": "Windows 3.1 source leak",
+  "beats": [
+    {
+      "say": "Over Christmas, someone leaked the Windows 3.1 source code to archive.org, specifically the version included in IBM's OS/2 two point x.",
+      "visual": 0
+    },
+    {
+      "say": "OS/2 shipped a full copy of Windows 3.x that ran inside it, even several copies at once, billed as a better Windows than Windows.",
+      "visual": 0
+    },
+    {
+      "say": "The leak seems to include both the operating system and various applications, raising hopes for insights and a proper open version for modern hardware.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

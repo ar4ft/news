@@ -1,0 +1,21 @@
+{
+  "hook": "K-Means found Voyager 2's invisible borders.",
+  "hookText": "Voyager 2 and K-Means",
+  "beats": [
+    {
+      "say": "Voyager 2 crossed the termination shock in two thousand seven and the heliopause in twenty eighteen, leaving the Sun's bubble for interstellar space.",
+      "visual": 0
+    },
+    {
+      "say": "The author asked K-Means clustering to find those three regions from measurements alone, and it matched the real regions on ninety-seven point six percent of labelled days.",
+      "visual": 0,
+      "stat": "97.6%",
+      "statLabel": "of days matched"
+    },
+    {
+      "say": "But first it failed: two features of six accounted for eighty-six percent of what the model measured, so the author's own data preparation was hiding the borders.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

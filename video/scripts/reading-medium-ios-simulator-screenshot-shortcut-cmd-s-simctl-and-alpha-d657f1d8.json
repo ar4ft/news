@@ -1,0 +1,19 @@
+{
+  "hook": "Command-S screenshots the simulator, not the window.",
+  "hookText": "iOS Simulator screenshots",
+  "beats": [
+    {
+      "say": "On Xcode twenty-six and earlier, the iOS Simulator screenshot shortcut is Command-S with the Simulator app frontmost, under File, Save Screen.",
+      "visual": 0
+    },
+    {
+      "say": "It dumps the device framebuffer at full pixel resolution: no window shadow, no title bar, no hardware bezel, saved to the desktop by default.",
+      "visual": 0
+    },
+    {
+      "say": "Current Xcode moves that control into Device Hub, and the same capture is available from a terminal, before any store formatting.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Japan has a word for AI job loss.",
+  "hookText": "Gyurareru",
+  "beats": [
+    {
+      "say": "Japan's word of the year is gyurareru, a term for losing your job to AI.",
+      "visual": 0
+    },
+    {
+      "say": "A word of the year is a snapshot of what a country has been thinking and worrying about, and this one points straight at anxiety over artificial intelligence in the workplace.",
+      "visual": 0
+    },
+    {
+      "say": "When a fear gets its own everyday word, it has stopped being hypothetical. Gyurareru is that word.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

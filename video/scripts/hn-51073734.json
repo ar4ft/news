@@ -1,0 +1,21 @@
+{
+  "hook": "Software that fits on a floppy disk.",
+  "hookText": "Tinyapps.org",
+  "beats": [
+    {
+      "say": "Tinyapps.org is an aging catalog of tiny, well-made software, primarily for Windows, with programs that fit in under one point four four megabytes.",
+      "visual": 0,
+      "stat": "1.44 MB",
+      "statLabel": "maximum size"
+    },
+    {
+      "say": "That is the size of a single floppy disk, a constraint modern apps abandoned long ago, and the catalog still celebrates it.",
+      "visual": 0
+    },
+    {
+      "say": "Today the site serves mainly as an irregular tech blog and document vault, explorable by search, with a FAQ for first-time visitors.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

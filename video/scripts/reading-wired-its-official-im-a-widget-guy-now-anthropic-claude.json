@@ -1,0 +1,21 @@
+{
+  "hook": "Claude vibe-coded his home screen widgets.",
+  "hookText": "Widget guy",
+  "beats": [
+    {
+      "say": "Anthropic's Claude can now generate personalized home screen widgets, in beta on iOS and Android for paid plans starting at twenty dollars a month.",
+      "visual": 0
+    },
+    {
+      "say": "One widget shows only the latest uploads from four favorite YouTube channels; another tracks Golden State Warriors ticket deals, styled in team colors unasked.",
+      "visual": 1
+    },
+    {
+      "say": "The catch is speed: one widget took about thirty minutes to generate. But after a week, the author is officially a widget guy.",
+      "visual": 2,
+      "stat": "30 min",
+      "statLabel": "to build one widget"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

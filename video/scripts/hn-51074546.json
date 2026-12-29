@@ -1,0 +1,19 @@
+{
+  "hook": "AI giants are pulling up the ladder.",
+  "hookText": "Pulling up the ladder",
+  "beats": [
+    {
+      "say": "Technology used to be an equalizer: with enough time and effort, one person could figure out how something worked and replicate it.",
+      "visual": 0
+    },
+    {
+      "say": "Now, this essay argues, Anthropic and OpenAI decide what their models may be used for, including blocking help to build competing models, under the guise of safety.",
+      "visual": 0
+    },
+    {
+      "say": "The author compares it to Intel detecting chip design and shutting down your CPU, and warns that knowledge is power they want to keep.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A fraud model explains one flagged transaction.",
+  "hookText": "SHAP and fraud",
+  "beats": [
+    {
+      "say": "A ninety-nine point seven seven percent fraud probability sounds confident, but it does not say why that specific transaction was flagged.",
+      "visual": 0,
+      "stat": "99.77%",
+      "statLabel": "fraud probability"
+    },
+    {
+      "say": "SHAP borrows from game theory to split the prediction among the model's thirty input features, showing which pushed toward fraud and which pushed back.",
+      "visual": 0
+    },
+    {
+      "say": "That explanation matters: a bank declining a customer's card, or answering a regulator, needs more than the model said so.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

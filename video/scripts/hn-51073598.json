@@ -1,0 +1,21 @@
+{
+  "hook": "Nvidia now eats up to nine percent of EUV.",
+  "hookText": "Nvidia and EUV capacity",
+  "beats": [
+    {
+      "say": "Epoch estimates Nvidia's flagship AI chips now need six to nine percent of the world's EUV lithography capacity, up from about one percent in 2023.",
+      "visual": 0,
+      "stat": "6–9%",
+      "statLabel": "of world EUV capacity"
+    },
+    {
+      "say": "The estimate counts wafer exposures for the chips' logic dies and their high-bandwidth memory, including defective dies and repeated exposures.",
+      "visual": 1
+    },
+    {
+      "say": "It is built from chip sales data and per-chip manufacturing inputs, with forecasts running to mid twenty twenty-seven based on Nvidia's growth guidance.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

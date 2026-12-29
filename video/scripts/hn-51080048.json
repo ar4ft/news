@@ -1,0 +1,21 @@
+{
+  "hook": "Linux doubles an M4 Max MacBook's battery.",
+  "hookText": "M4 Max on Linux",
+  "beats": [
+    {
+      "say": "Running Linux on a sixteen-inch M4 Max MacBook Pro cuts power use by thirty-two to sixty-four percent, for up to two point eight times the battery life.",
+      "visual": 0,
+      "stat": "2.8×",
+      "statLabel": "battery life"
+    },
+    {
+      "say": "The display hardware now repeats still pictures on its own at twenty-four frames a second, so the GPU can stay asleep.",
+      "visual": 0
+    },
+    {
+      "say": "Video in a window also skips the GPU, and even an empty HDMI port can switch off while still noticing when you plug something in.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

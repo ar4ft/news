@@ -1,0 +1,21 @@
+{
+  "hook": "Four days trying to fake a human mouse.",
+  "hookText": "Faking a human mouse",
+  "beats": [
+    {
+      "say": "Automating a site, the author found the same browser and button worked when a human clicked, but got blocked when code clicked.",
+      "visual": 0
+    },
+    {
+      "say": "A page only sees mouse events: a time, an x, and a y, about sixty lines a second, from which it can reconstruct shape and speed.",
+      "visual": 1
+    },
+    {
+      "say": "A naive automated move teleports in a single event, so the author spent four days studying movement shape, speed, and what the browser really sends.",
+      "visual": 2,
+      "stat": "4 days",
+      "statLabel": "faking one mouse"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

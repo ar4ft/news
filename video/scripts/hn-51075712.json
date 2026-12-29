@@ -1,0 +1,19 @@
+{
+  "hook": "Parsing JSON entirely on a GPU.",
+  "hookText": "JSON Huang",
+  "beats": [
+    {
+      "say": "Parsing looks sequential: in a JSON document, one comma separates values and another sits inside a string, and each byte needs to know what came before it.",
+      "visual": 0
+    },
+    {
+      "say": "JSON Huang reduces the problem to parallel primitives, building a flat tape of tokens in six steps, starting with one GPU thread per byte.",
+      "visual": 0
+    },
+    {
+      "say": "It identifies strings, token boundaries, and nesting depth, then verifies everything against the JSON grammar, implemented with a Rust library for GPU programming.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
