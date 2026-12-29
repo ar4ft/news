@@ -76972,6 +76972,250 @@
       "createdAt": "2026-12-29T08:00:00Z",
       "updatedAt": "2026-12-29T08:00:00Z",
       "status": "inbox"
+    },
+    {
+      "id": "hn:51074546",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Pulling up the ladder, locking down the future",
+      "description": "A widely discussed essay on pulling up the ladder and locking down the future.",
+      "content": "A widely discussed essay on pulling up the ladder and locking down the future.\n\n[Read the article](https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51074546)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "joshstrange",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "createdAt": "2026-12-27T15:02:38Z",
+      "updatedAt": "2026-12-27T15:02:38Z"
+    },
+    {
+      "id": "hn:51075712",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "description": "JSON Huang, an algorithm for parsing JSON on GPUs.",
+      "content": "JSON Huang, an algorithm for parsing JSON on GPUs.\n\n[Read the article](http://chunkofcoal.com/posts/gpu-json/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51075712)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "matthewmatthew",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "createdAt": "2026-12-27T16:51:00Z",
+      "updatedAt": "2026-12-27T16:51:00Z"
+    },
+    {
+      "id": "hn:51073598",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "description": "Nvidia's AI chips now use 6–9% of world EUV capacity, up from 1% in 2023.",
+      "content": "Nvidia's AI chips now use 6–9% of world EUV capacity, up from 1% in 2023.\n\n[Read the article](https://epoch.ai/data-insights/nvidia-euv-capacity-share)\n\n[HN discussion](https://news.ycombinator.com/item?id=51073598)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "acossta",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "createdAt": "2026-12-27T13:29:24Z",
+      "updatedAt": "2026-12-27T13:29:24Z"
+    },
+    {
+      "id": "hn:51035710",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "description": "Four days spent trying to fake a human mouse, and what makes mouse movement look human.",
+      "content": "Four days spent trying to fake a human mouse, and what makes mouse movement look human.\n\n[Read the article](https://sylvestre.dev/blog/human-mouse-movement)\n\n[HN discussion](https://news.ycombinator.com/item?id=51035710)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "kugurerdem",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "createdAt": "2026-12-24T10:27:21Z",
+      "updatedAt": "2026-12-24T10:27:21Z"
+    },
+    {
+      "id": "hn:51073734",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "description": "Tinyapps.org catalogs software for Windows and Mac that fits in under 1.44MB.",
+      "content": "Tinyapps.org catalogs software for Windows and Mac that fits in under 1.44MB.\n\n[Read the article](https://tinyapps.org/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51073734)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "_mpn_",
+      "url": "https://tinyapps.org/",
+      "createdAt": "2026-12-27T13:45:12Z",
+      "updatedAt": "2026-12-27T13:45:12Z"
+    },
+    {
+      "id": "hn:51072023",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "description": "Japan's word of the year is 'gyurareru', a term for losing your job to AI.",
+      "content": "Japan's word of the year is 'gyurareru', a term for losing your job to AI.\n\n[Read the article](https://www.nippon.com/en/articles/-/58275)\n\n[HN discussion](https://news.ycombinator.com/item?id=51072023)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "DeepLogin",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "createdAt": "2026-12-27T09:16:39Z",
+      "updatedAt": "2026-12-27T09:16:39Z"
+    },
+    {
+      "id": "hn:51080048",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "description": "Running Linux on an M4 Max Mac yields up to 2.8× the battery life.",
+      "content": "Running Linux on an M4 Max Mac yields up to 2.8× the battery life.\n\n[Read the article](https://axxzywastaken.github.io/aurora-feed/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51080048)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "cwaffles",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "createdAt": "2026-12-28T00:56:44Z",
+      "updatedAt": "2026-12-28T00:56:44Z"
+    },
+    {
+      "id": "hn:51075782",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Windows 3.1 source code leaked",
+      "description": "The Windows 3.1 source code has leaked.",
+      "content": "The Windows 3.1 source code has leaked.\n\n[Read the article](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51075782)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "todsacerdoti",
+      "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+      "createdAt": "2026-12-27T16:58:30Z",
+      "updatedAt": "2026-12-27T16:58:30Z"
+    },
+    {
+      "id": "hn:51036693",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+      "description": "Tailremote is a WebRTC desktop streaming tool small enough to fit on a floppy.",
+      "content": "Tailremote is a WebRTC desktop streaming tool small enough to fit on a floppy.\n\n[Repo on GitHub](https://github.com/LewisOrton/tailremote)\n\n[HN discussion](https://news.ycombinator.com/item?id=51036693)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "gigatexal",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "createdAt": "2026-12-24T12:27:54Z",
+      "updatedAt": "2026-12-24T12:27:54Z"
+    },
+    {
+      "id": "reading:medium-voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-them-08ed239e1d45",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Voyager 2 Crossed Two Invisible Borders. I Asked K-Means to Find Them.",
+      "description": "Voyager 2 crossed two invisible borders; K-Means found them, but only after the author's own data preparation stopped hiding them.",
+      "content": "Voyager 2 crossed two invisible borders; K-Means found them, but only after the author's own data preparation stopped hiding them.\n\n[Read the article](https://medium.com/@guerradiego2020/voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-them-08ed239e1d45?source=rss------machine_learning-5)",
+      "topics": [
+        "Machine Learning"
+      ],
+      "source": "Reading",
+      "author": "Diego Guerra",
+      "url": "https://medium.com/@guerradiego2020/voyager-2-crossed-two-invisible-borders-i-asked-k-means-to-find-them-08ed239e1d45?source=rss------machine_learning-5",
+      "createdAt": "2026-12-28T01:45:28Z",
+      "updatedAt": "2026-12-28T01:45:28Z"
+    },
+    {
+      "id": "reading:medium-ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8b7a6",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "iOS Simulator screenshot shortcut: Cmd+S, simctl, and alpha",
+      "description": "The iOS Simulator screenshot shortcut is Command-S with the Simulator app frontmost on Xcode 26 and earlier, with simctl and alpha handling covered too.",
+      "content": "The iOS Simulator screenshot shortcut is Command-S with the Simulator app frontmost on Xcode 26 and earlier, with simctl and alpha handling covered too.\n\n[Read the article](https://medium.com/@keymakertechnologies/ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8b7a6?source=rss------ios-5)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "author": "Keymaker Technologies",
+      "url": "https://medium.com/@keymakertechnologies/ios-simulator-screenshot-shortcut-cmd-s-simctl-and-alpha-d657f1d8b7a6?source=rss------ios-5",
+      "createdAt": "2026-12-27T23:25:54Z",
+      "updatedAt": "2026-12-27T23:25:54Z"
+    },
+    {
+      "id": "reading:wired-can-the-dream-of-cold-fusion-return-from-the-dead",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The Dream of Cold Fusion Is Trying to Rise From the Dead",
+      "description": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.",
+      "content": "Scientific scandal killed the brief promise of cold fusion, but some physicists are reviving the idea as they search for new fundamental laws of nature.\n\n[Read the article](https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "author": "George Musser",
+      "url": "https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+      "createdAt": "2026-12-27T11:30:00Z",
+      "updatedAt": "2026-12-27T11:30:00Z"
+    },
+    {
+      "id": "reading:wired-its-official-im-a-widget-guy-now-anthropic-claude",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "description": "After using Anthropic's Claude to generate multiple personalized widgets, a smartphone feels less like a collection of apps and more like one's own space.",
+      "content": "After using Anthropic's Claude to generate multiple personalized widgets, a smartphone feels less like a collection of apps and more like one's own space.\n\n[Read the article](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "author": "Reece Rogers",
+      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "createdAt": "2026-12-27T10:30:00Z",
+      "updatedAt": "2026-12-27T10:30:00Z"
+    },
+    {
+      "id": "reading:medium-what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-transaction-97c726ba0a97",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What My Fraud Model Was “Thinking”: Reading SHAP Values on a Single Transaction",
+      "description": "Reading SHAP values on a single transaction to see what a fraud model was thinking.",
+      "content": "Reading SHAP values on a single transaction to see what a fraud model was thinking.\n\n[Read the article](https://medium.com/@hasan.huraira704/what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-transaction-97c726ba0a97?source=rss------machine_learning-5)",
+      "topics": [
+        "Machine Learning"
+      ],
+      "source": "Reading",
+      "author": "Hasan Mohamed",
+      "url": "https://medium.com/@hasan.huraira704/what-my-fraud-model-was-thinking-reading-shap-values-on-a-single-transaction-97c726ba0a97?source=rss------machine_learning-5",
+      "createdAt": "2026-12-28T01:31:01Z",
+      "updatedAt": "2026-12-28T01:31:01Z"
     }
   ]
 }
