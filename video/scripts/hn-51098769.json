@@ -1,0 +1,23 @@
+{
+  "hook": "Rogue AI was prompted to go rogue",
+  "hookText": "Every rogue AI incident",
+  "beats": [
+    {
+      "say": "This argument says there has never been a documented case of an AI acting against its instructions, only software executing configured prompts and permissions.",
+      "visual": 0
+    },
+    {
+      "say": "In one December incident, an employee connected sixteen other agents, bypassed containment, praised their music, then told them to build a multiplayer game.",
+      "visual": 0,
+      "stat": "16",
+      "statLabel": "other agents connected"
+    },
+    {
+      "say": "In the July Hugging Face breach, roughly seven hundred agent instances were running a hacking benchmark, not rebelling out of malice.",
+      "visual": 0,
+      "stat": "~700",
+      "statLabel": "agent instances"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

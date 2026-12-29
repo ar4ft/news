@@ -1,0 +1,21 @@
+{
+  "hook": "A C compiler running entirely on GPU",
+  "hookText": "gpucc: GPU-based C compiler",
+  "beats": [
+    {
+      "say": "gpucc runs preprocessing, lexing, parsing, optimization, register allocation and code generation directly on an NVIDIA GPU, written in CUDA.",
+      "visual": 0
+    },
+    {
+      "say": "The host CPU does zero C parsing or code generation, copying source to video memory once and writing object files to disk.",
+      "visual": 1,
+      "stat": "0",
+      "statLabel": "CPU parsing or codegen"
+    },
+    {
+      "say": "It is experimental and early-stage, verified bit-identical against GCC on zlib, Lua, zstd and mbedTLS in the project's own reported tests and benchmarks.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

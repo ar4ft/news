@@ -1,0 +1,23 @@
+{
+  "hook": "Morris Worm source recovered after 38 years",
+  "hookText": "The Morris Worm, recovered",
+  "beats": [
+    {
+      "say": "For thirty-eight years, no researcher had seen the original source code of the worm that took down the internet in nineteen eighty-eight.",
+      "visual": 0,
+      "stat": "38 years",
+      "statLabel": "source code unseen"
+    },
+    {
+      "say": "Everything known came from decompilations, while the code obtained for Robert Morris's trial was declared too dangerous and then lost.",
+      "visual": 1
+    },
+    {
+      "say": "Six backups from October fifteenth to November second, nineteen eighty-eight, now show the worm being built step by step, file by file.",
+      "visual": 2,
+      "stat": "6",
+      "statLabel": "backups recovered"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

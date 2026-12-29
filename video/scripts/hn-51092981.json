@@ -1,0 +1,23 @@
+{
+  "hook": "1931 works go free in 2027",
+  "hookText": "Public domain in 2027",
+  "beats": [
+    {
+      "say": "On January first, a new crop of works enters the public domain, free to enjoy, share and reuse for any purpose.",
+      "visual": 0,
+      "stat": "1931",
+      "statLabel": "US works entering in 2027"
+    },
+    {
+      "say": "In the United States that means films and books published in nineteen thirty-one, while life-plus-seventy countries free creators who died in nineteen fifty-six.",
+      "visual": 1
+    },
+    {
+      "say": "The Public Domain Review counts down with thirty-one creators and works, one for each day of December, before all open on January first.",
+      "visual": 2,
+      "stat": "31",
+      "statLabel": "countdown picks"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

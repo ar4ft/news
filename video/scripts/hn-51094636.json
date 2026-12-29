@@ -1,0 +1,23 @@
+{
+  "hook": "Listeners rate AI stems like ground truth",
+  "hookText": "Stem Fission music separation",
+  "beats": [
+    {
+      "say": "Stem Fission takes a song and splits it into vocals, bass, drums and other instruments, with state-of-the-art quality at release.",
+      "visual": 0,
+      "stat": "4",
+      "statLabel": "stems separated"
+    },
+    {
+      "say": "Human listeners rate its outputs just as highly as ground-truth stems on average, according to the project.",
+      "visual": 0
+    },
+    {
+      "say": "Its small on-device model runs around forty times faster than the large model, while songs are separated in overlapping eight-second chunks, with the large model refining estimates in several passes.",
+      "visual": 0,
+      "stat": "40x",
+      "statLabel": "faster small model"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

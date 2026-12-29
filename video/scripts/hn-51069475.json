@@ -1,0 +1,23 @@
+{
+  "hook": "Lock-free code is a networked supercomputer",
+  "hookText": "Lockfree Programming: A Mental Model",
+  "beats": [
+    {
+      "say": "The author argues modern machines are not one big computer, but many individual computers tightly networked together, more like a supercomputer.",
+      "visual": 0,
+      "stat": "64 cores",
+      "statLabel": "on a modern Ryzen example"
+    },
+    {
+      "say": "A dual-socket machine can reach one hundred twenty-eight cores, or two hundred fifty-six threads with simultaneous multithreading switched on.",
+      "visual": 0,
+      "stat": "256",
+      "statLabel": "threads in the example"
+    },
+    {
+      "say": "The mental model starts by reframing lock-free data structures around that reality, instead of diving straight into dry atomic-operation jargon that puts readers to sleep.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

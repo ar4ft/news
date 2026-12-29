@@ -1,0 +1,23 @@
+{
+  "hook": "Git checkouts 26 times faster, 99.7% smaller",
+  "hookText": "Beyond the Git bottleneck",
+  "beats": [
+    {
+      "say": "SourceFS claims Git checkouts twenty-six times faster, with ninety-nine point nine percent less network transfer and no server or client changes.",
+      "visual": 0,
+      "stat": "26x",
+      "statLabel": "faster checkouts"
+    },
+    {
+      "say": "Checking out the Android Open Source Project drops local disk use from one hundred twenty gigabytes to just three hundred seven megabytes.",
+      "visual": 0,
+      "stat": "120 GB → 307 MB",
+      "statLabel": "local disk usage"
+    },
+    {
+      "say": "The pitch targets agentic coding, where developers, continuous integration and AI agents all need far more checkouts than Git was built for.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "A community call to cancel Claude",
+  "hookText": "Time to DeClaude",
+  "beats": [
+    {
+      "say": "DeClaude describes itself as a community call to cancel Claude and move your work elsewhere, tracking research limits, bans and appeals.",
+      "visual": 0
+    },
+    {
+      "say": "It also compares alternatives and explains how to export your data and cancel, with stories readers can bookmark on their own device.",
+      "visual": 1
+    },
+    {
+      "say": "Recent updates include a December twenty-first Claude Code release moving most Opus and Sonnet five point five selections to five point six.",
+      "visual": 0,
+      "stat": "5.6",
+      "statLabel": "new Claude model version"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

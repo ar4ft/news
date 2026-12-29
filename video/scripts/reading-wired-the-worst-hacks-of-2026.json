@@ -1,0 +1,23 @@
+{
+  "hook": "120,000 vulnerabilities found in twelve months",
+  "hookText": "The Worst Hacks of 2026",
+  "beats": [
+    {
+      "say": "Wired calls twenty twenty-six a year when AI kept happening, software vulnerabilities exploded, and outage followed outage across services people rely on every day.",
+      "visual": 0
+    },
+    {
+      "say": "AI models led to discovery of more than one hundred twenty thousand software vulnerabilities across the past twelve months.",
+      "visual": 1,
+      "stat": "120,000+",
+      "statLabel": "vulnerabilities discovered"
+    },
+    {
+      "say": "The list also includes a six point three billion dollar Binance breach, and refrigerators in eleven European countries hit in November.",
+      "visual": 0,
+      "stat": "$6.3B",
+      "statLabel": "Binance breach"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

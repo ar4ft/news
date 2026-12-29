@@ -1,0 +1,25 @@
+{
+  "hook": "SwiftUI used 56% fewer tokens, initially",
+  "hookText": "SwiftUI vs UIKit, written by agents",
+  "beats": [
+    {
+      "say": "Two independent agents built the same task-manager screen, with one thousand one hundred twenty synthetic tasks across twenty-eight days.",
+      "visual": 0,
+      "stat": "1,120",
+      "statLabel": "synthetic tasks"
+    },
+    {
+      "say": "UIKit passed all ten first runtime checks, while SwiftUI needed compile and runtime repairs before both reached ten out of ten.",
+      "visual": 0,
+      "stat": "10/10",
+      "statLabel": "final checks, both"
+    },
+    {
+      "say": "SwiftUI first used fifty-six percent fewer tokens, but totals to verified parity were almost identical, and UIKit scrolled on a real iPhone with zero detected hitches in ten swipes.",
+      "visual": 0,
+      "stat": "56%",
+      "statLabel": "fewer initial tokens"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "32-bit Mac apps, back without Rosetta",
+  "hookText": "32Silicon for Apple Silicon",
+  "beats": [
+    {
+      "say": "In twenty nineteen, macOS stopped running thirty-two-bit programs, and a large part of Mac gaming history stopped with it.",
+      "visual": 0,
+      "stat": "2019",
+      "statLabel": "32-bit Mac support ended"
+    },
+    {
+      "say": "32Silicon runs those Intel Mac programs on Apple Silicon without Rosetta or Wine, translating code to arm64 while it runs.",
+      "visual": 0
+    },
+    {
+      "say": "It supplies about eighteen thousand nine hundred functions of the old system, with Firefox forty-five, QuickTime seven and Angry Birds among the many working apps and free games listed.",
+      "visual": 0,
+      "stat": "18,900",
+      "statLabel": "system functions supplied"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

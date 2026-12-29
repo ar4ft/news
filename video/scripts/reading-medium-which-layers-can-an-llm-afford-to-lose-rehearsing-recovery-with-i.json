@@ -1,0 +1,23 @@
+{
+  "hook": "Drop 8 layers, decode 1.28 times faster",
+  "hookText": "Which LLM layers can go?",
+  "beats": [
+    {
+      "say": "Dropping eight of Llama three point one's thirty-two layers trims it from eight point zero three to six point two nine billion parameters.",
+      "visual": 0,
+      "stat": "8 of 32",
+      "statLabel": "layers dropped"
+    },
+    {
+      "say": "Choosing which layers is the hard part, because a subset's true quality only appears after repair fine-tuning.",
+      "visual": 0
+    },
+    {
+      "say": "Kim and Yun probe in-context learning as a rehearsal of recovery, costing roughly three percent of a full prune-and-repair run, using forward passes only for single-layer ablations.",
+      "visual": 0,
+      "stat": "~3%",
+      "statLabel": "of full prune-and-repair cost"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "All 185 yellow Springer books, one route",
+  "hookText": "Springer Undergraduate Texts route",
+  "beats": [
+    {
+      "say": "Springer's yellow undergraduate texts began in nineteen seventy-four with three books by Paul Halmos, and the series is still growing.",
+      "visual": 0,
+      "stat": "1974",
+      "statLabel": "series started"
+    },
+    {
+      "say": "The books were never numbered, so Abakcus sorted all one hundred eighty-five into four stages, then eight branches to choose from.",
+      "visual": 1,
+      "stat": "185",
+      "statLabel": "books sorted"
+    },
+    {
+      "say": "It starts with learning to prove, opening with The Art of Proof, then Reading, Writing, and Proving, Halmos's Naive Set Theory, and discrete mathematics.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
