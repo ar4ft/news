@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.552
+A C compiler
+
+00:00:01.364 --> 00:00:02.779
+running entirely on
+
+00:00:02.591 --> 00:00:03.380
+GPU
+
+00:00:03.918 --> 00:00:05.568
+gpucc runs preprocessing
+
+00:00:05.604 --> 00:00:07.880
+lexing parsing optimization
+
+00:00:07.975 --> 00:00:09.425
+register allocation
+
+00:00:09.236 --> 00:00:10.604
+and code generation
+
+00:00:10.439 --> 00:00:11.406
+directly on an
+
+00:00:11.229 --> 00:00:12.443
+NVIDIA GPU
+
+00:00:12.703 --> 00:00:13.693
+written in CUDA
+
+00:00:14.230 --> 00:00:15.421
+The host CPU
+
+00:00:15.244 --> 00:00:16.317
+does zero C
+
+00:00:16.129 --> 00:00:17.343
+parsing or code
+
+00:00:17.155 --> 00:00:17.991
+generation
+
+00:00:18.086 --> 00:00:19.147
+copying source to
+
+00:00:18.959 --> 00:00:20.161
+video memory once
+
+00:00:19.973 --> 00:00:21.211
+and writing object
+
+00:00:21.022 --> 00:00:22.166
+files to disk
+
+00:00:22.694 --> 00:00:24.109
+It is experimental
+
+00:00:23.920 --> 00:00:24.958
+and early-stage
+
+00:00:25.100 --> 00:00:26.620
+verified bit-identical
+
+00:00:26.432 --> 00:00:27.741
+against GCC on
+
+00:00:27.552 --> 00:00:28.024
+zlib
+
+00:00:28.166 --> 00:00:28.802
+Lua
+
+00:00:28.897 --> 00:00:30.748
+zstd and mbedTLS
+
+00:00:30.595 --> 00:00:31.550
+in the project's
+
+00:00:31.444 --> 00:00:32.741
+own reported tests
+
+00:00:32.552 --> 00:00:33.790
+and benchmarks
+
+00:00:34.326 --> 00:00:35.340
+Full story on
+
+00:00:35.151 --> 00:00:36.047
+the dashboard

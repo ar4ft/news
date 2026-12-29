@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.894
+Git checkouts 26
+
+00:00:01.706 --> 00:00:02.684
+times faster
+
+00:00:02.838 --> 00:00:05.173
+99.7% smaller
+
+00:00:05.694 --> 00:00:07.168
+SourceFS claims Git
+
+00:00:06.979 --> 00:00:08.264
+checkouts twenty-six
+
+00:00:08.076 --> 00:00:09.078
+times faster
+
+00:00:09.244 --> 00:00:10.552
+with ninety-nine point
+
+00:00:10.364 --> 00:00:11.543
+nine percent less
+
+00:00:11.354 --> 00:00:12.757
+network transfer and
+
+00:00:12.675 --> 00:00:13.701
+no server or
+
+00:00:13.512 --> 00:00:14.632
+client changes
+
+00:00:15.166 --> 00:00:15.967
+Checking out the
+
+00:00:15.791 --> 00:00:17.064
+Android Open Source
+
+00:00:16.876 --> 00:00:18.302
+Project drops local
+
+00:00:18.114 --> 00:00:19.222
+disk use from
+
+00:00:19.034 --> 00:00:20.130
+one hundred twenty
+
+00:00:19.942 --> 00:00:21.345
+gigabytes to just
+
+00:00:21.157 --> 00:00:22.406
+three hundred seven
+
+00:00:22.218 --> 00:00:23.055
+megabytes
+
+00:00:23.582 --> 00:00:24.631
+The pitch targets
+
+00:00:24.502 --> 00:00:25.857
+agentic coding where
+
+00:00:25.669 --> 00:00:27.273
+developers continuous
+
+00:00:27.084 --> 00:00:28.664
+integration and AI
+
+00:00:28.476 --> 00:00:29.737
+agents all need
+
+00:00:29.549 --> 00:00:30.822
+far more checkouts
+
+00:00:30.634 --> 00:00:31.317
+than Git was
+
+00:00:31.129 --> 00:00:31.942
+built for
+
+00:00:32.478 --> 00:00:33.492
+Full story on
+
+00:00:33.303 --> 00:00:34.199
+the dashboard

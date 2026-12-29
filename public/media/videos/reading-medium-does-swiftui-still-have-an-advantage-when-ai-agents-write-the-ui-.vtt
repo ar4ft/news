@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.708
+SwiftUI used 56%
+
+00:00:02.520 --> 00:00:03.982
+fewer tokens initially
+
+00:00:04.518 --> 00:00:05.933
+Two independent agents
+
+00:00:05.756 --> 00:00:06.652
+built the same
+
+00:00:06.464 --> 00:00:07.796
+task-manager screen
+
+00:00:07.985 --> 00:00:09.081
+with one thousand
+
+00:00:08.893 --> 00:00:10.213
+one hundred twenty
+
+00:00:10.025 --> 00:00:11.664
+synthetic tasks across
+
+00:00:11.476 --> 00:00:12.560
+twenty-eight days
+
+00:00:13.078 --> 00:00:14.493
+UIKit passed all
+
+00:00:14.304 --> 00:00:15.507
+ten first runtime
+
+00:00:15.319 --> 00:00:15.884
+checks
+
+00:00:15.955 --> 00:00:17.476
+while SwiftUI needed
+
+00:00:17.288 --> 00:00:18.726
+compile and runtime
+
+00:00:18.538 --> 00:00:19.787
+repairs before both
+
+00:00:19.599 --> 00:00:20.483
+reached ten out
+
+00:00:20.295 --> 00:00:20.955
+of ten
+
+00:00:21.494 --> 00:00:23.144
+SwiftUI first used
+
+00:00:22.956 --> 00:00:24.465
+fifty-six percent fewer
+
+00:00:24.277 --> 00:00:24.996
+tokens
+
+00:00:25.067 --> 00:00:26.057
+but totals to
+
+00:00:25.869 --> 00:00:27.225
+verified parity were
+
+00:00:27.036 --> 00:00:28.215
+almost identical
+
+00:00:28.357 --> 00:00:29.630
+and UIKit scrolled
+
+00:00:29.442 --> 00:00:30.161
+on a real
+
+00:00:29.973 --> 00:00:31.140
+iPhone with zero
+
+00:00:30.975 --> 00:00:32.201
+detected hitches in
+
+00:00:32.013 --> 00:00:33.015
+ten swipes
+
+00:00:33.534 --> 00:00:34.548
+Full story on
+
+00:00:34.359 --> 00:00:35.255
+the dashboard

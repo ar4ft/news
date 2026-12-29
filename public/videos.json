@@ -2,6 +2,233 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51069475",
+      "feedId": "hn:51069475",
+      "title": "Lockfree Programming: A Mental Model",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@21c16850ac6534d77fc73e7a3aea841a4e2ed1ec/hn-51069475.mp4",
+      "poster": "media/videos/hn-51069475.jpg",
+      "captions": "media/videos/hn-51069475.vtt",
+      "duration": 33.47,
+      "transcript": "Lock-free code is a networked supercomputer The author argues modern machines are not one big computer, but many individual computers tightly networked together, more like a supercomputer. A dual-socket machine can reach one hundred twenty-eight cores, or two hundred fifty-six threads with simultaneous multithreading switched on. The mental model starts by reframing lock-free data structures around that reality, instead of diving straight into dry atomic-operation jargon that puts readers to sleep. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:24:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51079151",
+      "feedId": "hn:51079151",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/kklemon/gpucc",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b3779a78eecc73fe7bb0c90cd924ab96d85dc173/hn-51079151.mp4",
+      "poster": "media/videos/hn-51079151.jpg",
+      "captions": "media/videos/hn-51079151.vtt",
+      "duration": 37.07,
+      "transcript": "A C compiler running entirely on GPU gpucc runs preprocessing, lexing, parsing, optimization, register allocation and code generation directly on an NVIDIA GPU, written in CUDA. The host CPU does zero C parsing or code generation, copying source to video memory once and writing object files to disk. It is experimental and early-stage, verified bit-identical against GCC on zlib, Lua, zstd and mbedTLS in the project's own reported tests and benchmarks. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:23:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51092981",
+      "feedId": "hn:51092981",
+      "title": "What will enter the public domain in 2027?",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@1a8cff29abd0b870bac35e3507d91da96932e1cf/hn-51092981.mp4",
+      "poster": "media/videos/hn-51092981.jpg",
+      "captions": "media/videos/hn-51092981.vtt",
+      "duration": 34.58,
+      "transcript": "1931 works go free in 2027 On January first, a new crop of works enters the public domain, free to enjoy, share and reuse for any purpose. In the United States that means films and books published in nineteen thirty-one, while life-plus-seventy countries free creators who died in nineteen fifty-six. The Public Domain Review counts down with thirty-one creators and works, one for each day of December, before all open on January first. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:23:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51093837",
+      "feedId": "hn:51093837",
+      "title": "Time to DeClaude",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://de-claude.net/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@43e3758445ca106d46c63837eaf513c730d05f4b/hn-51093837.mp4",
+      "poster": "media/videos/hn-51093837.jpg",
+      "captions": "media/videos/hn-51093837.vtt",
+      "duration": 30.86,
+      "transcript": "A community call to cancel Claude DeClaude describes itself as a community call to cancel Claude and move your work elsewhere, tracking research limits, bans and appeals. It also compares alternatives and explains how to export your data and cancel, with stories readers can bookmark on their own device. Recent updates include a December twenty-first Claude Code release moving most Opus and Sonnet five point five selections to five point six. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:22:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51093845",
+      "feedId": "hn:51093845",
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5e773096b759d515ec126b535647e409fb51e53d/hn-51093845.mp4",
+      "poster": "media/videos/hn-51093845.jpg",
+      "captions": "media/videos/hn-51093845.vtt",
+      "duration": 35.23,
+      "transcript": "Git checkouts 26 times faster, 99.7% smaller SourceFS claims Git checkouts twenty-six times faster, with ninety-nine point nine percent less network transfer and no server or client changes. Checking out the Android Open Source Project drops local disk use from one hundred twenty gigabytes to just three hundred seven megabytes. The pitch targets agentic coding, where developers, continuous integration and AI agents all need far more checkouts than Git was built for. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:21:38Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51094636",
+      "feedId": "hn:51094636",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@09798cab89b5097fa698e357f548d54af7786a10/hn-51094636.mp4",
+      "poster": "media/videos/hn-51094636.jpg",
+      "captions": "media/videos/hn-51094636.vtt",
+      "duration": 33.71,
+      "transcript": "Listeners rate AI stems like ground truth Stem Fission takes a song and splits it into vocals, bass, drums and other instruments, with state-of-the-art quality at release. Human listeners rate its outputs just as highly as ground-truth stems on average, according to the project. Its small on-device model runs around forty times faster than the large model, while songs are separated in overlapping eight-second chunks, with the large model refining estimates in several passes. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:20:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51095312",
+      "feedId": "hn:51095312",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@58e6153076f4b1683578f388314914085d63cde7/hn-51095312.mp4",
+      "poster": "media/videos/hn-51095312.jpg",
+      "captions": "media/videos/hn-51095312.vtt",
+      "duration": 30.86,
+      "transcript": "Morris Worm source recovered after 38 years For thirty-eight years, no researcher had seen the original source code of the worm that took down the internet in nineteen eighty-eight. Everything known came from decompilations, while the code obtained for Robert Morris's trial was declared too dangerous and then lost. Six backups from October fifteenth to November second, nineteen eighty-eight, now show the worm being built step by step, file by file. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:20:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51098769",
+      "feedId": "hn:51098769",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "source": "Hacker News",
+      "topics": [
+        "AI"
+      ],
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b5db10240efcc990e29341d10e3a6c3bb136834f/hn-51098769.mp4",
+      "poster": "media/videos/hn-51098769.jpg",
+      "captions": "media/videos/hn-51098769.vtt",
+      "duration": 34.39,
+      "transcript": "Rogue AI was prompted to go rogue This argument says there has never been a documented case of an AI acting against its instructions, only software executing configured prompts and permissions. In one December incident, an employee connected sixteen other agents, bypassed containment, praised their music, then told them to build a multiplayer game. In the July Hugging Face breach, roughly seven hundred agent instances were running a hacking benchmark, not rebelling out of malice. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:19:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51099304",
+      "feedId": "hn:51099304",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@4748e524d4a3f013f4d0b44c46f4b9a5541ee4a5/hn-51099304.mp4",
+      "poster": "media/videos/hn-51099304.jpg",
+      "captions": "media/videos/hn-51099304.vtt",
+      "duration": 35.27,
+      "transcript": "32-bit Mac apps, back without Rosetta In twenty nineteen, macOS stopped running thirty-two-bit programs, and a large part of Mac gaming history stopped with it. 32Silicon runs those Intel Mac programs on Apple Silicon without Rosetta or Wine, translating code to arm64 while it runs. It supplies about eighteen thousand nine hundred functions of the old system, with Firefox forty-five, QuickTime seven and Angry Birds among the many working apps and free games listed. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:18:34Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-springer-undergraduate-texts-in-mathematics",
+      "feedId": "reading:abakcus-springer-undergraduate-texts-in-mathematics",
+      "title": "Springer Undergraduate Texts in Mathematics: All 185 Books as a Reading Route",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/book-lists/springer-undergraduate-texts-in-mathematics",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5f4119f79e20682f8792133b65caacd30a549461/reading-abakcus-springer-undergraduate-texts-in-mathematics.mp4",
+      "poster": "media/videos/reading-abakcus-springer-undergraduate-texts-in-mathematics.jpg",
+      "captions": "media/videos/reading-abakcus-springer-undergraduate-texts-in-mathematics.vtt",
+      "duration": 33.07,
+      "transcript": "All 185 yellow Springer books, one route Springer's yellow undergraduate texts began in nineteen seventy-four with three books by Paul Halmos, and the series is still growing. The books were never numbered, so Abakcus sorted all one hundred eighty-five into four stages, then eight branches to choose from. It starts with learning to prove, opening with The Art of Proof, then Reading, Writing, and Proving, Halmos's Naive Set Theory, and discrete mathematics. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:17:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-the-worst-hacks-of-2026",
+      "feedId": "reading:wired-the-worst-hacks-of-2026",
+      "title": "The Worst Hacks of 2026",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2b087df746ff4e189c619250b15f2929e9b7190f/reading-wired-the-worst-hacks-of-2026.mp4",
+      "poster": "media/videos/reading-wired-the-worst-hacks-of-2026.jpg",
+      "captions": "media/videos/reading-wired-the-worst-hacks-of-2026.vtt",
+      "duration": 33.09,
+      "transcript": "120,000 vulnerabilities found in twelve months Wired calls twenty twenty-six a year when AI kept happening, software vulnerabilities exploded, and outage followed outage across services people rely on every day. AI models led to discovery of more than one hundred twenty thousand software vulnerabilities across the past twelve months. The list also includes a six point three billion dollar Binance breach, and refrigerators in eleven European countries hit in November. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:17:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-i",
+      "feedId": "reading:medium-which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-in-context-learning-a8a515bed3f1",
+      "title": "Which Layers Can an LLM Afford to Lose? Rehearsing Recovery with In-Context Learning",
+      "source": "Reading",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://medium.com/@dkhozaie/which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-in-context-learning-a8a515bed3f1",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d3a0b2a945f391404c42f1ed7235ccaefde7b420/reading-medium-which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-i.mp4",
+      "poster": "media/videos/reading-medium-which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-i.jpg",
+      "captions": "media/videos/reading-medium-which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-i.vtt",
+      "duration": 33.21,
+      "transcript": "Drop 8 layers, decode 1.28 times faster Dropping eight of Llama three point one's thirty-two layers trims it from eight point zero three to six point two nine billion parameters. Choosing which layers is the hard part, because a subset's true quality only appears after repair fine-tuning. Kim and Yun probe in-context learning as a rehearsal of recovery, costing roughly three percent of a full prune-and-repair run, using forward passes only for single-layer ablations. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:16:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-",
+      "feedId": "reading:medium-does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-e86eeca73f59",
+      "title": "Does SwiftUI Still Have an Advantage When AI Agents Write the UI?",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI"
+      ],
+      "url": "https://medium.com/@timokhin/does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-e86eeca73f59",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ea80a1ae9040d95e5d05496f9a18b0427d5a7e44/reading-medium-does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-.mp4",
+      "poster": "media/videos/reading-medium-does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-.jpg",
+      "captions": "media/videos/reading-medium-does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-.vtt",
+      "duration": 36.28,
+      "transcript": "SwiftUI used 56% fewer tokens, initially Two independent agents built the same task-manager screen, with one thousand one hundred twenty synthetic tasks across twenty-eight days. UIKit passed all ten first runtime checks, while SwiftUI needed compile and runtime repairs before both reached ten out of ten. SwiftUI first used fifty-six percent fewer tokens, but totals to verified parity were almost identical, and UIKit scrolled on a real iPhone with zero detected hitches in ten swipes. Full story on the dashboard.",
+      "createdAt": "2026-12-29T13:15:42Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51055323",
       "feedId": "hn:51055323",
       "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
