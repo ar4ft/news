@@ -1,0 +1,21 @@
+{
+  "hook": "Prompt to live web app, hosting included",
+  "hookText": "Prompt to live web app, hosting included",
+  "beats": [
+    {
+      "say": "Google launched Antigravity Apps, taking a web app from a prompt to a live cloud dot run address.",
+      "visual": 0
+    },
+    {
+      "say": "It sets up hosting, a database, and Google Sign-In, and updates the live app when you ask for changes.",
+      "visual": 1
+    },
+    {
+      "say": "Eligible Google AI Pro and Ultra accounts can keep up to 10 apps online at no cost.",
+      "visual": 2,
+      "stat": "10",
+      "statLabel": "free live apps"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

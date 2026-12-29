@@ -1,0 +1,23 @@
+{
+  "hook": "Qwen4 35B, squeezed onto 16 gigabytes of RAM",
+  "hookText": "Qwen4 35B, squeezed onto 16 gigabytes of RAM",
+  "beats": [
+    {
+      "say": "Unsloth released GGUF files of Alibaba's Qwen4 35B that it says run on 16 gigabytes of RAM.",
+      "visual": 0,
+      "stat": "16 GB",
+      "statLabel": "RAM needed"
+    },
+    {
+      "say": "The smallest file is 12.5 gigabytes, and the 4-bit file keeps about 97 percent of full model performance in Unsloth's tests.",
+      "visual": 1,
+      "stat": "97%",
+      "statLabel": "of full performance"
+    },
+    {
+      "say": "It is free on Hugging Face under Apache 2.0, keeping a 1 million token context and image input.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Open source maintainers are closing pull requests",
+  "hookText": "Open source maintainers are closing pull requests",
+  "beats": [
+    {
+      "say": "Some maintainers now accept only issues, not pull requests, as AI clogs their trackers.",
+      "visual": 0
+    },
+    {
+      "say": "AI is finding bugs nobody has ever hit in production, and dismissing those diffs safely is expensive and draining.",
+      "visual": 0
+    },
+    {
+      "say": "An issues-only workflow skips external diffs completely, flipping a rule that once filtered out half-baked requests.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

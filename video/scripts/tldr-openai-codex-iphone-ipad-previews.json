@@ -1,0 +1,19 @@
+{
+  "hook": "Build iPhone apps in Codex, no Xcode setup",
+  "hookText": "Build iPhone apps in Codex, no Xcode setup",
+  "beats": [
+    {
+      "say": "OpenAI added live iPhone and iPad app previews to Codex Cloud, right alongside the chat.",
+      "visual": 0
+    },
+    {
+      "say": "ChatGPT Plus, Pro, and Business users can describe an iOS app and tap through a live preview as they iterate.",
+      "visual": 1
+    },
+    {
+      "say": "Apple Watch previews are not supported, and you still need a Mac with Xcode to build, sign, and install.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

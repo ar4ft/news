@@ -1,0 +1,21 @@
+{
+  "hook": "An intruder reached Mistral's Vibe coding sandboxes",
+  "hookText": "An intruder reached Mistral's Vibe coding sandboxes",
+  "beats": [
+    {
+      "say": "An intruder accessed some of Mistral AI's Vibe sandboxes in early November, the company told affected customers.",
+      "visual": 0
+    },
+    {
+      "say": "Those temporary workspaces may have held customer source code, uploaded files, and session histories.",
+      "visual": 1
+    },
+    {
+      "say": "Only sandboxes created on November 3 and 4 and active during the attack could be reached, Mistral says.",
+      "visual": 2,
+      "stat": "Nov 3\u20134",
+      "statLabel": "sandboxes at risk"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

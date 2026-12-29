@@ -1,0 +1,19 @@
+{
+  "hook": "OpenAI agents, now managed inside Amazon Bedrock",
+  "hookText": "OpenAI agents, now managed inside Amazon Bedrock",
+  "beats": [
+    {
+      "say": "AWS launched a preview of managed agents that run OpenAI's Codex harness on Amazon Bedrock.",
+      "visual": 0
+    },
+    {
+      "say": "Bedrock handles inference and session persistence, so agent sessions keep their memory across turns.",
+      "visual": 1
+    },
+    {
+      "say": "Customers still control tool execution, infrastructure, and permissions, keeping the risky parts in their own hands.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

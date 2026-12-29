@@ -1,0 +1,23 @@
+{
+  "hook": "560 billion parameters, only 25 billion awake",
+  "hookText": "560 billion parameters, only 25 billion awake",
+  "beats": [
+    {
+      "say": "Ant Group released Ling-3.3-flash, an open-weight model reading text, images, and video.",
+      "visual": 0
+    },
+    {
+      "say": "It has 560 billion parameters but uses 25 billion at a time, with up to 1 million tokens of context.",
+      "visual": 1,
+      "stat": "560B / 25B",
+      "statLabel": "total / active parameters"
+    },
+    {
+      "say": "Ant reports hallucinations fell from 34.7 to 20.8 percent on one test, under an MIT license.",
+      "visual": 2,
+      "stat": "34.7% \u2192 20.8%",
+      "statLabel": "hallucination rate"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

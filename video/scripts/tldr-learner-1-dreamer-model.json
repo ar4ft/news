@@ -1,0 +1,21 @@
+{
+  "hook": "A model whose only job is remembering for agents",
+  "hookText": "A model whose only job is remembering for agents",
+  "beats": [
+    {
+      "say": "Learner-1 is a dreamer model trained only to write and consolidate agent memory, not to do the task itself.",
+      "visual": 0
+    },
+    {
+      "say": "Dreaming merges notes, corrects the wrong ones, and removes stale ones, but doing it with the main model is expensive.",
+      "visual": 0
+    },
+    {
+      "say": "On a large code corpus, dreaming took an agent from 13 percent to 48 percent of grading criteria over 128 sessions.",
+      "visual": 0,
+      "stat": "13% \u2192 48%",
+      "statLabel": "grading criteria, 2 to 128 sessions"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

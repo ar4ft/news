@@ -1,0 +1,25 @@
+{
+  "hook": "OpenAI claims a million-dollar math proof",
+  "hookText": "OpenAI claims a million-dollar math proof",
+  "beats": [
+    {
+      "say": "OpenAI published eight papers it says prove the full Birch and Swinnerton-Dyer conjecture, from an unreleased model.",
+      "visual": 0,
+      "stat": "8",
+      "statLabel": "papers published"
+    },
+    {
+      "say": "An earlier 896-page paper covered the half carrying a 1 million dollar prize.",
+      "visual": 0,
+      "stat": "896",
+      "statLabel": "pages, earlier paper"
+    },
+    {
+      "say": "About 42 percent is in Lean for computer checking, but independent mathematicians have yet to review the new work.",
+      "visual": 0,
+      "stat": "42%",
+      "statLabel": "in Lean"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

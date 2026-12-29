@@ -1,0 +1,19 @@
+{
+  "hook": "Claude Desktop quietly collected device metadata",
+  "hookText": "Claude Desktop quietly collected device metadata",
+  "beats": [
+    {
+      "say": "Claude Desktop on Windows and macOS previously included a device inspection module collecting large volumes of user data.",
+      "visual": 0
+    },
+    {
+      "say": "The data could be enough to build a detailed profile of a customer, critics say.",
+      "visual": 0
+    },
+    {
+      "say": "Anthropic confirmed the module, says current versions removed it, and claims it targeted account farms without reading chats.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
