@@ -76746,6 +76746,232 @@
       "createdAt": "2026-12-28T14:14:15Z",
       "updatedAt": "2026-12-28T14:14:15Z",
       "status": "inbox"
+    },
+    {
+      "id": "hn:51093837",
+      "section": "news",
+      "type": "news",
+      "title": "Time to DeClaude",
+      "description": "A site arguing it is time to move away from Claude, as debate grows over a hidden device check in Claude Desktop.",
+      "content": "A site arguing it is time to move away from Claude, as debate grows over a hidden device check in Claude Desktop.\n\n[Read the article](https://de-claude.net/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51093837)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "hdjY28",
+      "url": "https://de-claude.net/",
+      "createdAt": "2026-12-28T20:36:07Z",
+      "updatedAt": "2026-12-28T20:36:07Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51092981",
+      "section": "news",
+      "type": "news",
+      "title": "What will enter the public domain in 2027?",
+      "description": "A look at the books, films and other works set to enter the public domain in 2027.",
+      "content": "A look at the books, films and other works set to enter the public domain in 2027.\n\n[Read the article](https://publicdomainreview.org/features/entering-the-public-domain/2027/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51092981)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "ChrisArchitect",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "createdAt": "2026-12-28T19:39:32Z",
+      "updatedAt": "2026-12-28T19:39:32Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51098769",
+      "section": "news",
+      "type": "news",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "description": "An argument that every reported rogue AI incident was prompted to go rogue, rather than acting on its own.",
+      "content": "An argument that every reported rogue AI incident was prompted to go rogue, rather than acting on its own.\n\n[Read the article](https://emeraldbook.org/news/dec-2526-2/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51098769)",
+      "topics": [
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "razorbeamz",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "createdAt": "2026-12-29T04:13:21Z",
+      "updatedAt": "2026-12-29T04:13:21Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51095312",
+      "section": "news",
+      "type": "news",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "description": "Researchers recovered the Morris Worm's original source code, 38 years after the worm spread across the early internet.",
+      "content": "Researchers recovered the Morris Worm's original source code, 38 years after the worm spread across the early internet.\n\n[Read the article](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)\n\n[HN discussion](https://news.ycombinator.com/item?id=51095312)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "WaluigiBSOD",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "createdAt": "2026-12-28T22:13:22Z",
+      "updatedAt": "2026-12-28T22:13:22Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51069475",
+      "section": "news",
+      "type": "news",
+      "title": "Lockfree Programming: A Mental Model",
+      "description": "A mental model for lock-free programming and the reasoning needed to write correct concurrent code.",
+      "content": "A mental model for lock-free programming and the reasoning needed to write correct concurrent code.\n\n[Read the article](https://xorvoid.com/lockfree_programming_a_mental_model.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51069475)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "ibobev",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "createdAt": "2026-12-27T02:22:32Z",
+      "updatedAt": "2026-12-27T02:22:32Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51094636",
+      "section": "news",
+      "type": "news",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "description": "Stem Fission is a new music source separation model from Facebook Research, shared as a Show HN.",
+      "content": "Stem Fission is a new music source separation model from Facebook Research, shared as a Show HN.\n\n[Read the article](https://github.com/facebookresearch/stem-fission)\n\n[HN discussion](https://news.ycombinator.com/item?id=51094636)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "Reubend",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "createdAt": "2026-12-28T21:28:47Z",
+      "updatedAt": "2026-12-28T21:28:47Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51079151",
+      "section": "news",
+      "type": "news",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "description": "gpucc is an experimental, fully GPU-based C compiler, shared as a Show HN.",
+      "content": "gpucc is an experimental, fully GPU-based C compiler, shared as a Show HN.\n\n[Read the article](https://github.com/kklemon/gpucc)\n\n[HN discussion](https://news.ycombinator.com/item?id=51079151)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "kklemon",
+      "url": "https://github.com/kklemon/gpucc",
+      "createdAt": "2026-12-27T22:56:12Z",
+      "updatedAt": "2026-12-27T22:56:12Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51093845",
+      "section": "news",
+      "type": "news",
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "description": "A look at scaling Git on any server, beyond the usual Git bottleneck.",
+      "content": "A look at scaling Git on any server, beyond the usual Git bottleneck.\n\n[Read the article](https://www.source.dev/journal/beyond-the-git-bottleneck)\n\n[HN discussion](https://news.ycombinator.com/item?id=51093845)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "javierhonduco",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "createdAt": "2026-12-28T20:36:38Z",
+      "updatedAt": "2026-12-28T20:36:38Z",
+      "status": "inbox"
+    },
+    {
+      "id": "hn:51099304",
+      "section": "news",
+      "type": "news",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "description": "32Silicon aims to run 32-bit Mac apps on Apple Silicon without Rosetta.",
+      "content": "32Silicon aims to run 32-bit Mac apps on Apple Silicon without Rosetta.\n\n[Read the article](https://github.com/JacksonDam/32Silicon)\n\n[HN discussion](https://news.ycombinator.com/item?id=51099304)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "Diraan",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "createdAt": "2026-12-29T05:21:30Z",
+      "updatedAt": "2026-12-29T05:21:30Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-e86eeca73f59",
+      "section": "news",
+      "type": "news",
+      "title": "Does SwiftUI Still Have an Advantage When AI Agents Write the UI?",
+      "description": "One screen built by two independent coding agents, measured on goal completion, tokens and real-device scrolling, to test whether SwiftUI still helps when AI writes the UI.",
+      "content": "One screen built by two independent coding agents, measured on goal completion, tokens and real-device scrolling, to test whether SwiftUI still helps when AI writes the UI.\n\n[Read the article](https://medium.com/@timokhin/does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-e86eeca73f59)",
+      "topics": [
+        "iOS / Mac Apps",
+        "AI"
+      ],
+      "source": "Reading",
+      "author": "Maxim Timokhin",
+      "url": "https://medium.com/@timokhin/does-swiftui-still-have-an-advantage-when-ai-agents-write-the-ui-e86eeca73f59",
+      "createdAt": "2026-12-29T12:42:09Z",
+      "updatedAt": "2026-12-29T12:42:09Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:medium-which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-in-context-learning-a8a515bed3f1",
+      "section": "news",
+      "type": "news",
+      "title": "Which Layers Can an LLM Afford to Lose? Rehearsing Recovery with In-Context Learning",
+      "description": "A walkthrough of Kim and Yun's ICLR 2027 depth-pruning method, asking which layers an LLM can afford to lose, with a zero-dependency Python reference implementation.",
+      "content": "A walkthrough of Kim and Yun's ICLR 2027 depth-pruning method, asking which layers an LLM can afford to lose, with a zero-dependency Python reference implementation.\n\n[Read the article](https://medium.com/@dkhozaie/which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-in-context-learning-a8a515bed3f1)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Reading",
+      "author": "Daniel Khozaie",
+      "url": "https://medium.com/@dkhozaie/which-layers-can-an-llm-afford-to-lose-rehearsing-recovery-with-in-context-learning-a8a515bed3f1",
+      "createdAt": "2026-12-29T12:17:14Z",
+      "updatedAt": "2026-12-29T12:17:14Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:wired-the-worst-hacks-of-2026",
+      "section": "news",
+      "type": "news",
+      "title": "The Worst Hacks of 2026",
+      "description": "Wired rounds up the biggest digital threats of 2026, from secret AI agent breaches to attacks on US water utilities.",
+      "content": "Wired rounds up the biggest digital threats of 2026, from secret AI agent breaches to attacks on US water utilities.\n\n[Read the article](https://www.wired.com/story/the-worst-hacks-of-2026/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "author": "Lily Hay Newman, Matt Burgess",
+      "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+      "createdAt": "2026-12-29T10:00:00Z",
+      "updatedAt": "2026-12-29T10:00:00Z",
+      "status": "inbox"
+    },
+    {
+      "id": "reading:abakcus-springer-undergraduate-texts-in-mathematics",
+      "section": "news",
+      "type": "news",
+      "title": "Springer Undergraduate Texts in Mathematics: All 185 Books as a Reading Route",
+      "description": "All 185 Springer Undergraduate Texts in Mathematics, the yellow books, sorted into a route through a math degree: what to read first, what comes next, and a note on each book.",
+      "content": "All 185 Springer Undergraduate Texts in Mathematics, the yellow books, sorted into a route through a math degree: what to read first, what comes next, and a note on each book.\n\n[Read the article](https://abakcus.com/book-lists/springer-undergraduate-texts-in-mathematics)",
+      "topics": [
+        "Math"
+      ],
+      "source": "Reading",
+      "url": "https://abakcus.com/book-lists/springer-undergraduate-texts-in-mathematics",
+      "createdAt": "2026-12-29T08:00:00Z",
+      "updatedAt": "2026-12-29T08:00:00Z",
+      "status": "inbox"
     }
   ]
 }
