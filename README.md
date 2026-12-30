@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open the URL shown by Astro, including `/personal-dashboard/` (normally `http://localhost:4321/personal-dashboard/`).
+Open the URL shown by Astro, including `/news/` (normally `http://localhost:4321/news/`).
 
 ```sh
 npm run check
@@ -22,16 +22,16 @@ npm run preview
 
 ## Publish on GitHub Pages
 
-Create an **empty public** GitHub repository named `personal-dashboard` under your account. From this directory:
+For a new deployment, create an **empty public** GitHub repository named `news` under your account. From this directory:
 
 ```sh
-git remote add origin https://github.com/YOUR_USERNAME/personal-dashboard.git
+git remote add origin https://github.com/YOUR_USERNAME/news.git
 git push -u origin main
 ```
 
 In **Settings → Pages → Build and deployment**, select **GitHub Actions**. If the first run happened before Pages was enabled, rerun **Deploy dashboard to GitHub Pages** in Actions. The workflow also validates pull requests without deploying them.
 
-The workflow automatically derives the owner and repository base path from `GITHUB_REPOSITORY`. The intended URL is `https://YOUR_USERNAME.github.io/personal-dashboard/`. For local development with a different owner/repo, set `GITHUB_REPOSITORY` for the command, e.g. `GITHUB_REPOSITORY=YOUR_USERNAME/personal-dashboard npm run dev`.
+The workflow automatically derives the owner and repository base path from `GITHUB_REPOSITORY`. The intended URL is `https://YOUR_USERNAME.github.io/news/`. For local development with a different owner/repo, set `GITHUB_REPOSITORY` for the command, e.g. `GITHUB_REPOSITORY=YOUR_USERNAME/news npm run dev`.
 
 Private repository Pages publishing requires an eligible GitHub plan. Repository privacy does **not** generally make the published website private; treat committed dashboard content as public. Do not put private calendar information or tokens in the content file. This project has no authentication layer.
 
@@ -140,7 +140,7 @@ After the first successful online visit, all dashboard sections, bundled images,
 
 A new deployment offers an **Update** button after its offline files finish downloading. Updating reloads open dashboard tabs and preserves local workspace data. Installation does not add cross-device sync; export a backup before clearing browser/site storage. Phone browsers may keep the installed app's storage separate from an existing browser tab, so import a workspace backup if needed.
 
-After a repository rename, open the new Pages URL. Existing installed apps may still launch the old URL; export a workspace backup before removing the old installation, then install from the new URL and restore if needed. Browser storage keys stay unchanged, so the same browser profile retains its workspace.
+If the GitHub owner changes, GitHub Pages uses a different hostname. Browser storage is isolated by origin, so existing favorites, notes and boards do not automatically carry over even when the storage key and browser profile are unchanged. While the old site or installed app still opens, use **Feeds & backup → Export workspace** and keep the backup somewhere safe. Open [the new dashboard](https://arafkt.github.io/news/), export any destination-only changes before restoring (restore replaces local state), then import the old workspace backup and verify favorites and notes. Install the new app and confirm it opens correctly before removing the old installation. Do not clear old site storage merely to fix a stale bookmark; the old hostname may not continue to be available.
 
 `npm run build` generates a base-aware manifest and versioned service worker with a complete offline asset list. PWA browser checks verify Chromium installability, manifest and Apple metadata, icon sizes, offline navigation/images/edits, and update activation without losing local data. Installation UI checks emulate iPhone, iPad desktop mode, Android prompt outcomes and standalone display; these do not automate the operating system’s home-screen installation. Changes to PWA caching live in `scripts/build-pwa.mjs`; no service-worker cache contains private credentials.
 

@@ -6,7 +6,7 @@ const assert = require('node:assert/strict');
     args: ['--no-sandbox'],
     ...(process.env.DASHBOARD_TEST_PROXY ? { proxy: { server: process.env.DASHBOARD_TEST_PROXY, bypass: 'localhost,127.0.0.1' } } : {}),
   });
-  const root = process.env.DASHBOARD_TEST_URL || 'http://localhost:4322/personal-dashboard/';
+  const root = process.env.DASHBOARD_TEST_URL || 'http://localhost:4322/news/';
   const errors = [];
   const cases = [
     { name: 'iPhone', ua: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1', expected: /Safari.*Share → Add to Home Screen.*Open as Web App/ },

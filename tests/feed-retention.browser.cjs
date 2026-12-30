@@ -8,7 +8,7 @@ const assert = require('node:assert/strict');
     ...(process.env.DASHBOARD_TEST_PROXY ? { proxy: { server: process.env.DASHBOARD_TEST_PROXY, bypass: 'localhost,127.0.0.1' } } : {}),
   });
   const context = await browser.newContext({ viewport: { width: 390, height: 844 }, isMobile: true, hasTouch: true, serviceWorkers: 'block' });
-  const root = process.env.DASHBOARD_TEST_URL || 'http://localhost:4322/personal-dashboard/';
+  const root = process.env.DASHBOARD_TEST_URL || 'http://localhost:4322/news/';
   const feed = { version: 1, items: Array.from({ length: 701 }, (_, index) => ({
     id: `retention:${index}`, section: 'news', title: `Retained story number ${index}`,
     source: 'Hacker News', topics: ['Retention'],
