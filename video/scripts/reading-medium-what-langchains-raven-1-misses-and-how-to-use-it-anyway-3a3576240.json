@@ -1,0 +1,21 @@
+{
+  "hook": "This agent checker cannot check a simple sum",
+  "hookText": "raven-1 misses the sum",
+  "beats": [
+    {
+      "say": "Tested on over one thousand agent logs, LangChain's raven-1 shows clear blind spots. It cannot check a sum or catch a fake passport number.",
+      "visual": 0,
+      "stat": "1,000+",
+      "statLabel": "agent logs tested"
+    },
+    {
+      "say": "Those are concrete checks, not vague quality judgments. A tool missing them should not be trusted blindly for every agent-behavior question.",
+      "visual": 0
+    },
+    {
+      "say": "But this is no simple dismissal. Ask the right question and it works; knowing its limits is key to using it anyway.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

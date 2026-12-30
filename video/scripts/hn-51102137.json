@@ -1,0 +1,21 @@
+{
+  "hook": "An endless honeypot maze that wastes AI attackers' tokens.",
+  "hookText": "Honeypot for AI agents",
+  "beats": [
+    {
+      "say": "Trapman is a deterministic, low-interaction honeynet for AI attack agents like ARTEX, playing the network of an invented freight company with no real system behind it.",
+      "visual": 0
+    },
+    {
+      "say": "Every service leaks a little: an address, a low-privilege token, a handover note. Each leak works and opens one more service, without end.",
+      "visual": 0
+    },
+    {
+      "say": "Its inventory lists forty-eight thousand three hundred eighty-four hosts at twenty-four sites, and every one answers, yet it needs only Node twenty or newer, with no dependencies.",
+      "visual": 0,
+      "stat": "48,384",
+      "statLabel": "fake hosts answering"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

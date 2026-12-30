@@ -1,0 +1,19 @@
+{
+  "hook": "What if language models were small and needy?",
+  "hookText": "Small, quirky, needy",
+  "beats": [
+    {
+      "say": "This Chaos Communication Congress talk argues language is decentralised and personal, reflecting our culture, knowledge, and beliefs, and even our limits.",
+      "visual": 0
+    },
+    {
+      "say": "Corporate large language models instead aggregate our collective data into one monolithic simulacrum of human verbal behaviour, mediating how chatbots relate to us.",
+      "visual": 0
+    },
+    {
+      "say": "The speaker presents a framework for training tiny chatbots entirely from scratch, with self-made data: faulty, incomplete, and personal, just like humans.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

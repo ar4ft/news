@@ -1,0 +1,21 @@
+{
+  "hook": "A twenty-six-year-old bug gives root, no password",
+  "hookText": "26-year-old root bug",
+  "beats": [
+    {
+      "say": "Wakefield researchers found that any user on most Linux systems could pick the character set su uses for errors, and turn that into root.",
+      "visual": 0,
+      "stat": "26 years",
+      "statLabel": "old glibc bug"
+    },
+    {
+      "say": "Setting the language and output charset exposed a format string vulnerability inside glibc itself, in code dating back to around nineteen ninety-nine and two thousand.",
+      "visual": 1
+    },
+    {
+      "say": "They reproduced a root shell on Debian, Ubuntu, Red Hat, Fedora, Amazon Linux, and Arch. Glibc fixed it on December eighth, but most systems are still vulnerable.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

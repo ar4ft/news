@@ -1,0 +1,21 @@
+{
+  "hook": "Five point four million solar panels, mapped.",
+  "hookText": "5.4M solar panels",
+  "beats": [
+    {
+      "say": "Version three of the Ground-Mounted Solar Energy in the United States dataset has been released, outlining solar farm arrays and panels across the continental US.",
+      "visual": 0
+    },
+    {
+      "say": "It now contains more than five point four million panels, up from three point four million in version two, with refreshed arrays and panels throughout.",
+      "visual": 1,
+      "stat": "5.4M",
+      "statLabel": "panels mapped"
+    },
+    {
+      "say": "The release also adds new projects and inverters datasets, and this post reviews version three in detail, down to querying its Parquet files directly.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

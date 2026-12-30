@@ -1,0 +1,19 @@
+{
+  "hook": "How does Postgres actually get developed?",
+  "hookText": "How Postgres gets built",
+  "beats": [
+    {
+      "say": "Postgres is one of those projects everyone relies on, yet how it actually gets developed day to day is less visible from the outside.",
+      "visual": 0
+    },
+    {
+      "say": "Snowflake's engineering blog takes up exactly that question, looking at how Postgres gets built rather than only at what it ships.",
+      "visual": 0
+    },
+    {
+      "say": "If you use Postgres and have wondered about the process behind it, this is a guided look from an engineering team that works with it.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

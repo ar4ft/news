@@ -1,0 +1,21 @@
+{
+  "hook": "AI memory demand is squeezing hardware buyers",
+  "hookText": "Buying hardware in 2027",
+  "beats": [
+    {
+      "say": "Vendors prioritized high-bandwidth memory for AI data centers over common DRAM, creating scarcity and high storage and compute prices through 2026.",
+      "visual": 0
+    },
+    {
+      "say": "TrendForce predicted DRAM prices would rise 10 to 15 percent between the third and fourth quarters of 2026, alongside enterprise solid-state drives.",
+      "visual": 1,
+      "stat": "10–15%",
+      "statLabel": "predicted DRAM price rise"
+    },
+    {
+      "say": "Western Digital had basically sold out of hard drives for 2026, so IT leaders are told to reuse, consolidate, and question every purchase.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

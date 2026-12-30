@@ -1,0 +1,25 @@
+{
+  "hook": "He built a simulator that became the machine",
+  "hookText": "The simulator was the machine",
+  "beats": [
+    {
+      "say": "Bureau Brut commissioned a physical type tester for a week-long exhibition celebrating ten years. Around five hundred people used it, printing nearly two thousand souvenir stickers.",
+      "visual": 0,
+      "stat": "~500",
+      "statLabel": "people used it"
+    },
+    {
+      "say": "Four modules each ran on an ESP32 already in stock, reusing parts instead of buying new. Its software uses a pure core dynamically wired to the world.",
+      "visual": 1,
+      "stat": "4",
+      "statLabel": "ESP32 modules"
+    },
+    {
+      "say": "You can try it in a browser via Popcorn, Software Mansion's Erlang runtime compiled to WebAssembly. It loads nineteen megabytes, six compressed.",
+      "visual": 2,
+      "stat": "19 MB",
+      "statLabel": "browser load"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

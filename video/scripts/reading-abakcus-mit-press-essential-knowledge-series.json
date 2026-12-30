@@ -1,0 +1,23 @@
+{
+  "hook": "111 pocket books, one Essential Knowledge shelf",
+  "hookText": "111 Essential Knowledge books",
+  "beats": [
+    {
+      "say": "MIT Press started Essential Knowledge in 2011 with two small business books; fifteen years later it is a pocket library of 111 titles.",
+      "visual": 0,
+      "stat": "111",
+      "statLabel": "books in the series"
+    },
+    {
+      "say": "Each volume is five inches by seven, written by someone who works in the field, covering algorithms, galaxies, memory, auctions, nihilism, and plastic.",
+      "visual": 1
+    },
+    {
+      "say": "Abakcus sorts them into nine subject shelves, from machine learning to quantum entanglement, with a note on what each book covers.",
+      "visual": 2,
+      "stat": "9",
+      "statLabel": "subject shelves"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

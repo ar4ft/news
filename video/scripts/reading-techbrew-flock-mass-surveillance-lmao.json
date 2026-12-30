@@ -1,0 +1,23 @@
+{
+  "hook": "Police justified surveillance searches with LMAO",
+  "hookText": "Surveillance searches: “LMAO”",
+  "beats": [
+    {
+      "say": "An EFF analysis of Flock license plate reader logs found officers logging reasons like LOL, LMAO, sexy, and idk to access sensitive vehicle location data.",
+      "visual": 0
+    },
+    {
+      "say": "One Goshen officer searched 6,474 networks representing 82,413 cameras, leaving only idk as the reason for that search.",
+      "visual": 1,
+      "stat": "82,413",
+      "statLabel": "cameras in one search"
+    },
+    {
+      "say": "More than 30 agencies ran over 6,300 searches with TBD as the reason, amid no warrant requirements and deficient audit processes.",
+      "visual": 2,
+      "stat": "6,300+",
+      "statLabel": "searches justified as TBD"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

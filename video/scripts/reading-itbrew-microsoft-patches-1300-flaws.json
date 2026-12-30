@@ -1,0 +1,21 @@
+{
+  "hook": "Microsoft patched over 1,300 flaws at once",
+  "hookText": "1,300+ Microsoft flaws patched",
+  "beats": [
+    {
+      "say": "Microsoft's closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, its second-largest ever, including 105 rated critical.",
+      "visual": 0,
+      "stat": "1,326",
+      "statLabel": "vulnerabilities addressed"
+    },
+    {
+      "say": "Attackers are exploiting an unpatched Outlook Web Access bug: view a malicious email, and they can read or send mail as you.",
+      "visual": 1
+    },
+    {
+      "say": "A temporary mitigation is back, with no date for a permanent fix, and Exchange Server 2016 and 2019 will get no fix at all.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "DOS games on iPhone needed five fixes",
+  "hookText": "DOSBox on iPhone: 5 fixes",
+  "beats": [
+    {
+      "say": "The developer compiled DOSBox-X to WebAssembly inside a native SwiftUI app, aiming for proper touch controls, reliable audio, and picking up where you left off in classics like Doom.",
+      "visual": 0
+    },
+    {
+      "say": "Idle wake-ups fell from 29,287 per second to fewer than 1,500, and a 300 megabyte game dropped from about 1,980 megabytes of peak memory to roughly 550.",
+      "visual": 0,
+      "stat": "29,287",
+      "statLabel": "idle wake-ups per second, before"
+    },
+    {
+      "say": "Audio moved to the native app so the Dynamic Island stopped treating games like videos, and saved machine state restores your level after a call or lock.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

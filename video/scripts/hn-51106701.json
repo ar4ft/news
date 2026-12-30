@@ -1,0 +1,23 @@
+{
+  "hook": "This font typesets LaTeX with no JavaScript",
+  "hookText": "LaTeX, typeset by a font",
+  "beats": [
+    {
+      "say": "TexFont lets you type LaTeX into any text box and typesets it as you go, with no JavaScript. Copying the result gives you the original source back.",
+      "visual": 0
+    },
+    {
+      "say": "It supports fractions, roots, sums, integrals, Greek and about four hundred fifty symbols, plus matrices up to ten columns by twenty rows. Macros can take up to four arguments.",
+      "visual": 0,
+      "stat": "~450",
+      "statLabel": "symbols supported"
+    },
+    {
+      "say": "A formula must fit on one line, and nesting past seven levels stays as source. Ordinary amounts like five and six dollars remain plain text, not math.",
+      "visual": 0,
+      "stat": "7",
+      "statLabel": "nesting levels max"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

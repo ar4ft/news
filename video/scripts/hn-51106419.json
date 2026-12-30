@@ -1,0 +1,19 @@
+{
+  "hook": "Europe's electricity grid, live on one map",
+  "hookText": "Europe's grid, live",
+  "beats": [
+    {
+      "say": "A new site puts Europe's electricity system on a live map, showing the continent's power grid in real time.",
+      "visual": 0
+    },
+    {
+      "say": "There is one live map per country, so you can zoom from the whole continent down to a single nation's grid.",
+      "visual": 0
+    },
+    {
+      "say": "It is a simple, visual way to watch how Europe's electricity flows, country by country, as it happens, instead of reading static tables or reports about it.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

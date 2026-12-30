@@ -1,0 +1,21 @@
+{
+  "hook": "Why is everyone suddenly making browser games?",
+  "hookText": "Everyone's making games",
+  "beats": [
+    {
+      "say": "One writer noticed a flood of browser game posts across every social feed, from a different person each time, without engaging with any of them.",
+      "visual": 0
+    },
+    {
+      "say": "The suspect is expiring AI subscription quota: holiday resets, doubled usage, and referral bonuses push people to spend tokens on something easy, like a game.",
+      "visual": 0
+    },
+    {
+      "say": "The numbers are stark. One game site added fifty-seven games in four weeks, then five hundred forty-seven in the next four.",
+      "visual": 0,
+      "stat": "547",
+      "statLabel": "games in four weeks"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

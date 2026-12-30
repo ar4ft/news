@@ -1,0 +1,25 @@
+{
+  "hook": "Their proof passed, charging twenty cents not eighty",
+  "hookText": "Proved, but wrong: 20¢ not 80¢",
+  "beats": [
+    {
+      "say": "A buggy checkout returned the discount instead of amount paid: twenty percent off a dollar charged twenty cents. Tightening its contract lifted mutation score from zero to four of four.",
+      "visual": 0,
+      "stat": "20¢",
+      "statLabel": "charged, not 80¢"
+    },
+    {
+      "say": "Yet sensible rules left decisions open. At one hundred one cents, fifty percent off, a within-a-penny rule allows fifty or fifty-one cents, depending on rounding.",
+      "visual": 0,
+      "stat": "50 or 51¢",
+      "statLabel": "both allowed"
+    },
+    {
+      "say": "Across all discounts there, rules allow two to the ninety-ninth bill lists. Their audit tool finds two allowed receipts, exposing what the specification never decided.",
+      "visual": 0,
+      "stat": "2^99",
+      "statLabel": "valid bill lists"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+  "hook": "A two-point-six gigabyte model beats a twenty-four-billion rival",
+  "hookText": "2.6 GB beats 24B",
+  "beats": [
+    {
+      "say": "Marlin Four B is a two-point-six gigabyte open-weight model that its makers say leads every model under four gigabytes.",
+      "visual": 0,
+      "stat": "2.6 GB",
+      "statLabel": "Marlin-4B size"
+    },
+    {
+      "say": "It scored sixty-six percent on a six-exam average at nearly one hundred fifteen tokens per second on an Apple M Four Max, with a two-hundred-fifty-six-thousand-token context.",
+      "visual": 1,
+      "stat": "114.9 tok/s",
+      "statLabel": "on Apple M4 Max"
+    },
+    {
+      "say": "That beats Mistral's twenty-four-billion-parameter Devstral Small Two at sixty-five-point-one percent, plus smaller Mistral models and a fourteen-billion-parameter Phi model.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

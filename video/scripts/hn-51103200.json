@@ -1,0 +1,19 @@
+{
+  "hook": "Shell commands, but statically typed and checked live.",
+  "hookText": "A statically typed shell",
+  "beats": [
+    {
+      "say": "The author writes almost all applications in statically typed languages like Gleam, then builds and deploys them with untyped shell commands that are rarely tested and frequently destructive.",
+      "visual": 0
+    },
+    {
+      "say": "So they are building a statically typed, structurally edited shell for the EYG language, which they say is well suited to the job.",
+      "visual": 1
+    },
+    {
+      "say": "It offers syntax highlighting, type checking on every key press, autocomplete, jump to the next todo, and a view of command history and effects performed.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

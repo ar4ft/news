@@ -1,0 +1,21 @@
+{
+  "hook": "Software's next wave: removing layers, not adding them.",
+  "hookText": "Remove the layers",
+  "beats": [
+    {
+      "say": "For decades, bigger software systems meant layer upon layer of abstraction, because any problem can supposedly be solved with another level of indirection.",
+      "visual": 0
+    },
+    {
+      "say": "But abstractions hide information and are rarely perfectly tailored to precise needs, so they never come for free, however convenient they look.",
+      "visual": 0
+    },
+    {
+      "say": "Sergey Tselovalnikov argues the next wave reverses course, and expects established projects in 2027 to reconsider accumulated layers, accelerated by the rising cost of compute.",
+      "visual": 0,
+      "stat": "2027",
+      "statLabel": "layers reconsidered"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

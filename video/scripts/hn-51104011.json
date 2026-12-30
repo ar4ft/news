@@ -1,0 +1,21 @@
+{
+  "hook": "Attacker stole code from two Gemini models",
+  "hookText": "Gemini code stolen",
+  "beats": [
+    {
+      "say": "Google says that on December twenty-fourth and twenty-fifth, an intruder broke into a standalone cloud testing environment hosting Gemini models.",
+      "visual": 0,
+      "stat": "2",
+      "statLabel": "Gemini models copied"
+    },
+    {
+      "say": "Exploiting a vulnerability involving an employee credential, they obtained copies of code from Gemini Four Hydrogen and Gemini Four Carbon, two widely available models.",
+      "visual": 0
+    },
+    {
+      "say": "Google blocked the access, found no model tampering or customer, user, or training data access, and is working with law enforcement to identify the attacker.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

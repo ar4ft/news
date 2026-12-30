@@ -1,0 +1,25 @@
+{
+  "hook": "Training language models without backpropagation drew crowds",
+  "hookText": "No backpropagation, no GPU",
+  "beats": [
+    {
+      "say": "Six days in, the Backpropagation-Free Challenge had one hundred fourteen participants and twelve hundred seven submissions, double the prior day. Sixty-five thousand dollars in prizes runs to March twenty twenty-seven.",
+      "visual": 0,
+      "stat": "1,207",
+      "statLabel": "submissions in 6 days"
+    },
+    {
+      "say": "Entrants submit datasets, not models, across one hundred twenty-four domains. EGNIUM trains a fresh model on everyone's data, entirely on CPU.",
+      "visual": 0,
+      "stat": "124",
+      "statLabel": "domains"
+    },
+    {
+      "say": "It pretrains ten million tokens in one hundred forty-two seconds on one cloud CPU, peaking at six point seven four gigabytes. One hundred two domains already beat baseline.",
+      "visual": 0,
+      "stat": "142 sec",
+      "statLabel": "10M tokens on CPU"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

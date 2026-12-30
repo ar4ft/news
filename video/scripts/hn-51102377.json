@@ -1,0 +1,19 @@
+{
+  "hook": "Anonymous repo tackles Langlands and Grand Riemann",
+  "hookText": "Langlands, in Lean",
+  "beats": [
+    {
+      "say": "An anonymous GitHub project collects work on Langlands reciprocity for G L n over number fields, and the Grand Riemann Hypothesis.",
+      "visual": 0
+    },
+    {
+      "say": "Its challenge file also covers Ramanujan, Selberg, Maass forms, automorphy for motives, and Fontaine-Mazur for abelian varieties.",
+      "visual": 0
+    },
+    {
+      "say": "Alongside the heavy theory, the author promises eclectic fun too: cusp forms as covers, and playing with anabelian reciprocity, for anyone who enjoys exploring deep mathematics.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Graphical apps just became normal Emacs buffers",
+  "hookText": "Wayland inside Emacs",
+  "beats": [
+    {
+      "say": "EWM, the Emacs Wayland Manager, is a fast Linux desktop environment written in Rust and based on Smithay. It runs as a dynamic module inside your Emacs session.",
+      "visual": 0
+    },
+    {
+      "say": "Wayland applications appear as regular Emacs buffers, managed with the same commands, keybindings and workflows as the rest of your configuration. The goal is a distraction-free environment optimized for keyboard input.",
+      "visual": 0
+    },
+    {
+      "say": "It already supports multi-monitor setups with hotplug and fractional scaling, screen lock, clipboard and drag-and-drop. Screen sharing works through the desktop portal and PipeWire.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

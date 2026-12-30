@@ -1,0 +1,25 @@
+{
+  "hook": "Tech Brew hands out its 2026 awards",
+  "hookText": "2026 tech awards",
+  "beats": [
+    {
+      "say": "Most controversial went to Flock, dropped by over 100 cities amid privacy concerns after searches were justified with terms like idiot and LMAO.",
+      "visual": 0,
+      "stat": "100+",
+      "statLabel": "cities dropped Flock"
+    },
+    {
+      "say": "Meta took biggest comeback, with its popular Muse agent and surprisingly positive reviews for the 299 dollar Muse Charm lifting excitement about its AI.",
+      "visual": 1,
+      "stat": "$299",
+      "statLabel": "Muse Charm"
+    },
+    {
+      "say": "Apple's MacBook Neo was coolest product, while Dyson's 499 dollar CameraJet toothbrush was briefly pulled after early units failed when they got wet.",
+      "visual": 2,
+      "stat": "$499",
+      "statLabel": "Dyson CameraJet toothbrush"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

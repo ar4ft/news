@@ -1,0 +1,21 @@
+{
+  "hook": "Kids' phones marketed as military-grade, exposed by unsecured APIs.",
+  "hookText": "Military-grade? Not quite",
+  "beats": [
+    {
+      "say": "Troomi Wireless sells Samsung phones with its KidSmart OS to parents of children ages five to seventeen, pitching safety above all else.",
+      "visual": 0
+    },
+    {
+      "say": "A pentester found any Troomi subscriber could access any child's call logs, contacts, device settings and Google accounts, escalate to admin, and push malware to every Troomi phone.",
+      "visual": 1
+    },
+    {
+      "say": "He reported it in December 2025, was promised compensation and possible audits, then ghosted after January 2026, until a marketing email a year later prompted publication.",
+      "visual": 2,
+      "stat": "Dec 2025",
+      "statLabel": "reported, then ghosted"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

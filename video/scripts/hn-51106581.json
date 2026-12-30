@@ -1,0 +1,21 @@
+{
+  "hook": "The QR code began with father-son Go games",
+  "hookText": "QR code from Go",
+  "beats": [
+    {
+      "say": "Masahiro Hara, now sixty-nine and a chief engineer at Denso Wave, developed the QR code now used around the world to read information quickly.",
+      "visual": 0
+    },
+    {
+      "say": "Behind it were lessons from playing Go with his father Fumio, also an engineer, who told him seeds that are not sown do not grow.",
+      "visual": 0
+    },
+    {
+      "say": "After examining about six thousand pages, his team found a rare width ratio. QR codes hold up to seven thousand eighty-nine digits, versus about twenty for barcodes.",
+      "visual": 0,
+      "stat": "7,089",
+      "statLabel": "digits in a QR code"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

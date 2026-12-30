@@ -1,0 +1,21 @@
+{
+  "hook": "One join silently multiplied their revenue dashboard",
+  "hookText": "The silent fan-out trap",
+  "beats": [
+    {
+      "say": "At quarterly close, the revenue dashboard disagreed with the ERP ledger. Joining orders to payments on customer multiplied each order total by that customer's payment records.",
+      "visual": 0
+    },
+    {
+      "say": "Their join returned eighty-seven thousand rows for thirty-two thousand distinct orders. Five orders times three payments makes fifteen rows, not eight; every sum inflates silently.",
+      "visual": 0,
+      "stat": "87,000",
+      "statLabel": "rows, 32,000 orders"
+    },
+    {
+      "say": "Fix it by pre-aggregating each fact table, joining from a conformed grain, and adding grain assertions. Fan-out is mathematical certainty when tables share keys at different granularities.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

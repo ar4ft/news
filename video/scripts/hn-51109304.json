@@ -1,0 +1,21 @@
+{
+  "hook": "Remote Linux kernel flaw, no login required",
+  "hookText": "ConfusedTCP: remote flaw",
+  "beats": [
+    {
+      "say": "Confused T C P is a flaw in the Linux I P and T C P stack letting a remote, unauthenticated attacker trigger kernel memory corruption.",
+      "visual": 0
+    },
+    {
+      "say": "Servers supporting both I P v four and I P v six are vulnerable, reachable three ways, including on default configuration, with no race condition needed.",
+      "visual": 0
+    },
+    {
+      "say": "A remote kernel panic was achieved in production conditions, and remote code execution in the lab. It was fixed in version seven point four on December twentieth.",
+      "visual": 0,
+      "stat": "v7.4",
+      "statLabel": "fixed version"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

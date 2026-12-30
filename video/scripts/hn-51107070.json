@@ -1,0 +1,25 @@
+{
+  "hook": "One file pair, colliding under two hashes at once.",
+  "hookText": "Dual hash collision",
+  "beats": [
+    {
+      "say": "Researchers have published the first message pairs that collide simultaneously under MD5 and SHA-1, and under MD5 and SHA-0, extending the complete 2017 SHAttered PDFs.",
+      "visual": 0,
+      "stat": "2017",
+      "statLabel": "SHAttered PDFs extended"
+    },
+    {
+      "say": "Extending those PDFs to collide under MD5 too takes under twenty seconds on sixteen CPU cores, keeps them valid, and needs no additional SHA-1 collision search.",
+      "visual": 1,
+      "stat": "<20s",
+      "statLabel": "on 16 CPU cores"
+    },
+    {
+      "say": "For MD5 plus SHA-0, valid colliding PDFs are generated from scratch in under two minutes, and a multicollision packs one thousand twenty-four distinct files into one shared digest pair.",
+      "visual": 2,
+      "stat": "1,024",
+      "statLabel": "files, one digest pair"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

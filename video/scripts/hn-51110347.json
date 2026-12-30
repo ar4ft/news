@@ -1,0 +1,21 @@
+{
+  "hook": "String operations are evil, and injection proves it.",
+  "hookText": "Strings are evil",
+  "beats": [
+    {
+      "say": "An optimistic CSV parser, a SQL query built from an email address, a shell script undone by a file named delete: strings make all of it look easy.",
+      "visual": 0
+    },
+    {
+      "say": "OWASP lists dozens of vulnerability categories under injection, with tens of thousands of CVEs, and those are only the security problems.",
+      "visual": 0,
+      "stat": "10,000s",
+      "statLabel": "of injection CVEs"
+    },
+    {
+      "say": "Beyond security sit plain bugs that corrupt data, frustrate users and waste developer time, workarounds we learned until the misery seemed normal. This essay wants to break that cycle.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

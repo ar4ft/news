@@ -1,0 +1,25 @@
+{
+  "hook": "A six-pound radar sees through a closed door",
+  "hookText": "£6 sensor, through doors",
+  "beats": [
+    {
+      "say": "This tiny Zigbee sensor costs six pounds thirty-five, around three fifty bundled. It combines millimeter-wave presence with illuminance, temperature and humidity, on two AAA batteries.",
+      "visual": 0,
+      "stat": "£6.35",
+      "statLabel": "sensor price"
+    },
+    {
+      "say": "It needed a custom Home Assistant quirk, but then impressed. At medium sensitivity, one metre from a closed wooden door, it detected people walking past.",
+      "visual": 0,
+      "stat": "1 m",
+      "statLabel": "from the door"
+    },
+    {
+      "say": "Lying flat, it even sensed movement in the room above. Temperature ran low; humidity read fifty-five percent versus a reference forty-two point two seven.",
+      "visual": 0,
+      "stat": "55%",
+      "statLabel": "humidity reading"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

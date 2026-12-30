@@ -1,0 +1,25 @@
+{
+  "hook": "Java twenty-eight caches compiled code for startup",
+  "hookText": "JDK 28 caches compiled code",
+  "beats": [
+    {
+      "say": "Java's ahead-of-time cache arrived in JDK twenty-four, storing classes loaded, verified and linked. One test served 2,577 of 2,599 classes from cache.",
+      "visual": 0,
+      "stat": "2,577",
+      "statLabel": "of 2,599 classes cached"
+    },
+    {
+      "say": "JDK twenty-five added one-command creation and method profiles; twenty-six supports any garbage collector. Main-method time fell from four hundred thirty-three to one hundred twenty-one milliseconds.",
+      "visual": 0,
+      "stat": "433→121 ms",
+      "statLabel": "time in main"
+    },
+    {
+      "say": "JDK twenty-eight caches compiled machine code, sixty-four percent faster than just-in-time only in early-access Spring benchmarks. Training lengthens, and cache grows from one hundred thirty-three to one hundred eighty-two megabytes.",
+      "visual": 0,
+      "stat": "64%",
+      "statLabel": "faster startup"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

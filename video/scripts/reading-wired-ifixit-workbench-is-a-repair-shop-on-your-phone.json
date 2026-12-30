@@ -1,0 +1,19 @@
+{
+  "hook": "Your repair shop now lives on your phone",
+  "hookText": "iFixit Workbench",
+  "beats": [
+    {
+      "say": "iFixit announced Workbench in early December, a free service in its app and on its website for tracking everything you might one day need to fix.",
+      "visual": 0
+    },
+    {
+      "say": "Add a phone, a game console, or even a 1986 Volvo wagon, by search or by photo, and it stores manuals, photos, and maintenance tips.",
+      "visual": 1
+    },
+    {
+      "say": "Describe a fault in plain language to its chatbot, follow detailed repair manuals, then find the tools or parts you need, often from iFixit itself.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

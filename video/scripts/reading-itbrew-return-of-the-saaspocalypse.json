@@ -1,0 +1,19 @@
+{
+  "hook": "The SaaSpocalypse revived build versus buy",
+  "hookText": "Return of the SaaSpocalypse",
+  "beats": [
+    {
+      "say": "Panic seized software vendors after AI tools including Claude Cowork promised organizations could automate workflows, generate code, and build apps from natural-language prompts.",
+      "visual": 0
+    },
+    {
+      "say": "In theory that reduces the need for traditional SaaS applications, sending many vendor valuations plunging and reviving the build-versus-buy debate for IT teams.",
+      "visual": 1
+    },
+    {
+      "say": "For 2027, experts split: maintenance burdens and ending token subsidies may swing the pendulum back toward buying, or toward a blended approach.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

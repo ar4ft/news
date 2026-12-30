@@ -1,0 +1,21 @@
+{
+  "hook": "Four Windows laptops chase the MacBook Neo",
+  "hookText": "MacBook Neo alternatives",
+  "beats": [
+    {
+      "say": "Apple's most affordable MacBook changed the budget market, so Windows makers announced premium thin-and-lights targeting 600 to 700 dollars for back-to-school.",
+      "visual": 0
+    },
+    {
+      "say": "Dell's new XPS 13 starts at 699 dollars, or 599 with education discount, with a 120 hertz touchscreen and configurations up to 32 gigabytes of RAM.",
+      "visual": 1,
+      "stat": "$699",
+      "statLabel": "Dell XPS 13 starting price"
+    },
+    {
+      "say": "Asus, Acer, and MSI also have contenders, each offering something the Neo does not, making the value fight officially on.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

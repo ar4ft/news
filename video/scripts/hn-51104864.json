@@ -1,0 +1,19 @@
+{
+  "hook": "Windows 3.1 in your browser, no emulator.",
+  "hookText": "Windows 3.1, no emulator",
+  "beats": [
+    {
+      "say": "This Show HN project ports Windows 3.1 to WebAssembly, bringing the classic system to the browser in a form worth pausing on.",
+      "visual": 0
+    },
+    {
+      "say": "The striking part is what is missing: it runs with no emulator and no virtual machine underneath, just the port itself.",
+      "visual": 0
+    },
+    {
+      "say": "That makes it a neat demonstration of how far WebAssembly can carry old software, and an easy one to open and try for yourself.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
