@@ -1,7 +1,10 @@
 import { safeUrl, safeImageUrl } from "./workspace.mjs";
 
 /** Video News manifest (public/videos.json). Separate from the v1 feed so feed backups stay unchanged. */
-export const VIDEO_MANIFEST_MAX_BYTES = 2_000_000;
+// Raised 2026-12-30: at ~40 videos/day and 60-day retention the manifest
+// equilibrates around 3.5-4 MB (transcripts are ~40% of it); the old 2 MB cap
+// started failing the Video News commit step once volume grew.
+export const VIDEO_MANIFEST_MAX_BYTES = 5_000_000;
 /** External MP4 hosting: the media repo served by jsDelivr, pinned to a commit SHA (see docs/video-news.md). */
 export const VIDEO_CDN_SRC = /^https:\/\/cdn\.jsdelivr\.net\/gh\/arafkt\/dashboard-videos@[0-9a-f]{40}\/[a-z0-9-]+\.mp4$/;
 const MEDIA_PATH = /^(?:https:\/\/.*|(?:[a-zA-Z0-9_-]+\/)+[a-zA-Z0-9_.-]+)$/;
