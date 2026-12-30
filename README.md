@@ -95,7 +95,7 @@ Set `DASHBOARD_BROWSER_EXECUTABLE=/path/to/chromium` to use an installed Chromiu
 
 ## Agent content publishing
 
-The published [llms.txt](https://ar4ft.github.io/personal-dashboard/llms.txt) (also available as `llm.txt`) explains the feed contract, stable IDs, images, validation, persistence, and authorized publishing. [AGENTS.md](AGENTS.md) covers repository work. [agent-policy.json](public/agent-policy.json) describes the authorization rules; it is documentation, not a write endpoint. Only owner-authorized agents/producers with GitHub write access can publish.
+The published [llms.txt](https://ar4ft.github.io/news/llms.txt) (also available as `llm.txt`) explains the feed contract, stable IDs, images, validation, persistence, and authorized publishing. [AGENTS.md](AGENTS.md) covers repository work. [agent-policy.json](public/agent-policy.json) describes the authorization rules; it is documentation, not a write endpoint. Only owner-authorized agents/producers with GitHub write access can publish.
 
 ## Video News handover
 
@@ -116,7 +116,7 @@ Videos for every news story are rendered and hosted by GitHub Actions; nothing r
   keys, "personal-dashboard Actions (Video News)"). Commits back to this repo use the built-in `GITHUB_TOKEN`.
 - **Rotate the deploy key:** `ssh-keygen -t ed25519 -N "" -C video-news -f /tmp/vk`;
   `gh repo deploy-key add /tmp/vk.pub -R ar4ft/dashboard-videos -w -t "personal-dashboard Actions (Video News)"`;
-  `gh secret set VIDEOS_DEPLOY_KEY -R ar4ft/personal-dashboard < /tmp/vk`; delete the old key
+  `gh secret set VIDEOS_DEPLOY_KEY -R ar4ft/news < /tmp/vk`; delete the old key
   (`gh repo deploy-key list/delete -R ar4ft/dashboard-videos`); `shred -u /tmp/vk /tmp/vk.pub`.
 - **Costs:** none. Both repos are public, so Actions minutes are free; jsDelivr, GitHub Pages, edge-tts and the
   fonts are free. A run takes ~3 min plus ~1 min per story.
@@ -129,7 +129,7 @@ The phone browser regression suite exercises real touch scrolling, bottom naviga
 
 ## Install on your phone (PWA)
 
-Open [the dashboard](https://ar4ft.github.io/personal-dashboard/) and tap **App** (in the reader menu on News/Ideas). The app shows instructions for your device and its offline status.
+Open [the dashboard](https://ar4ft.github.io/news/) and tap **App** (in the reader menu on News/Ideas). The app shows instructions for your device and its offline status.
 
 - **iPhone/iPad:** open the site in Safari, choose **Share → Add to Home Screen**, enable **Open as Web App** if shown, then tap **Add**. Launch the new **Dashboard** icon.
 - **Android:** open the site in Chrome, tap **Install app** in the App panel when offered, or use **⋮ → Install app / Add to Home screen** and confirm. Launch the **Dashboard** icon. Browser labels vary; if an in-app browser has no install option, open the URL directly in Chrome.

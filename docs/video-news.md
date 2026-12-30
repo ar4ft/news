@@ -92,7 +92,7 @@ News swipe reels also play the matching video inline when one exists, and still 
 
 ## Automatic pipeline (GitHub Actions)
 
-Since 2026-11-20 videos are made by `.github/workflows/video-news.yml` on `ar4ft/personal-dashboard`, with no agent
+Since 2026-11-20 videos are made by `.github/workflows/video-news.yml` on `ar4ft/news`, with no agent
 involved. Agents only add news (and optionally `video/scripts/<slug>.json`); see [`docs/video-agents.md`](video-agents.md).
 
 - **Triggers:** a push to `main` touching `public/feed.json` or `video/scripts/**`; a schedule every 3 h (`:17`); manual
