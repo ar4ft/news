@@ -38,14 +38,14 @@ $PY video/make.py --ids hn:50572503 x:2123708574790553715 --scripts video/script
 ```
 
 Outputs `public/media/videos/<slug>.mp4|.jpg|.vtt` (720×1280, ~2–3 MB per 30 s). With `--host jsdelivr` (the live setup)
-the MP4 is uploaded to ar4ft/dashboard-videos, `src` becomes a SHA-pinned jsDelivr URL and the local MP4 is removed —
+the MP4 is uploaded to arafkt/dashboard-videos, `src` becomes a SHA-pinned jsDelivr URL and the local MP4 is removed —
 see `docs/video-news.md` › External hosting and upserts `public/videos.json`
 with `feedId` and the article `url`. With `--social-dir`, it renders once at 1080×1920 into that folder (for
 Reels/TikTok/Shorts, kept **out of the repo**) and downscales the site copy from it.
 
 Retention runs every time: unpinned videos older than `--retain-days` (default 60) are deleted; `pinned: true` videos
 are kept forever. `--pin` / `--unpin` take video or feed IDs; `--sync-pins` pins videos from open `Keep video: <id>`
-issues authored by `--owner` (default `ar4ft`) — see `docs/video-news.md`.
+issues authored by `--owner` (default `arafkt`) — see `docs/video-news.md`.
 
 Voice: `en-US-AvaNeural` (Microsoft Edge neural voice via edge-tts) by default.
 

@@ -1,5 +1,5 @@
 import { defineConfig } from 'astro/config';
-const repository = process.env.GITHUB_REPOSITORY || 'ar4ft/news';
+const repository = process.env.GITHUB_REPOSITORY || 'arafkt/news';
 const [owner, name] = repository.split('/');
 export default defineConfig({
   site: `https://${owner}.github.io`,

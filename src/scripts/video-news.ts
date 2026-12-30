@@ -9,7 +9,7 @@ async function init(root: HTMLElement) {
   const base = root.dataset.base || "/";
   const repo = /^[\w.-]+\/[\w.-]+$/.test(root.dataset.repo || "")
     ? root.dataset.repo!
-    : "ar4ft/personal-dashboard";
+    : "arafkt/news";
   const KEEP_KEY = "personal-dashboard:video-keep-requests:v1";
   const requested = new Set<string>(
     (() => {

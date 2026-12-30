@@ -1,5 +1,5 @@
 name: Video News
-# Renders a narrated vertical video for every new news story, hosts the MP4 in ar4ft/dashboard-videos (served by
+# Renders a narrated vertical video for every new news story, hosts the MP4 in arafkt/dashboard-videos (served by
 # jsDelivr) and commits videos.json + posters + captions + scripts back to main. See docs/video-news.md.
 on:
   push:
@@ -32,7 +32,7 @@ jobs:
     env:
       TZ: America/Cancun
       GH_TOKEN: ${{ github.token }}
-      VIDEOS_REMOTE: git@github.com:ar4ft/dashboard-videos.git
+      VIDEOS_REMOTE: git@github.com:arafkt/dashboard-videos.git
       VIDEO_DISPLAY_FONT: ${{ github.workspace }}/.fonts/BricolageGrotesque.ttf
       VIDEO_UI_FONT: ${{ github.workspace }}/.fonts/Inter.ttf
       WORK: /tmp/video-work
@@ -64,7 +64,7 @@ jobs:
       - name: Python deps
         run: pip install -q -r video/requirements.txt   # ingest uses the preinstalled Google Chrome via Playwright
       - run: npm ci
-      - name: Deploy key for ar4ft/dashboard-videos
+      - name: Deploy key for arafkt/dashboard-videos
         env:
           KEY: ${{ secrets.VIDEOS_DEPLOY_KEY }}
         run: |

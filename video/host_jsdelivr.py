@@ -1,6 +1,6 @@
 """Host Video News MP4s outside the Pages site: in a separate public repo served by jsDelivr.
 
-Layout of the media repo (default ar4ft/dashboard-videos):
+Layout of the media repo (default arafkt/dashboard-videos):
   main            README only
   v-YYYYMMDD-N    orphan branches holding that day's MP4s, each kept under REF_LIMIT bytes
                   (jsDelivr fetches single files up to 20 MB from any ref, but falls back to the whole
@@ -17,7 +17,7 @@ import os, re, subprocess, time, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 
-REPO = "ar4ft/dashboard-videos"
+REPO = "arafkt/dashboard-videos"
 CDN = "https://cdn.jsdelivr.net/gh/"
 REF_LIMIT = 40_000_000
 URL_RE = re.compile(r"^https://cdn\.jsdelivr\.net/gh/([\w.-]+/[\w.-]+)@([0-9a-f]{40})/([\w.-]+\.mp4)$")
@@ -28,12 +28,12 @@ class Host:
         self.dir, self.repo = Path(clone), repo
         if not (self.dir / ".git").exists() and not (self.dir / "HEAD").exists():
             self.dir.parent.mkdir(parents=True, exist_ok=True)
-            # CI sets VIDEOS_REMOTE=git@github.com:ar4ft/dashboard-videos.git (deploy key); the box uses https + gh.
+            # CI sets VIDEOS_REMOTE=git@github.com:arafkt/dashboard-videos.git (deploy key); the box uses https + gh.
             # Partial clone: only trees/commits up front; blobs are fetched lazily when a branch's sizes are needed.
             url = remote_url or os.environ.get("VIDEOS_REMOTE") or f"https://github.com/{repo}.git"
             subprocess.run(["git", "clone", "-q", "--no-checkout", "--filter=blob:none", url, str(self.dir)],
                            check=True, stdin=subprocess.DEVNULL)
-        for key, val in (("user.name", "ar4ft"), ("user.email", "70501707+ar4ft@users.noreply.github.com")):
+        for key, val in (("user.name", "arafkt"), ("user.email", "70501707+arafkt@users.noreply.github.com")):
             if subprocess.run(["git", "-C", str(self.dir), "config", key], capture_output=True, stdin=subprocess.DEVNULL).returncode:
                 subprocess.run(["git", "-C", str(self.dir), "config", key, val], check=True, stdin=subprocess.DEVNULL)
         self.fetch()
@@ -156,8 +156,8 @@ def warm(url: str, timeout=60) -> None:
 
 README_HEAD = """# dashboard-videos
 
-Video News MP4s (720×1280, H.264/AAC) for [ar4ft/personal-dashboard](https://github.com/ar4ft/personal-dashboard)
-([Video News page](https://ar4ft.github.io/personal-dashboard/videos/)). **This README is generated** by
+Video News MP4s (720×1280, H.264/AAC) for [arafkt/news](https://github.com/arafkt/news)
+([Video News page](https://arafkt.github.io/news/videos/)). **This README is generated** by
 `video/make.py --host jsdelivr` from the dashboard's `public/videos.json`; do not edit by hand.
 
 ## Where the videos are
@@ -168,7 +168,7 @@ The `main` branch only holds this index. The MP4s live on other branches:
   pass ~40 MB (jsDelivr's whole-branch fallback limit is 50 MB).
 - `pinned-N`: videos marked *keep forever*, copied out of a day branch before it expires.
 - Each video is served by jsDelivr from the exact commit that added it
-  (`https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@<commit>/<file>.mp4`), so links never change.
+  (`https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@<commit>/<file>.mp4`), so links never change.
 - Retention: videos are kept **60 days**; then the whole day branch is deleted (pinned videos are kept forever).
 
 Use the branch picker above, or the **File** links below.

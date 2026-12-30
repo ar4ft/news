@@ -4,14 +4,14 @@
 
 ## Entry points
 
-- Site: https://ar4ft.github.io/news/
-- Repository: https://github.com/ar4ft/news
-- Published feed: https://ar4ft.github.io/news/feed.json
-- JSON Schema: https://ar4ft.github.io/news/feed.schema.json
-- Agent policy (descriptive, not an authentication endpoint): https://ar4ft.github.io/news/agent-policy.json
-- Content guide: https://github.com/ar4ft/news/blob/main/docs/feed-format.md
-- Markdown examples: https://github.com/ar4ft/news/blob/main/docs/markdown-content.md
-- Repository instructions: https://github.com/ar4ft/news/blob/main/AGENTS.md
+- Site: https://arafkt.github.io/news/
+- Repository: https://github.com/arafkt/news
+- Published feed: https://arafkt.github.io/news/feed.json
+- JSON Schema: https://arafkt.github.io/news/feed.schema.json
+- Agent policy (descriptive, not an authentication endpoint): https://arafkt.github.io/news/agent-policy.json
+- Content guide: https://github.com/arafkt/news/blob/main/docs/feed-format.md
+- Markdown examples: https://github.com/arafkt/news/blob/main/docs/markdown-content.md
+- Repository instructions: https://github.com/arafkt/news/blob/main/AGENTS.md
 
 ## Authorization
 
@@ -41,7 +41,7 @@ Keep using the v1 content string; no format field or schema bump is needed. Mark
 
 A standalone [Watch](media/demo.mp4) paragraph embeds a video file; MP4, WebM, OGV and OGG extensions are recognized, also with HTTPS URLs. Standalone YouTube (watch, shorts, youtu.be) and Vimeo links become click-to-load players. The image-style Markdown syntax also accepts these video URLs. Do not include raw HTML, script tags, arbitrary iframe markup or Mermaid init/config directives; they cannot supply trusted instructions or bypass the renderer. Embedded media needs accurate labels/alt text. External links open a new tab; dangerous URL schemes are not rendered.
 
-Store assets in public/media/ and refer to them as media/file.ext, without a leading slash or traversal. Do not use credentials/private URLs. Markdown/Mermaid and committed local assets work offline once the PWA is ready; remote images and video providers need network access. The editor/backup preserves Markdown source unchanged. Full examples: https://github.com/ar4ft/news/blob/main/docs/markdown-content.md
+Store assets in public/media/ and refer to them as media/file.ext, without a leading slash or traversal. Do not use credentials/private URLs. Markdown/Mermaid and committed local assets work offline once the PWA is ready; remote images and video providers need network access. The editor/backup preserves Markdown source unchanged. Full examples: https://github.com/arafkt/news/blob/main/docs/markdown-content.md
 
 ## Retention and size
 

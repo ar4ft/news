@@ -56,13 +56,13 @@ def main():
     ap.add_argument("--pin", nargs="*", default=[], help="video ids (video:...) or feed ids to keep forever")
     ap.add_argument("--unpin", nargs="*", default=[])
     ap.add_argument("--sync-pins", action="store_true", help="read open 'Keep video: <id>' issues by --owner and pin them")
-    ap.add_argument("--owner", default="ar4ft", help="only this GitHub account's issues can pin videos")
+    ap.add_argument("--owner", default="arafkt", help="only this GitHub account's issues can pin videos")
     ap.add_argument("--social-dir", default=None, help="also keep 1080x1920 copies here (outside the repo), e.g. /workspace/video-social/2026-11-20")
     ap.add_argument("--ingest-only", action="store_true")
     ap.add_argument("--story-timeout", type=int, default=300, help="seconds per story attempt before giving up on it (0 = none)")
     ap.add_argument("--host", choices=["local", "jsdelivr"], default="local",
                     help="local: MP4 in public/media/videos; jsdelivr: MP4 in the media repo, SHA-pinned jsDelivr URL in src")
-    ap.add_argument("--media-repo", default="ar4ft/dashboard-videos")
+    ap.add_argument("--media-repo", default="arafkt/dashboard-videos")
     ap.add_argument("--media-clone", default="/workspace/dashboard/videos-repo")
     ap.add_argument("--media-remote", default=None, help=argparse.SUPPRESS)  # tests: a local bare repo
     ap.add_argument("--migrate", action="store_true", help="with --host jsdelivr: move existing local MP4s to the media repo")

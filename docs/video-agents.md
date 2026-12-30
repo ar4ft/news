@@ -14,7 +14,7 @@ narrated vertical video per new news story**. Since 2026-11-20 this runs by itse
    (`video/autoscript.py`, marked `"auto": true`) from the story text; stories with too little usable text get no video.
 3. **That's it.** The push (it touches `public/feed.json` or `video/scripts/**`) starts the **Video News** workflow. It
    fetches each news story from the last 3 days that has no video yet (max 20 per run), writes missing scripts, renders,
-   uploads the MP4 to `ar4ft/dashboard-videos` (jsDelivr), commits `public/videos.json` + poster + captions + script back
+   uploads the MP4 to `arafkt/dashboard-videos` (jsDelivr), commits `public/videos.json` + poster + captions + script back
    to `main`, and Pages redeploys automatically. A schedule (every 3 h) catches anything missed and runs retention.
 
 Check it with `gh run list --workflow video-news.yml --limit 3`. Re-run specific stories:
@@ -47,4 +47,4 @@ npm test && git add public/videos.json public/media/videos video/scripts && git 
 - **Never force-push** or rewrite history in either repo. Only retention deletes media: expired unpinned day branches
   after 60 days. Pinned videos are kept forever.
 - Never commit credentials. The deploy key lives only in the Actions secret `VIDEOS_DEPLOY_KEY`.
-- Pins come only from `make.py --pin`, the owner's request, or open `Keep video: <id>` issues authored by `ar4ft`.
+- Pins come only from `make.py --pin`, the owner's request, or open `Keep video: <id>` issues authored by `arafkt`.

@@ -30,11 +30,11 @@ test('Local video files exist and stay under 6 MB', () => {
 test('Video manifest rejects unsafe media and links', () => {
   const ok = { id: 'video:a', feedId: 'hn:1', title: 'A', src: 'media/videos/a.mp4' };
   assert.equal(parseVideoManifest({ version: 1, videos: [ok] }, '/')[0].src, '/media/videos/a.mp4');
-  const cdn = 'https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@' + 'a'.repeat(40) + '/hn-1.mp4';
+  const cdn = 'https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@' + 'a'.repeat(40) + '/hn-1.mp4';
   assert.equal(parseVideoManifest({ version: 1, videos: [{ ...ok, src: cdn }] }, '/')[0].src, cdn);
   for (const src of ['javascript:alert(1).mp4', '../secret.mp4', 'http://x.com/a.mp4', 'media/videos/a.html',
     'https://evil.example/a.mp4', 'https://cdn.jsdelivr.net/gh/someone/else@' + 'a'.repeat(40) + '/a.mp4',
-    'https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@main/a.mp4'])
+    'https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@main/a.mp4'])
     assert.throws(() => parseVideoManifest({ version: 1, videos: [{ ...ok, src }] }));
   assert.equal(parseVideoManifest({ version: 1, videos: [{ ...ok, url: 'javascript:alert(1)' }] })[0].url, '');
   assert.throws(() => parseVideoManifest({ version: 1, videos: [ok, ok] }));
