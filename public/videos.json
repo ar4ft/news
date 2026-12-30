@@ -2,6 +2,356 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51106419",
+      "feedId": "hn:51106419",
+      "title": "Europe's Electricity, Live",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://380kv.eu/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ad3141f19893bdbd9cbecb728f235e9805df4312/hn-51106419.mp4",
+      "poster": "media/videos/hn-51106419.jpg",
+      "captions": "media/videos/hn-51106419.vtt",
+      "duration": 29.23,
+      "transcript": "Europe's electricity grid, live on one map A new site puts Europe's electricity system on a live map, showing the continent's power grid in real time. There is one live map per country, so you can zoom from the whole continent down to a single nation's grid. It is a simple, visual way to watch how Europe's electricity flows, country by country, as it happens, instead of reading static tables or reports about it. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:39:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51106581",
+      "feedId": "hn:51106581",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@0dfde7cf8a860133f9f5726b25fca04224e6d4f3/hn-51106581.mp4",
+      "poster": "media/videos/hn-51106581.jpg",
+      "captions": "media/videos/hn-51106581.vtt",
+      "duration": 34.72,
+      "transcript": "The QR code began with father-son Go games Masahiro Hara, now sixty-nine and a chief engineer at Denso Wave, developed the QR code now used around the world to read information quickly. Behind it were lessons from playing Go with his father Fumio, also an engineer, who told him seeds that are not sown do not grow. After examining about six thousand pages, his team found a rare width ratio. QR codes hold up to seven thousand eighty-nine digits, versus about twenty for barcodes. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:39:01Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51106701",
+      "feedId": "hn:51106701",
+      "title": "TexFont: A font that typesets LaTeX",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://theblazehen.github.io/texfont/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2b06d1eb7ad13d3c13ba644639da3ec027ffc84b/hn-51106701.mp4",
+      "poster": "media/videos/hn-51106701.jpg",
+      "captions": "media/videos/hn-51106701.vtt",
+      "duration": 38.18,
+      "transcript": "This font typesets LaTeX with no JavaScript TexFont lets you type LaTeX into any text box and typesets it as you go, with no JavaScript. Copying the result gives you the original source back. It supports fractions, roots, sums, integrals, Greek and about four hundred fifty symbols, plus matrices up to ten columns by twenty rows. Macros can take up to four arguments. A formula must fit on one line, and nesting past seven levels stays as source. Ordinary amounts like five and six dollars remain plain text, not math. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:38:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51107070",
+      "feedId": "hn:51107070",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://github.com/kpdyer/dualcoll",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c6b5ced64343f44fcf9926da60f047ff5aedcd34/hn-51107070.mp4",
+      "poster": "media/videos/hn-51107070.jpg",
+      "captions": "media/videos/hn-51107070.vtt",
+      "duration": 44.9,
+      "transcript": "One file pair, colliding under two hashes at once. Researchers have published the first message pairs that collide simultaneously under MD5 and SHA-1, and under MD5 and SHA-0, extending the complete 2017 SHAttered PDFs. Extending those PDFs to collide under MD5 too takes under twenty seconds on sixteen CPU cores, keeps them valid, and needs no additional SHA-1 collision search. For MD5 plus SHA-0, valid colliding PDFs are generated from scratch in under two minutes, and a multicollision packs one thousand twenty-four distinct files into one shared digest pair. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:37:48Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-",
+      "feedId": "reading:medium-running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-fix-f8498805bfef",
+      "title": "Running DOSBox on an iPhone With WebAssembly: 5 Problems I Had to Fix",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@nikhilpatil_69250/running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-fix-f8498805bfef",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@981ad2b72783837d4e29baccba1a747227d27aaf/reading-medium-running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-.mp4",
+      "poster": "media/videos/reading-medium-running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-.jpg",
+      "captions": "media/videos/reading-medium-running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-.vtt",
+      "duration": 42.31,
+      "transcript": "DOS games on iPhone needed five fixes The developer compiled DOSBox-X to WebAssembly inside a native SwiftUI app, aiming for proper touch controls, reliable audio, and picking up where you left off in classics like Doom. Idle wake-ups fell from 29,287 per second to fewer than 1,500, and a 300 megabyte game dropped from about 1,980 megabytes of peak memory to roughly 550. Audio moved to the native app so the Dynamic Island stopped treating games like videos, and saved machine state restores your level after a call or lock. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:37:11Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-macbook-neo-alternatives",
+      "feedId": "reading:techbrew-macbook-neo-alternatives",
+      "title": "I just tested 4 awesome MacBook Neo alternatives — Dell XPS 13, Asus Zenbook 14 and more are set to give Apple a run for its money",
+      "source": "Tech Brew",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://www.tomsguide.com/computing/laptops/forget-the-macbook-neo-these-4-windows-laptops-are-just-as-powerful",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@bdbc4db33db356ef8f0744ec63e35b328c395e95/reading-techbrew-macbook-neo-alternatives.mp4",
+      "poster": "media/videos/reading-techbrew-macbook-neo-alternatives.jpg",
+      "captions": "media/videos/reading-techbrew-macbook-neo-alternatives.vtt",
+      "duration": 38.44,
+      "transcript": "Four Windows laptops chase the MacBook Neo Apple's most affordable MacBook changed the budget market, so Windows makers announced premium thin-and-lights targeting 600 to 700 dollars for back-to-school. Dell's new XPS 13 starts at 699 dollars, or 599 with education discount, with a 120 hertz touchscreen and configurations up to 32 gigabytes of RAM. Asus, Acer, and MSI also have contenders, each offering something the Neo does not, making the value fight officially on. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:36:39Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-flock-mass-surveillance-lmao",
+      "feedId": "reading:techbrew-flock-mass-surveillance-lmao",
+      "title": "The High Crime of “LMAO”: How Cops Are Treating Flock's Mass Surveillance As a Joke",
+      "source": "Tech Brew",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.eff.org/deeplinks/2026/09/high-crime-lmao-how-cops-are-treating-mass-surveillance-joke",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@ac111e6011908553e00151f77a9845d7abb83848/reading-techbrew-flock-mass-surveillance-lmao.mp4",
+      "poster": "media/videos/reading-techbrew-flock-mass-surveillance-lmao.jpg",
+      "captions": "media/videos/reading-techbrew-flock-mass-surveillance-lmao.vtt",
+      "duration": 37.55,
+      "transcript": "Police justified surveillance searches with LMAO An EFF analysis of Flock license plate reader logs found officers logging reasons like LOL, LMAO, sexy, and idk to access sensitive vehicle location data. One Goshen officer searched 6,474 networks representing 82,413 cameras, leaving only idk as the reason for that search. More than 30 agencies ran over 6,300 searches with TBD as the reason, amid no warrant requirements and deficient audit processes. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:36:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-techbrew-and-the-award-goes-to",
+      "feedId": "reading:techbrew-and-the-award-goes-to",
+      "title": "And the award goes to…",
+      "source": "Tech Brew",
+      "topics": [
+        "AI",
+        "Technology",
+        "Wearables"
+      ],
+      "url": "https://www.techbrew.com/stories/and-the-award-goes-to",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@954ca045357228c020b968ddc5cf4399e78ffd64/reading-techbrew-and-the-award-goes-to.mp4",
+      "poster": "media/videos/reading-techbrew-and-the-award-goes-to.jpg",
+      "captions": "media/videos/reading-techbrew-and-the-award-goes-to.vtt",
+      "duration": 36.95,
+      "transcript": "Tech Brew hands out its 2026 awards Most controversial went to Flock, dropped by over 100 cities amid privacy concerns after searches were justified with terms like idiot and LMAO. Meta took biggest comeback, with its popular Muse agent and surprisingly positive reviews for the 299 dollar Muse Charm lifting excitement about its AI. Apple's MacBook Neo was coolest product, while Dyson's 499 dollar CameraJet toothbrush was briefly pulled after early units failed when they got wet. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:35:24Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51108351",
+      "feedId": "hn:51108351",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Wearables"
+      ],
+      "url": "https://pentester.ca/blog/troomi",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@b7121e3bcc981606633bcb17401f53214f6b4eae/hn-51108351.mp4",
+      "poster": "media/videos/hn-51108351.jpg",
+      "captions": "media/videos/hn-51108351.vtt",
+      "duration": 42.55,
+      "transcript": "Kids' phones marketed as military-grade, exposed by unsecured APIs. Troomi Wireless sells Samsung phones with its KidSmart OS to parents of children ages five to seventeen, pitching safety above all else. A pentester found any Troomi subscriber could access any child's call logs, contacts, device settings and Google accounts, escalate to admin, and push malware to every Troomi phone. He reported it in December 2025, was promised compensation and possible audits, then ghosted after January 2026, until a marketing email a year later prompted publication. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:34:47Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51109070",
+      "feedId": "hn:51109070",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@68fb8c2fb2496811491ba5e1a7518428af57dc66/hn-51109070.mp4",
+      "poster": "media/videos/hn-51109070.jpg",
+      "captions": "media/videos/hn-51109070.vtt",
+      "duration": 37.58,
+      "transcript": "A twenty-six-year-old bug gives root, no password Wakefield researchers found that any user on most Linux systems could pick the character set su uses for errors, and turn that into root. Setting the language and output charset exposed a format string vulnerability inside glibc itself, in code dating back to around nineteen ninety-nine and two thousand. They reproduced a root shell on Debian, Ubuntu, Red Hat, Fedora, Amazon Linux, and Arch. Glibc fixed it on December eighth, but most systems are still vulnerable. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:34:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51109261",
+      "feedId": "hn:51109261",
+      "title": "5.4M Solar Panels",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@fb307ac36fe750611b6fb0ffa71167f497279144/hn-51109261.mp4",
+      "poster": "media/videos/hn-51109261.jpg",
+      "captions": "media/videos/hn-51109261.vtt",
+      "duration": 35.35,
+      "transcript": "Five point four million solar panels, mapped. Version three of the Ground-Mounted Solar Energy in the United States dataset has been released, outlining solar farm arrays and panels across the continental US. It now contains more than five point four million panels, up from three point four million in version two, with refreshed arrays and panels throughout. The release also adds new projects and inverters datasets, and this post reviews version three in detail, down to querying its Parquet files directly. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:33:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51109285",
+      "feedId": "hn:51109285",
+      "title": "How Postgres Gets Developed",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@18a139643dacde4fac27edd69df2e393d87f236d/hn-51109285.mp4",
+      "poster": "media/videos/hn-51109285.jpg",
+      "captions": "media/videos/hn-51109285.vtt",
+      "duration": 28.99,
+      "transcript": "How does Postgres actually get developed? Postgres is one of those projects everyone relies on, yet how it actually gets developed day to day is less visible from the outside. Snowflake's engineering blog takes up exactly that question, looking at how Postgres gets built rather than only at what it ships. If you use Postgres and have wondered about the process behind it, this is a guided look from an engineering team that works with it. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:33:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51109304",
+      "feedId": "hn:51109304",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@5980cb2a222bac5ddea38905cdc34b4106b70c99/hn-51109304.mp4",
+      "poster": "media/videos/hn-51109304.jpg",
+      "captions": "media/videos/hn-51109304.vtt",
+      "duration": 36.93,
+      "transcript": "Remote Linux kernel flaw, no login required Confused T C P is a flaw in the Linux I P and T C P stack letting a remote, unauthenticated attacker trigger kernel memory corruption. Servers supporting both I P v four and I P v six are vulnerable, reachable three ways, including on default configuration, with no race condition needed. A remote kernel panic was achieved in production conditions, and remote code execution in the lab. It was fixed in version seven point four on December twentieth. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:32:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51110347",
+      "feedId": "hn:51110347",
+      "title": "String operations are evil",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://boppreh.com/strings",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@66fe7f79a418fc78445e728e3c8e45a9827fa084/hn-51110347.mp4",
+      "poster": "media/videos/hn-51110347.jpg",
+      "captions": "media/videos/hn-51110347.vtt",
+      "duration": 38.13,
+      "transcript": "String operations are evil, and injection proves it. An optimistic CSV parser, a SQL query built from an email address, a shell script undone by a file named delete: strings make all of it look easy. OWASP lists dozens of vulnerability categories under injection, with tens of thousands of CVEs, and those are only the security problems. Beyond security sit plain bugs that corrupt data, frustrate users and waste developer time, workarounds we learned until the misery seemed normal. This essay wants to break that cycle. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:31:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51110905",
+      "feedId": "hn:51110905",
+      "title": "Why is everyone making the same game?",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c52b64e3b490a01aa3ab9edac800f6413c848af9/hn-51110905.mp4",
+      "poster": "media/videos/hn-51110905.jpg",
+      "captions": "media/videos/hn-51110905.vtt",
+      "duration": 33.62,
+      "transcript": "Why is everyone suddenly making browser games? One writer noticed a flood of browser game posts across every social feed, from a different person each time, without engaging with any of them. The suspect is expiring AI subscription quota: holiday resets, doubled usage, and referral bonuses push people to spend tokens on something easy, like a game. The numbers are stark. One game site added fifty-seven games in four weeks, then five hundred forty-seven in the next four. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:31:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-we-formally-verified-the-wrong-function-b42c260a2d16",
+      "feedId": "reading:medium-we-formally-verified-the-wrong-function-b42c260a2d16",
+      "title": "We Formally Verified the Wrong Function",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@ndokutovich/we-formally-verified-the-wrong-function-b42c260a2d16",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@2df5e1abed73e9e1c12e4ae25ebafef8008e60d2/reading-medium-we-formally-verified-the-wrong-function-b42c260a2d16.mp4",
+      "poster": "media/videos/reading-medium-we-formally-verified-the-wrong-function-b42c260a2d16.jpg",
+      "captions": "media/videos/reading-medium-we-formally-verified-the-wrong-function-b42c260a2d16.vtt",
+      "duration": 40.43,
+      "transcript": "Their proof passed, charging twenty cents not eighty A buggy checkout returned the discount instead of amount paid: twenty percent off a dollar charged twenty cents. Tightening its contract lifted mutation score from zero to four of four. Yet sensible rules left decisions open. At one hundred one cents, fifty percent off, a within-a-penny rule allows fifty or fifty-one cents, depending on rounding. Across all discounts there, rules allow two to the ninety-ninth bill lists. Their audit tool finds two allowed receipts, exposing what the specification never decided. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:30:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-f",
+      "feedId": "reading:medium-sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-fcc82507e877",
+      "title": "SQL Fan-Out Trap That Silently Inflates Multi-Fact Join Metrics",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@Rohan_Dutt/sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-fcc82507e877",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@d81f2f5d36ac90d33aa622c7c493f5db5c73dcd0/reading-medium-sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-f.mp4",
+      "poster": "media/videos/reading-medium-sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-f.jpg",
+      "captions": "media/videos/reading-medium-sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-f.vtt",
+      "duration": 42.02,
+      "transcript": "One join silently multiplied their revenue dashboard At quarterly close, the revenue dashboard disagreed with the ERP ledger. Joining orders to payments on customer multiplied each order total by that customer's payment records. Their join returned eighty-seven thousand rows for thirty-two thousand distinct orders. Five orders times three payments makes fifteen rows, not eight; every sum inflates silently. Fix it by pre-aggregating each fact table, joining from a conformed grain, and adding grain assertions. Fan-out is mathematical certainty when tables share keys at different granularities. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:30:03Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2f",
+      "feedId": "reading:medium-javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2ff51fa3ae56",
+      "title": "Java’s AOT Cache from Java 24 to Java 28: What Each Version Adds",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/heap-wire/javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2ff51fa3ae56",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@a5c7a24a592f28764807f45c74a699bb1a51f9ae/reading-medium-javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2f.mp4",
+      "poster": "media/videos/reading-medium-javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2f.jpg",
+      "captions": "media/videos/reading-medium-javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2f.vtt",
+      "duration": 47.9,
+      "transcript": "Java twenty-eight caches compiled code for startup Java's ahead-of-time cache arrived in JDK twenty-four, storing classes loaded, verified and linked. One test served 2,577 of 2,599 classes from cache. JDK twenty-five added one-command creation and method profiles; twenty-six supports any garbage collector. Main-method time fell from four hundred thirty-three to one hundred twenty-one milliseconds. JDK twenty-eight caches compiled machine code, sixty-four percent faster than just-in-time only in early-access Spring benchmarks. Training lengthens, and cache grows from one hundred thirty-three to one hundred eighty-two megabytes. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:29:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240",
+      "feedId": "reading:medium-what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240988",
+      "title": "What LangChain’s raven-1 Misses, and How to Use It Anyway",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://medium.com/@ekin_bozyel/what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240988",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@c096a393ac38cede2a552ba0a337f6d208b6da39/reading-medium-what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240.mp4",
+      "poster": "media/videos/reading-medium-what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240.jpg",
+      "captions": "media/videos/reading-medium-what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240.vtt",
+      "duration": 31.65,
+      "transcript": "This agent checker cannot check a simple sum Tested on over one thousand agent logs, LangChain's raven-1 shows clear blind spots. It cannot check a sum or catch a fake passport number. Those are concrete checks, not vague quality judgments. A tool missing them should not be trusted blindly for every agent-behavior question. But this is no simple dismissal. Ask the right question and it works; knowing its limits is key to using it anyway. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:28:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-114-participants-and-1-207-submissions-in-six-days-the-backpropag",
+      "feedId": "reading:medium-114-participants-and-1-207-submissions-in-six-days-the-backpropagation-free-challenge-to-train-an-efba83f3109f",
+      "title": "114 Participants and 1,207 Submissions in Six Days: The Backpropagation-Free Challenge to Train an…",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://arxivgpt.medium.com/114-participants-and-1-207-submissions-in-six-days-the-backpropagation-free-challenge-to-train-an-efba83f3109f",
+      "src": "https://cdn.jsdelivr.net/gh/ar4ft/dashboard-videos@9509f77b7e85247c40a3a23fc67d039db55341b2/reading-medium-114-participants-and-1-207-submissions-in-six-days-the-backpropag.mp4",
+      "poster": "media/videos/reading-medium-114-participants-and-1-207-submissions-in-six-days-the-backpropag.jpg",
+      "captions": "media/videos/reading-medium-114-participants-and-1-207-submissions-in-six-days-the-backpropag.vtt",
+      "duration": 42.52,
+      "transcript": "Training language models without backpropagation drew crowds Six days in, the Backpropagation-Free Challenge had one hundred fourteen participants and twelve hundred seven submissions, double the prior day. Sixty-five thousand dollars in prizes runs to March twenty twenty-seven. Entrants submit datasets, not models, across one hundred twenty-four domains. EGNIUM trains a fresh model on everyone's data, entirely on CPU. It pretrains ten million tokens in one hundred forty-two seconds on one cloud CPU, peaking at six point seven four gigabytes. One hundred two domains already beat baseline. Full story on the dashboard.",
+      "createdAt": "2026-12-30T02:28:18Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-simplifyingai-ling-3-3-flash",
       "feedId": "reading:simplifyingai-ling-3-3-flash",
       "title": "Ant Group Releases Ling-3.3-flash as Open Weights",

@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.800
+Training language models
+
+00:00:01.612 --> 00:00:03.038
+without backpropagation
+
+00:00:02.850 --> 00:00:03.828
+drew crowds
+
+00:00:04.350 --> 00:00:05.482
+Six days in
+
+00:00:05.494 --> 00:00:06.873
+the Backpropagation-Free
+
+00:00:06.685 --> 00:00:07.816
+Challenge had one
+
+00:00:07.628 --> 00:00:09.361
+hundred fourteen participants
+
+00:00:09.185 --> 00:00:10.399
+and twelve hundred
+
+00:00:10.211 --> 00:00:11.319
+seven submissions
+
+00:00:11.461 --> 00:00:12.286
+double the prior
+
+00:00:12.098 --> 00:00:12.628
+day
+
+00:00:12.767 --> 00:00:13.946
+Sixty-five thousand
+
+00:00:13.758 --> 00:00:14.972
+dollars in prizes
+
+00:00:14.784 --> 00:00:15.809
+runs to March
+
+00:00:15.621 --> 00:00:16.788
+twenty twenty-seven
+
+00:00:17.326 --> 00:00:19.000
+Entrants submit datasets
+
+00:00:19.048 --> 00:00:20.026
+not models
+
+00:00:20.085 --> 00:00:21.394
+across one hundred
+
+00:00:21.206 --> 00:00:22.667
+twenty-four domains
+
+00:00:22.807 --> 00:00:23.879
+EGNIUM trains a
+
+00:00:23.691 --> 00:00:24.858
+fresh model on
+
+00:00:24.764 --> 00:00:25.802
+everyone's data
+
+00:00:25.826 --> 00:00:27.617
+entirely on CPU
+
+00:00:28.142 --> 00:00:29.427
+It pretrains ten
+
+00:00:29.239 --> 00:00:30.512
+million tokens in
+
+00:00:30.324 --> 00:00:31.632
+one hundred forty-two
+
+00:00:31.444 --> 00:00:32.682
+seconds on one
+
+00:00:32.493 --> 00:00:33.578
+cloud CPU
+
+00:00:33.755 --> 00:00:34.745
+peaking at six
+
+00:00:34.557 --> 00:00:35.559
+point seven four
+
+00:00:35.371 --> 00:00:36.219
+gigabytes
+
+00:00:36.358 --> 00:00:37.384
+One hundred two
+
+00:00:37.196 --> 00:00:38.622
+domains already beat
+
+00:00:38.434 --> 00:00:39.235
+baseline
+
+00:00:39.774 --> 00:00:40.788
+Full story on
+
+00:00:40.599 --> 00:00:41.495
+the dashboard

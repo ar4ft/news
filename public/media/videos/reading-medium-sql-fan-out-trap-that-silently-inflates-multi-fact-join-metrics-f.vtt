@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.623
+One join silently
+
+00:00:01.435 --> 00:00:02.814
+multiplied their revenue
+
+00:00:02.626 --> 00:00:03.463
+dashboard
+
+00:00:03.990 --> 00:00:05.499
+At quarterly close
+
+00:00:05.617 --> 00:00:06.985
+the revenue dashboard
+
+00:00:06.797 --> 00:00:07.787
+disagreed with the
+
+00:00:07.610 --> 00:00:08.730
+ERP ledger
+
+00:00:08.869 --> 00:00:09.989
+Joining orders to
+
+00:00:09.801 --> 00:00:11.180
+payments on customer
+
+00:00:10.992 --> 00:00:12.477
+multiplied each order
+
+00:00:12.289 --> 00:00:13.456
+total by that
+
+00:00:13.268 --> 00:00:14.447
+customer's payment
+
+00:00:14.258 --> 00:00:15.013
+records
+
+00:00:15.550 --> 00:00:16.847
+Their join returned
+
+00:00:16.717 --> 00:00:17.861
+eighty-seven thousand
+
+00:00:17.673 --> 00:00:18.910
+rows for thirty-two
+
+00:00:18.722 --> 00:00:20.243
+thousand distinct orders
+
+00:00:20.382 --> 00:00:21.808
+Five orders times
+
+00:00:21.620 --> 00:00:22.929
+three payments makes
+
+00:00:22.741 --> 00:00:23.801
+fifteen rows
+
+00:00:23.861 --> 00:00:24.674
+not eight
+
+00:00:24.910 --> 00:00:26.054
+every sum inflates
+
+00:00:25.866 --> 00:00:26.608
+silently
+
+00:00:27.134 --> 00:00:27.947
+Fix it by
+
+00:00:27.759 --> 00:00:29.056
+pre-aggregating each
+
+00:00:28.867 --> 00:00:29.775
+fact table
+
+00:00:29.917 --> 00:00:30.730
+joining from a
+
+00:00:30.542 --> 00:00:31.780
+conformed grain
+
+00:00:31.863 --> 00:00:32.983
+and adding grain
+
+00:00:32.794 --> 00:00:33.667
+assertions
+
+00:00:33.806 --> 00:00:35.492
+Fan-out is mathematical
+
+00:00:35.303 --> 00:00:36.576
+certainty when tables
+
+00:00:36.388 --> 00:00:37.543
+share keys at
+
+00:00:37.355 --> 00:00:38.734
+different granularities
+
+00:00:39.270 --> 00:00:40.284
+Full story on
+
+00:00:40.095 --> 00:00:40.991
+the dashboard

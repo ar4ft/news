@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.505
+One file pair
+
+00:00:01.400 --> 00:00:02.590
+colliding under two
+
+00:00:02.402 --> 00:00:03.557
+hashes at once
+
+00:00:04.086 --> 00:00:05.630
+Researchers have published
+
+00:00:05.442 --> 00:00:06.444
+the first message
+
+00:00:06.256 --> 00:00:07.423
+pairs that collide
+
+00:00:07.235 --> 00:00:08.696
+simultaneously under
+
+00:00:08.520 --> 00:00:10.654
+MD5 and SHA-1
+
+00:00:10.867 --> 00:00:12.411
+and under MD5
+
+00:00:12.258 --> 00:00:13.803
+and SHA-0
+
+00:00:14.003 --> 00:00:15.159
+extending the complete
+
+00:00:14.970 --> 00:00:17.600
+2017 SHAttered PDFs
+
+00:00:18.118 --> 00:00:19.662
+Extending those PDFs
+
+00:00:19.474 --> 00:00:20.606
+to collide under
+
+00:00:20.429 --> 00:00:21.820
+MD5 too takes
+
+00:00:21.632 --> 00:00:22.835
+under twenty seconds
+
+00:00:22.658 --> 00:00:24.026
+on sixteen CPU
+
+00:00:23.837 --> 00:00:24.497
+cores
+
+00:00:24.663 --> 00:00:25.700
+keeps them valid
+
+00:00:25.665 --> 00:00:26.561
+and needs no
+
+00:00:26.373 --> 00:00:28.212
+additional SHA-1 collision
+
+00:00:28.024 --> 00:00:28.648
+search
+
+00:00:29.174 --> 00:00:30.565
+For MD5 plus
+
+00:00:30.459 --> 00:00:31.615
+SHA-0
+
+00:00:31.815 --> 00:00:33.360
+valid colliding PDFs
+
+00:00:33.172 --> 00:00:34.327
+are generated from
+
+00:00:34.139 --> 00:00:35.152
+scratch in under
+
+00:00:34.964 --> 00:00:35.766
+two minutes
+
+00:00:35.837 --> 00:00:37.287
+and a multicollision
+
+00:00:37.099 --> 00:00:38.372
+packs one thousand
+
+00:00:38.183 --> 00:00:39.386
+twenty-four distinct
+
+00:00:39.198 --> 00:00:40.412
+files into one
+
+00:00:40.224 --> 00:00:41.626
+shared digest pair
+
+00:00:42.150 --> 00:00:43.164
+Full story on
+
+00:00:42.975 --> 00:00:43.871
+the dashboard

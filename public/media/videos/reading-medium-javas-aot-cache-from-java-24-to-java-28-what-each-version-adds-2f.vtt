@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.812
+Java twenty-eight caches
+
+00:00:01.624 --> 00:00:02.779
+compiled code for
+
+00:00:02.591 --> 00:00:03.333
+startup
+
+00:00:03.870 --> 00:00:05.131
+Java's ahead-of-time
+
+00:00:04.943 --> 00:00:05.992
+cache arrived in
+
+00:00:05.804 --> 00:00:07.207
+JDK twenty-four
+
+00:00:07.431 --> 00:00:08.964
+storing classes loaded
+
+00:00:09.165 --> 00:00:10.579
+verified and linked
+
+00:00:10.719 --> 00:00:11.968
+One test served
+
+00:00:11.780 --> 00:00:16.213
+2,577 of 2,599
+
+00:00:16.025 --> 00:00:17.263
+classes from cache
+
+00:00:17.782 --> 00:00:19.550
+JDK twenty-five added
+
+00:00:19.362 --> 00:00:20.789
+one-command creation
+
+00:00:20.600 --> 00:00:21.850
+and method profiles
+
+00:00:22.027 --> 00:00:23.359
+twenty-six supports
+
+00:00:23.336 --> 00:00:24.715
+any garbage collector
+
+00:00:24.855 --> 00:00:26.246
+Main-method time fell
+
+00:00:26.057 --> 00:00:27.154
+from four hundred
+
+00:00:26.965 --> 00:00:28.203
+thirty-three to one
+
+00:00:28.015 --> 00:00:29.147
+hundred twenty-one
+
+00:00:28.958 --> 00:00:29.913
+milliseconds
+
+00:00:30.446 --> 00:00:32.191
+JDK twenty-eight caches
+
+00:00:32.003 --> 00:00:33.535
+compiled machine code
+
+00:00:33.748 --> 00:00:34.891
+sixty-four percent
+
+00:00:34.703 --> 00:00:36.212
+faster than just-in-time
+
+00:00:36.154 --> 00:00:37.509
+only in early-access
+
+00:00:37.321 --> 00:00:38.571
+Spring benchmarks
+
+00:00:38.710 --> 00:00:39.959
+Training lengthens
+
+00:00:39.783 --> 00:00:41.044
+and cache grows
+
+00:00:40.856 --> 00:00:41.929
+from one hundred
+
+00:00:41.740 --> 00:00:43.013
+thirty-three to one
+
+00:00:42.825 --> 00:00:43.957
+hundred eighty-two
+
+00:00:43.769 --> 00:00:44.629
+megabytes
+
+00:00:45.150 --> 00:00:46.164
+Full story on
+
+00:00:45.975 --> 00:00:46.871
+the dashboard

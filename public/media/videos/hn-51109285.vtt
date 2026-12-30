@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.375
+How does Postgres
+
+00:00:01.199 --> 00:00:02.425
+actually get developed
+
+00:00:02.955 --> 00:00:04.051
+Postgres is one
+
+00:00:03.863 --> 00:00:04.900
+of those projects
+
+00:00:04.712 --> 00:00:05.938
+everyone relies on
+
+00:00:06.080 --> 00:00:06.728
+yet how it
+
+00:00:06.540 --> 00:00:07.837
+actually gets developed
+
+00:00:07.649 --> 00:00:08.450
+day to day
+
+00:00:08.262 --> 00:00:09.228
+is less visible
+
+00:00:09.040 --> 00:00:10.172
+from the outside
+
+00:00:11.182 --> 00:00:12.620
+Snowflake's engineering
+
+00:00:12.432 --> 00:00:13.469
+blog takes up
+
+00:00:13.281 --> 00:00:14.731
+exactly that question
+
+00:00:14.956 --> 00:00:15.698
+looking at how
+
+00:00:15.510 --> 00:00:16.877
+Postgres gets built
+
+00:00:16.689 --> 00:00:17.797
+rather than only
+
+00:00:17.609 --> 00:00:18.127
+at what it
+
+00:00:17.939 --> 00:00:18.682
+ships
+
+00:00:19.214 --> 00:00:19.862
+If you use
+
+00:00:19.674 --> 00:00:20.723
+Postgres and have
+
+00:00:20.535 --> 00:00:21.301
+wondered about the
+
+00:00:21.113 --> 00:00:22.291
+process behind it
+
+00:00:22.516 --> 00:00:23.058
+this is a
+
+00:00:22.870 --> 00:00:23.813
+guided look from
+
+00:00:23.624 --> 00:00:24.874
+an engineering team
+
+00:00:24.686 --> 00:00:25.416
+that works with
+
+00:00:25.228 --> 00:00:25.699
+it
+
+00:00:26.238 --> 00:00:27.252
+Full story on
+
+00:00:27.063 --> 00:00:27.959
+the dashboard
