@@ -17,7 +17,7 @@ const { showView } = require("./browser-views.cjs");
   });
   const root =
     process.env.DASHBOARD_TEST_URL ||
-    "http://localhost:4322/personal-dashboard/";
+    "http://localhost:4322/news/";
   const context = await browser.newContext({
     viewport: { width: 1440, height: 1000 },
     serviceWorkers: "block",

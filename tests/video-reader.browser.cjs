@@ -16,7 +16,7 @@ const fs = require("node:fs");
   });
   const root =
     process.env.DASHBOARD_TEST_URL ||
-    "http://localhost:4322/personal-dashboard/";
+    "http://localhost:4322/news/";
   const videos = {
     version: 1,
     videos: [
@@ -107,7 +107,7 @@ const fs = require("node:fs");
   );
   assert.equal(
     await first.locator("a.reel-dash").getAttribute("href"),
-    "/personal-dashboard/news/?item=hn%3Areader-one",
+    new URL(root).pathname + "news/?item=hn%3Areader-one",
   );
   assert.ok(await first.locator(".reel-keep").isVisible());
   assert.equal(
@@ -273,7 +273,7 @@ const fs = require("node:fs");
   );
   assert.equal(
     await newsPage.locator(".news-reel .reel-video").getAttribute("href"),
-    "/personal-dashboard/videos/#video%3Areader-one",
+    new URL(root).pathname + "videos/#video%3Areader-one",
   );
   await newsPage.waitForFunction(() => {
     const v = document.querySelector(".news-reel video.reel-inline-video");

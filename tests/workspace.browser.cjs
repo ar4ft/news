@@ -18,7 +18,7 @@ fs.mkdirSync("test-output", { recursive: true });
   page.on("pageerror", (e) => errors.push(e.message));
   const root =
     process.env.DASHBOARD_TEST_URL ||
-    "http://localhost:4322/personal-dashboard/";
+    "http://localhost:4322/news/";
   // Interaction expectations use a fixed repository feed; production feed validation is separate.
   await context.route(root + "feed.json", (route) =>
     route.fulfill({ json: { version: 1, items: [] } }),

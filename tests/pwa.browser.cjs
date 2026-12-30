@@ -6,7 +6,7 @@ const path = require('node:path');
 const os = require('node:os');
 (async () => {
   const browser = await chromium.launch({executablePath:process.env.DASHBOARD_BROWSER_EXECUTABLE, args:['--no-sandbox'], ...(process.env.DASHBOARD_TEST_PROXY ? {proxy:{server:process.env.DASHBOARD_TEST_PROXY, bypass:'localhost,127.0.0.1'}} : {})});
-  const root = process.env.DASHBOARD_TEST_URL || 'http://localhost:4322/personal-dashboard/';
+  const root = process.env.DASHBOARD_TEST_URL || 'http://localhost:4322/news/';
   // A normal profile is required: Chromium deliberately blocks installation in incognito.
   const profile = fs.mkdtempSync(path.join(os.tmpdir(), 'dashboard-installability-'));
   const context = await chromium.launchPersistentContext(profile, {executablePath:process.env.DASHBOARD_BROWSER_EXECUTABLE, args:['--no-sandbox'], viewport:{width:390,height:844},isMobile:true,hasTouch:true, ...(process.env.DASHBOARD_TEST_PROXY ? {proxy:{server:process.env.DASHBOARD_TEST_PROXY, bypass:'localhost,127.0.0.1'}} : {})});
