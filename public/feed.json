@@ -77387,6 +77387,629 @@
       "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
       "createdAt": "2026-12-28T15:08:46Z",
       "updatedAt": "2026-12-28T15:08:46Z"
+    },
+    {
+      "id": "hn:51104011",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "description": "Google discloses an unauthorized exfiltration from a testing environment; Reuters reporting linked from HN says an attacker stole code from two of Google's flagship Gemini AI models.",
+      "content": "Google discloses an unauthorized exfiltration from a testing environment; Reuters reporting linked from HN says an attacker stole code from two of Google's flagship Gemini AI models.\n\n[Read the article](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51104011)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "acossta",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "createdAt": "2026-12-29T14:16:35Z",
+      "updatedAt": "2026-12-29T14:16:35Z"
+    },
+    {
+      "id": "hn:51109070",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "description": "A 26-year-old glibc bug can give a local user root access without a password, according to the researcher's write-up.",
+      "content": "A 26-year-old glibc bug can give a local user root access without a password, according to the researcher's write-up.\n\n[Read the article](https://wakefield.co/research/glibc-local-privilege-escalation)\n\n[HN discussion](https://news.ycombinator.com/item?id=51109070)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "MrFinch",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "createdAt": "2026-12-29T20:01:30Z",
+      "updatedAt": "2026-12-29T20:01:30Z"
+    },
+    {
+      "id": "hn:51106419",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Europe's Electricity, Live",
+      "description": "A live map of Europe's electricity grid, showing the continent's power system in real time.",
+      "content": "A live map of Europe's electricity grid, showing the continent's power system in real time.\n\n[Read the article](https://380kv.eu/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51106419)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "plurby",
+      "url": "https://380kv.eu/",
+      "createdAt": "2026-12-29T16:56:17Z",
+      "updatedAt": "2026-12-29T16:56:17Z"
+    },
+    {
+      "id": "hn:51105330",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "description": "Marlin-4B is a 2.6 GB model its makers say beats Mistral 24B and Gemma 12B while running at 115 tokens per second.",
+      "content": "Marlin-4B is a 2.6 GB model its makers say beats Mistral 24B and Gemma 12B while running at 115 tokens per second.\n\n[Repo on GitHub](https://github.com/simeronAI/marlin)\n\n[HN discussion](https://news.ycombinator.com/item?id=51105330)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "CostasSarantino",
+      "url": "https://github.com/simeronAI/marlin",
+      "createdAt": "2026-12-29T15:45:09Z",
+      "updatedAt": "2026-12-29T15:45:09Z"
+    },
+    {
+      "id": "hn:51102377",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "description": "A GitHub project on Langlands reciprocity for GL_n over number fields and the Grand Riemann Hypothesis.",
+      "content": "A GitHub project on Langlands reciprocity for GL_n over number fields and the Grand Riemann Hypothesis.\n\n[Repo on GitHub](https://github.com/constantterm/gln)\n\n[HN discussion](https://news.ycombinator.com/item?id=51102377)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "eab-",
+      "url": "https://github.com/constantterm/gln",
+      "createdAt": "2026-12-29T11:58:22Z",
+      "updatedAt": "2026-12-29T11:58:22Z"
+    },
+    {
+      "id": "hn:51110905",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Why is everyone making the same game?",
+      "description": "An essay asking why so many games end up feeling the same, and what pushes developers toward identical designs.",
+      "content": "An essay asking why so many games end up feeling the same, and what pushes developers toward identical designs.\n\n[Read the article](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51110905)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "chungusman",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "createdAt": "2026-12-29T22:09:08Z",
+      "updatedAt": "2026-12-29T22:09:08Z"
+    },
+    {
+      "id": "hn:51106023",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "description": "A CCC talk on building language models from scratch: small, quirky, needy models as a way to learn how they work.",
+      "content": "A CCC talk on building language models from scratch: small, quirky, needy models as a way to learn how they work.\n\n[Read the article](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch)\n\n[HN discussion](https://news.ycombinator.com/item?id=51106023)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "freelaptops",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "createdAt": "2026-12-29T16:30:26Z",
+      "updatedAt": "2026-12-29T16:30:26Z"
+    },
+    {
+      "id": "hn:51106581",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "description": "The Japanese engineer behind the QR code drew inspiration from Go board games played with his father, Mainichi reports.",
+      "content": "The Japanese engineer behind the QR code drew inspiration from Go board games played with his father, Mainichi reports.\n\n[Read the article](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)\n\n[HN discussion](https://news.ycombinator.com/item?id=51106581)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "giuliomagnifico",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "createdAt": "2026-12-29T17:06:32Z",
+      "updatedAt": "2026-12-29T17:06:32Z"
+    },
+    {
+      "id": "hn:51109304",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "description": "ConfusedTCP: a Linux remote kernel memory corruption issue affecting default configurations, disclosed on oss-security.",
+      "content": "ConfusedTCP: a Linux remote kernel memory corruption issue affecting default configurations, disclosed on oss-security.\n\n[Read the article](https://www.openwall.com/lists/oss-security/2026/12/29/9)\n\n[HN discussion](https://news.ycombinator.com/item?id=51109304)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "agusnicco",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "createdAt": "2026-12-29T20:17:47Z",
+      "updatedAt": "2026-12-29T20:17:47Z"
+    },
+    {
+      "id": "hn:51107070",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "description": "The first collisions for MD5 + SHA-1 and MD5 + SHA-0, published as an open-source project.",
+      "content": "The first collisions for MD5 + SHA-1 and MD5 + SHA-0, published as an open-source project.\n\n[Repo on GitHub](https://github.com/kpdyer/dualcoll)\n\n[HN discussion](https://news.ycombinator.com/item?id=51107070)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "kpdyer",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "createdAt": "2026-12-29T17:38:47Z",
+      "updatedAt": "2026-12-29T17:38:47Z"
+    },
+    {
+      "id": "hn:51108351",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "description": "A pentester examines Troomi's kids' devices, marketed with 'military-grade security', and finds the security wanting in practice.",
+      "content": "A pentester examines Troomi's kids' devices, marketed with 'military-grade security', and finds the security wanting in practice.\n\n[Read the article](https://pentester.ca/blog/troomi)\n\n[HN discussion](https://news.ycombinator.com/item?id=51108351)",
+      "topics": [
+        "Technology",
+        "Wearables"
+      ],
+      "source": "Hacker News",
+      "author": "usdogu",
+      "url": "https://pentester.ca/blog/troomi",
+      "createdAt": "2026-12-29T19:11:52Z",
+      "updatedAt": "2026-12-29T19:11:52Z"
+    },
+    {
+      "id": "hn:51105149",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The next wave of software innovation will come from removing layers",
+      "description": "An argument that the next wave of software innovation will come from removing layers rather than adding them.",
+      "content": "An argument that the next wave of software innovation will come from removing layers rather than adding them.\n\n[Read the article](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)\n\n[HN discussion](https://news.ycombinator.com/item?id=51105149)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "theanonymousone",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "createdAt": "2026-12-29T15:33:56Z",
+      "updatedAt": "2026-12-29T15:33:56Z"
+    },
+    {
+      "id": "hn:51110347",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "String operations are evil",
+      "description": "An essay on why string operations are evil, and what to do instead.",
+      "content": "An essay on why string operations are evil, and what to do instead.\n\n[Read the article](https://boppreh.com/strings)\n\n[HN discussion](https://news.ycombinator.com/item?id=51110347)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "BoppreH",
+      "url": "https://boppreh.com/strings",
+      "createdAt": "2026-12-29T21:29:12Z",
+      "updatedAt": "2026-12-29T21:29:12Z"
+    },
+    {
+      "id": "hn:51109261",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "5.4M Solar Panels",
+      "description": "A data project mapping 5.4 million solar panels across American solar farms.",
+      "content": "A data project mapping 5.4 million solar panels across American solar farms.\n\n[Read the article](https://tech.marksblogg.com/american-solar-farms-v3.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51109261)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "marklit",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "createdAt": "2026-12-29T20:13:52Z",
+      "updatedAt": "2026-12-29T20:13:52Z"
+    },
+    {
+      "id": "hn:51104864",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "description": "Show HN: Windows 3.1 ported to WebAssembly, running with no emulator or virtual machine.",
+      "content": "Show HN: Windows 3.1 ported to WebAssembly, running with no emulator or virtual machine.\n\n[Read the article](https://john-leitch.github.io/win31.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51104864)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "JohnLeitch",
+      "url": "https://john-leitch.github.io/win31.html",
+      "createdAt": "2026-12-29T15:16:26Z",
+      "updatedAt": "2026-12-29T15:16:26Z"
+    },
+    {
+      "id": "hn:51102137",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "description": "Show HN: Trapman, an endless honeypot maze built for AI attack agents like ARTEX.",
+      "content": "Show HN: Trapman, an endless honeypot maze built for AI attack agents like ARTEX.\n\n[Repo on GitHub](https://github.com/colombo-77/trapman)\n\n[HN discussion](https://news.ycombinator.com/item?id=51102137)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "champike",
+      "url": "https://github.com/colombo-77/trapman",
+      "createdAt": "2026-12-29T11:30:35Z",
+      "updatedAt": "2026-12-29T11:30:35Z"
+    },
+    {
+      "id": "hn:51109285",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How Postgres Gets Developed",
+      "description": "How Postgres actually gets developed, from Snowflake's engineering blog.",
+      "content": "How Postgres actually gets developed, from Snowflake's engineering blog.\n\n[Read the article](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51109285)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "craigkerstiens",
+      "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+      "createdAt": "2026-12-29T20:16:18Z",
+      "updatedAt": "2026-12-29T20:16:18Z"
+    },
+    {
+      "id": "hn:51103200",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Building a Statically Typed Shell",
+      "description": "Building a statically typed shell, applying type safety to shell scripting.",
+      "content": "Building a statically typed shell, applying type safety to shell scripting.\n\n[Read the article](https://crowdhailer.me/2026-12-29/statically-typed-shell/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51103200)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "crowdhailer",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "createdAt": "2026-12-29T13:15:33Z",
+      "updatedAt": "2026-12-29T13:15:33Z"
+    },
+    {
+      "id": "hn:51100388",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Building a joyful and extensive font-testing machine",
+      "description": "Building a joyful and extensive font-testing machine with Elixir.",
+      "content": "Building a joyful and extensive font-testing machine with Elixir.\n\n[Read the article](https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51100388)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "chantepierre",
+      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "createdAt": "2026-12-29T07:39:35Z",
+      "updatedAt": "2026-12-29T07:39:35Z"
+    },
+    {
+      "id": "hn:51099258",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "EWM – Emacs Wayland Manager",
+      "description": "EWM, an Emacs Wayland Manager, bringing Emacs to Wayland compositing.",
+      "content": "EWM, an Emacs Wayland Manager, bringing Emacs to Wayland compositing.\n\n[Read the article](https://codeberg.org/ezemtsov/ewm)\n\n[HN discussion](https://news.ycombinator.com/item?id=51099258)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "long____cat",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "createdAt": "2026-12-29T05:16:12Z",
+      "updatedAt": "2026-12-29T05:16:12Z"
+    },
+    {
+      "id": "hn:51098506",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "description": "A £6 radar motion sensor that detects people through a closed door, reviewed as a 4-in-1 Zigbee sensor.",
+      "content": "A £6 radar motion sensor that detects people through a closed door, reviewed as a 4-in-1 Zigbee sensor.\n\n[Read the article](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51098506)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "titusblair",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "createdAt": "2026-12-29T03:36:59Z",
+      "updatedAt": "2026-12-29T03:36:59Z"
+    },
+    {
+      "id": "hn:51106701",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "TexFont: A font that typesets LaTeX",
+      "description": "TexFont: a font that typesets LaTeX, rendering TeX-style math through a typeface.",
+      "content": "TexFont: a font that typesets LaTeX, rendering TeX-style math through a typeface.\n\n[Read the article](https://theblazehen.github.io/texfont/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51106701)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "behnamoh",
+      "url": "https://theblazehen.github.io/texfont/",
+      "createdAt": "2026-12-29T17:13:12Z",
+      "updatedAt": "2026-12-29T17:13:12Z"
+    },
+    {
+      "id": "reading:medium-we-formally-verified-the-wrong-function-b42c260a2d16",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "We Formally Verified the Wrong Function",
+      "description": "Formally verifying the wrong function is easy; the authors built a tool to find the decisions the specification left open.",
+      "content": "Formally verifying the wrong function is easy; the authors built a tool to find the decisions the specification left open.\n\n[Read the article](https://medium.com/@ndokutovich/we-formally-verified-the-wrong-function-b42c260a2d16)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@ndokutovich/we-formally-verified-the-wrong-function-b42c260a2d16",
+      "createdAt": "2026-12-30T01:01:02Z",
+      "updatedAt": "2026-12-30T01:01:02Z",
+      "author": "Nikolai Dokutovich"
+    },
+    {
+      "id": "reading:medium-sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-fcc82507e877",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "SQL Fan-Out Trap That Silently Inflates Multi-Fact Join Metrics",
+      "description": "The SQL fan-out trap silently inflates multi-fact join metrics; conformed grains, spine tables and grain guards eliminate the row multiplication.",
+      "content": "The SQL fan-out trap silently inflates multi-fact join metrics; conformed grains, spine tables and grain guards eliminate the row multiplication.\n\n[Read the article](https://medium.com/@Rohan_Dutt/sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-fcc82507e877)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@Rohan_Dutt/sql-fan-out-trap-that-silently-inflates-multi-fact-join-metrics-fcc82507e877",
+      "createdAt": "2026-12-30T01:11:01Z",
+      "updatedAt": "2026-12-30T01:11:01Z",
+      "author": "Rohan Dutt"
+    },
+    {
+      "id": "reading:medium-javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2ff51fa3ae56",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Java’s AOT Cache from Java 24 to Java 28: What Each Version Adds",
+      "description": "Java's AOT cache from Java 24 to Java 28: what each version adds so services stop redoing the same startup work.",
+      "content": "Java's AOT cache from Java 24 to Java 28: what each version adds so services stop redoing the same startup work.\n\n[Read the article](https://medium.com/heap-wire/javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2ff51fa3ae56)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/heap-wire/javas-aot-cache-from-java-24-to-java-28-what-each-version-adds-2ff51fa3ae56",
+      "createdAt": "2026-12-30T01:31:01Z",
+      "updatedAt": "2026-12-30T01:31:01Z",
+      "author": "Jitin Kayyala"
+    },
+    {
+      "id": "reading:medium-114-participants-and-1-207-submissions-in-six-days-the-backpropagation-free-challenge-to-train-an-efba83f3109f",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "114 Participants and 1,207 Submissions in Six Days: The Backpropagation-Free Challenge to Train an…",
+      "description": "114 participants and 1,207 submissions in six days for the Backpropagation-Free Challenge, an open Hugging Face challenge to train an LLM on CPU without backpropagation.",
+      "content": "114 participants and 1,207 submissions in six days for the Backpropagation-Free Challenge, an open Hugging Face challenge to train an LLM on CPU without backpropagation.\n\n[Read the article](https://arxivgpt.medium.com/114-participants-and-1-207-submissions-in-six-days-the-backpropagation-free-challenge-to-train-an-efba83f3109f)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Reading",
+      "url": "https://arxivgpt.medium.com/114-participants-and-1-207-submissions-in-six-days-the-backpropagation-free-challenge-to-train-an-efba83f3109f",
+      "createdAt": "2026-12-30T01:35:57Z",
+      "updatedAt": "2026-12-30T01:35:57Z",
+      "author": "ArXiv"
+    },
+    {
+      "id": "reading:medium-what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240988",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What LangChain’s raven-1 Misses, and How to Use It Anyway",
+      "description": "Tested on more than 1,000 agent logs, LangChain's raven-1 can't check a sum or catch a fake passport number — but ask it the right question and it works.",
+      "content": "Tested on more than 1,000 agent logs, LangChain's raven-1 can't check a sum or catch a fake passport number — but ask it the right question and it works.\n\n[Read the article](https://medium.com/@ekin_bozyel/what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240988)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@ekin_bozyel/what-langchains-raven-1-misses-and-how-to-use-it-anyway-3a3576240988",
+      "createdAt": "2026-12-30T01:31:50Z",
+      "updatedAt": "2026-12-30T01:31:50Z",
+      "author": "Ekin Bozyel"
+    },
+    {
+      "id": "reading:medium-running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-fix-f8498805bfef",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Running DOSBox on an iPhone With WebAssembly: 5 Problems I Had to Fix",
+      "description": "Running DOSBox on an iPhone with WebAssembly to play classic DOS games, and the five problems that had to be fixed.",
+      "content": "Running DOSBox on an iPhone with WebAssembly to play classic DOS games, and the five problems that had to be fixed.\n\n[Read the article](https://medium.com/@nikhilpatil_69250/running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-fix-f8498805bfef)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@nikhilpatil_69250/running-dosbox-on-an-iphone-with-webassembly-5-problems-i-had-to-fix-f8498805bfef",
+      "createdAt": "2026-12-29T18:49:32Z",
+      "updatedAt": "2026-12-29T18:49:32Z",
+      "author": "Nikhil Patil"
+    },
+    {
+      "id": "reading:wired-ifixit-workbench-is-a-repair-shop-on-your-phone",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "description": "iFixit's Workbench is a repair shop on your phone: a new way to track everything you might one day need to fix and keep it maintained.",
+      "content": "iFixit's Workbench is a repair shop on your phone: a new way to track everything you might one day need to fix and keep it maintained.\n\n[Read the article](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "createdAt": "2026-12-29T12:00:00Z",
+      "updatedAt": "2026-12-29T12:00:00Z",
+      "author": "Boone Ashworth"
+    },
+    {
+      "id": "reading:techbrew-and-the-award-goes-to",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "And the award goes to…",
+      "description": "Tech Brew's 2026 tech awards: Flock most controversial as over 100 cities dropped it, Meta's Muse Charm a comeback, Apple's MacBook Neo the coolest product, and Dyson's $499 CameraJet toothbrush the most 'who is this for?' gadget.",
+      "content": "Tech Brew's 2026 tech awards: Flock most controversial as over 100 cities dropped it, Meta's Muse Charm a comeback, Apple's MacBook Neo the coolest product, and Dyson's $499 CameraJet toothbrush the most 'who is this for?' gadget.\n\n[Read the article](https://www.techbrew.com/stories/and-the-award-goes-to)",
+      "topics": [
+        "AI",
+        "Technology",
+        "Wearables"
+      ],
+      "source": "Tech Brew",
+      "url": "https://www.techbrew.com/stories/and-the-award-goes-to",
+      "createdAt": "2026-12-29T19:01:11Z",
+      "updatedAt": "2026-12-29T19:01:11Z"
+    },
+    {
+      "id": "reading:techbrew-flock-mass-surveillance-lmao",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The High Crime of “LMAO”: How Cops Are Treating Flock's Mass Surveillance As a Joke",
+      "description": "The EFF combed through Flock's search logs and found police officers justifying mass-surveillance searches with terms such as 'idiot' and 'LMAO', Tech Brew reports; over 100 cities have dropped Flock amid privacy concerns.",
+      "content": "The EFF combed through Flock's search logs and found police officers justifying mass-surveillance searches with terms such as 'idiot' and 'LMAO', Tech Brew reports; over 100 cities have dropped Flock amid privacy concerns.\n\n[Read the article](https://www.eff.org/deeplinks/2026/09/high-crime-lmao-how-cops-are-treating-mass-surveillance-joke)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Tech Brew",
+      "url": "https://www.eff.org/deeplinks/2026/09/high-crime-lmao-how-cops-are-treating-mass-surveillance-joke",
+      "createdAt": "2026-12-29T19:01:11Z",
+      "updatedAt": "2026-12-29T19:01:11Z"
+    },
+    {
+      "id": "reading:techbrew-macbook-neo-alternatives",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "I just tested 4 awesome MacBook Neo alternatives — Dell XPS 13, Asus Zenbook 14 and more are set to give Apple a run for its money",
+      "description": "Apple's MacBook Neo, its most affordable MacBook, changed the budget-laptop market and rivals rushed out their own versions; Tom's Guide tested four Windows alternatives.",
+      "content": "Apple's MacBook Neo, its most affordable MacBook, changed the budget-laptop market and rivals rushed out their own versions; Tom's Guide tested four Windows alternatives.\n\n[Read the article](https://www.tomsguide.com/computing/laptops/forget-the-macbook-neo-these-4-windows-laptops-are-just-as-powerful)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "source": "Tech Brew",
+      "url": "https://www.tomsguide.com/computing/laptops/forget-the-macbook-neo-these-4-windows-laptops-are-just-as-powerful",
+      "createdAt": "2026-12-29T19:01:11Z",
+      "updatedAt": "2026-12-29T19:01:11Z"
+    },
+    {
+      "id": "reading:itbrew-return-of-the-saaspocalypse",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Return of the SaaSpocalypse",
+      "description": "The SaaSpocalypse — panic that AI tools like Claude Cowork would let organizations build software in-house and slash SaaS valuations — revived the build-vs.-buy debate for IT teams in 2026, IT Brew recaps.",
+      "content": "The SaaSpocalypse — panic that AI tools like Claude Cowork would let organizations build software in-house and slash SaaS valuations — revived the build-vs.-buy debate for IT teams in 2026, IT Brew recaps.\n\n[Read the article](https://www.itbrew.com/stories/return-of-the-saaspocalypse)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "IT Brew",
+      "url": "https://www.itbrew.com/stories/return-of-the-saaspocalypse",
+      "createdAt": "2026-12-29T15:00:20Z",
+      "updatedAt": "2026-12-29T15:00:20Z"
+    },
+    {
+      "id": "reading:itbrew-what-to-expect-when-buying-hardware-in-2027",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What to expect when buying hardware in 2027",
+      "description": "Hardware vendors prioritized high-bandwidth memory for AI data centers over common DRAM, driving scarcity and high storage and compute prices; IT Brew looks at what 2027 holds for IT buyers.",
+      "content": "Hardware vendors prioritized high-bandwidth memory for AI data centers over common DRAM, driving scarcity and high storage and compute prices; IT Brew looks at what 2027 holds for IT buyers.\n\n[Read the article](https://www.itbrew.com/stories/what-to-expect-when-buying-hardware-in-2027)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "IT Brew",
+      "url": "https://www.itbrew.com/stories/what-to-expect-when-buying-hardware-in-2027",
+      "createdAt": "2026-12-29T15:00:20Z",
+      "updatedAt": "2026-12-29T15:00:20Z"
+    },
+    {
+      "id": "reading:itbrew-microsoft-patches-1300-flaws",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "description": "Microsoft attempted to fix more than 1,300 security vulnerabilities in its Dec. 8 Patch Tuesday, its second-largest ever, Krebs on Security reports via IT Brew.",
+      "content": "Microsoft attempted to fix more than 1,300 security vulnerabilities in its Dec. 8 Patch Tuesday, its second-largest ever, Krebs on Security reports via IT Brew.\n\n[Read the article](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "IT Brew",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "createdAt": "2026-12-29T15:00:20Z",
+      "updatedAt": "2026-12-29T15:00:20Z"
+    },
+    {
+      "id": "reading:abakcus-mit-press-essential-knowledge-series",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "MIT Press Essential Knowledge Series: The Complete List of 111 Books",
+      "description": "All 111 pocket-sized books in print from the MIT Press Essential Knowledge series, sorted into nine subject shelves with a note on what each one covers, from algorithms and machine learning to quantum entanglement.",
+      "content": "All 111 pocket-sized books in print from the MIT Press Essential Knowledge series, sorted into nine subject shelves with a note on what each one covers, from algorithms and machine learning to quantum entanglement.\n\n[Read the article](https://abakcus.com/book-lists/mit-press-essential-knowledge-series)",
+      "topics": [
+        "Science"
+      ],
+      "source": "Reading",
+      "url": "https://abakcus.com/book-lists/mit-press-essential-knowledge-series",
+      "createdAt": "2026-12-29T08:00:00Z",
+      "updatedAt": "2026-12-29T08:00:00Z"
     }
   ]
 }
