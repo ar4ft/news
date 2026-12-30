@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.033
+He built a
+
+00:00:00.845 --> 00:00:02.201
+simulator that became
+
+00:00:02.013 --> 00:00:02.838
+the machine
+
+00:00:03.366 --> 00:00:04.769
+Bureau Brut commissioned
+
+00:00:04.604 --> 00:00:05.594
+a physical type
+
+00:00:05.406 --> 00:00:06.255
+tester for a
+
+00:00:06.066 --> 00:00:07.422
+week-long exhibition
+
+00:00:07.281 --> 00:00:08.873
+celebrating ten years
+
+00:00:09.012 --> 00:00:10.238
+Around five hundred
+
+00:00:10.050 --> 00:00:10.945
+people used it
+
+00:00:11.111 --> 00:00:12.278
+printing nearly two
+
+00:00:12.090 --> 00:00:13.811
+thousand souvenir stickers
+
+00:00:14.350 --> 00:00:15.505
+Four modules each
+
+00:00:15.317 --> 00:00:16.071
+ran on an
+
+00:00:15.918 --> 00:00:17.687
+ESP32 already in
+
+00:00:17.499 --> 00:00:18.076
+stock
+
+00:00:18.300 --> 00:00:19.644
+reusing parts instead
+
+00:00:19.456 --> 00:00:20.340
+of buying new
+
+00:00:20.479 --> 00:00:21.658
+Its software uses
+
+00:00:21.470 --> 00:00:22.424
+a pure core
+
+00:00:22.236 --> 00:00:23.439
+dynamically wired to
+
+00:00:23.250 --> 00:00:24.005
+the world
+
+00:00:24.542 --> 00:00:25.284
+You can try
+
+00:00:25.096 --> 00:00:25.544
+it in a
+
+00:00:25.356 --> 00:00:26.794
+browser via Popcorn
+
+00:00:26.912 --> 00:00:28.020
+Software Mansion's
+
+00:00:27.844 --> 00:00:29.553
+Erlang runtime compiled
+
+00:00:29.365 --> 00:00:30.379
+to WebAssembly
+
+00:00:30.518 --> 00:00:31.732
+It loads nineteen
+
+00:00:31.544 --> 00:00:33.395
+megabytes six compressed
+
+00:00:33.918 --> 00:00:34.932
+Full story on
+
+00:00:34.743 --> 00:00:35.639
+the dashboard

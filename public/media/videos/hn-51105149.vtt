@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.894
+Software's next wave
+
+00:00:01.977 --> 00:00:03.545
+removing layers not
+
+00:00:03.357 --> 00:00:04.111
+adding them
+
+00:00:04.638 --> 00:00:05.616
+For decades
+
+00:00:05.711 --> 00:00:07.114
+bigger software systems
+
+00:00:06.926 --> 00:00:07.998
+meant layer upon
+
+00:00:07.810 --> 00:00:09.060
+layer of abstraction
+
+00:00:09.202 --> 00:00:10.404
+because any problem
+
+00:00:10.216 --> 00:00:11.359
+can supposedly be
+
+00:00:11.171 --> 00:00:12.409
+solved with another
+
+00:00:12.221 --> 00:00:13.494
+level of indirection
+
+00:00:14.014 --> 00:00:15.370
+But abstractions hide
+
+00:00:15.181 --> 00:00:16.561
+information and are
+
+00:00:16.372 --> 00:00:18.011
+rarely perfectly tailored
+
+00:00:17.823 --> 00:00:18.955
+to precise needs
+
+00:00:19.038 --> 00:00:19.804
+so they never
+
+00:00:19.615 --> 00:00:20.511
+come for free
+
+00:00:20.618 --> 00:00:21.702
+however convenient
+
+00:00:21.514 --> 00:00:22.209
+they look
+
+00:00:22.742 --> 00:00:24.275
+Sergey Tselovalnikov
+
+00:00:24.086 --> 00:00:25.124
+argues the next
+
+00:00:24.935 --> 00:00:26.244
+wave reverses course
+
+00:00:26.292 --> 00:00:27.753
+and expects established
+
+00:00:27.565 --> 00:00:29.770
+projects in 2027 to
+
+00:00:29.641 --> 00:00:31.079
+reconsider accumulated
+
+00:00:30.891 --> 00:00:31.539
+layers
+
+00:00:31.645 --> 00:00:32.824
+accelerated by the
+
+00:00:32.636 --> 00:00:33.720
+rising cost of
+
+00:00:33.532 --> 00:00:34.263
+compute
+
+00:00:34.782 --> 00:00:35.796
+Full story on
+
+00:00:35.607 --> 00:00:36.503
+the dashboard

@@ -2,6 +2,286 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51098506",
+      "feedId": "hn:51098506",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@2095b7e39870c0fb0f889941c6f94eef26d67fa1/hn-51098506.mp4",
+      "poster": "media/videos/hn-51098506.jpg",
+      "captions": "media/videos/hn-51098506.vtt",
+      "duration": 38.2,
+      "transcript": "A six-pound radar sees through a closed door This tiny Zigbee sensor costs six pounds thirty-five, around three fifty bundled. It combines millimeter-wave presence with illuminance, temperature and humidity, on two AAA batteries. It needed a custom Home Assistant quirk, but then impressed. At medium sensitivity, one metre from a closed wooden door, it detected people walking past. Lying flat, it even sensed movement in the room above. Temperature ran low; humidity read fifty-five percent versus a reference forty-two point two seven. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:49:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51099258",
+      "feedId": "hn:51099258",
+      "title": "EWM – Emacs Wayland Manager",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@165d135912112738f3b419dae1af515240ba10d3/hn-51099258.mp4",
+      "poster": "media/videos/hn-51099258.jpg",
+      "captions": "media/videos/hn-51099258.vtt",
+      "duration": 43.53,
+      "transcript": "Graphical apps just became normal Emacs buffers EWM, the Emacs Wayland Manager, is a fast Linux desktop environment written in Rust and based on Smithay. It runs as a dynamic module inside your Emacs session. Wayland applications appear as regular Emacs buffers, managed with the same commands, keybindings and workflows as the rest of your configuration. The goal is a distraction-free environment optimized for keyboard input. It already supports multi-monitor setups with hotplug and fractional scaling, screen lock, clipboard and drag-and-drop. Screen sharing works through the desktop portal and PipeWire. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:48:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51100388",
+      "feedId": "hn:51100388",
+      "title": "Building a joyful and extensive font-testing machine",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@5dbfaadc68db03416c842647a47a62ff0f9a14bc/hn-51100388.mp4",
+      "poster": "media/videos/hn-51100388.jpg",
+      "captions": "media/videos/hn-51100388.vtt",
+      "duration": 36.67,
+      "transcript": "He built a simulator that became the machine Bureau Brut commissioned a physical type tester for a week-long exhibition celebrating ten years. Around five hundred people used it, printing nearly two thousand souvenir stickers. Four modules each ran on an ESP32 already in stock, reusing parts instead of buying new. Its software uses a pure core dynamically wired to the world. You can try it in a browser via Popcorn, Software Mansion's Erlang runtime compiled to WebAssembly. It loads nineteen megabytes, six compressed. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:48:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-mit-press-essential-knowledge-series",
+      "feedId": "reading:abakcus-mit-press-essential-knowledge-series",
+      "title": "MIT Press Essential Knowledge Series: The Complete List of 111 Books",
+      "source": "Reading",
+      "topics": [
+        "Science"
+      ],
+      "url": "https://abakcus.com/book-lists/mit-press-essential-knowledge-series",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@289d6990097257da076ce640f03f18d4e77795b4/reading-abakcus-mit-press-essential-knowledge-series.mp4",
+      "poster": "media/videos/reading-abakcus-mit-press-essential-knowledge-series.jpg",
+      "captions": "media/videos/reading-abakcus-mit-press-essential-knowledge-series.vtt",
+      "duration": 36.69,
+      "transcript": "111 pocket books, one Essential Knowledge shelf MIT Press started Essential Knowledge in 2011 with two small business books; fifteen years later it is a pocket library of 111 titles. Each volume is five inches by seven, written by someone who works in the field, covering algorithms, galaxies, memory, auctions, nihilism, and plastic. Abakcus sorts them into nine subject shelves, from machine learning to quantum entanglement, with a note on what each book covers. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:47:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51102137",
+      "feedId": "hn:51102137",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://github.com/colombo-77/trapman",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@0af369bf11c42633082382e4f88857c777ca3d3c/hn-51102137.mp4",
+      "poster": "media/videos/hn-51102137.jpg",
+      "captions": "media/videos/hn-51102137.vtt",
+      "duration": 38.3,
+      "transcript": "An endless honeypot maze that wastes AI attackers' tokens. Trapman is a deterministic, low-interaction honeynet for AI attack agents like ARTEX, playing the network of an invented freight company with no real system behind it. Every service leaks a little: an address, a low-privilege token, a handover note. Each leak works and opens one more service, without end. Its inventory lists forty-eight thousand three hundred eighty-four hosts at twenty-four sites, and every one answers, yet it needs only Node twenty or newer, with no dependencies. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:47:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51102377",
+      "feedId": "hn:51102377",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://github.com/constantterm/gln",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f713f69c86929b4e8e5e370a5d228a3303a68425/hn-51102377.mp4",
+      "poster": "media/videos/hn-51102377.jpg",
+      "captions": "media/videos/hn-51102377.vtt",
+      "duration": 37.27,
+      "transcript": "Anonymous repo tackles Langlands and Grand Riemann An anonymous GitHub project collects work on Langlands reciprocity for G L n over number fields, and the Grand Riemann Hypothesis. Its challenge file also covers Ramanujan, Selberg, Maass forms, automorphy for motives, and Fontaine-Mazur for abelian varieties. Alongside the heavy theory, the author promises eclectic fun too: cusp forms as covers, and playing with anabelian reciprocity, for anyone who enjoys exploring deep mathematics. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:46:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-ifixit-workbench-is-a-repair-shop-on-your-phone",
+      "feedId": "reading:wired-ifixit-workbench-is-a-repair-shop-on-your-phone",
+      "title": "iFixit’s Workbench Is a Repair Shop on Your Phone",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@68f1d5d052777774d82d920c284969b4b1395a20/reading-wired-ifixit-workbench-is-a-repair-shop-on-your-phone.mp4",
+      "poster": "media/videos/reading-wired-ifixit-workbench-is-a-repair-shop-on-your-phone.jpg",
+      "captions": "media/videos/reading-wired-ifixit-workbench-is-a-repair-shop-on-your-phone.vtt",
+      "duration": 34.99,
+      "transcript": "Your repair shop now lives on your phone iFixit announced Workbench in early December, a free service in its app and on its website for tracking everything you might one day need to fix. Add a phone, a game console, or even a 1986 Volvo wagon, by search or by photo, and it stores manuals, photos, and maintenance tips. Describe a fault in plain language to its chatbot, follow detailed repair manuals, then find the tools or parts you need, often from iFixit itself. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:45:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51103200",
+      "feedId": "hn:51103200",
+      "title": "Building a Statically Typed Shell",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@ac7855f6ccab0af803c24ff0cafc29f56cec0357/hn-51103200.mp4",
+      "poster": "media/videos/hn-51103200.jpg",
+      "captions": "media/videos/hn-51103200.vtt",
+      "duration": 37.19,
+      "transcript": "Shell commands, but statically typed and checked live. The author writes almost all applications in statically typed languages like Gleam, then builds and deploys them with untyped shell commands that are rarely tested and frequently destructive. So they are building a statically typed, structurally edited shell for the EYG language, which they say is well suited to the job. It offers syntax highlighting, type checking on every key press, autocomplete, jump to the next todo, and a view of command history and effects performed. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:45:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51104011",
+      "feedId": "hn:51104011",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@7461131d3a6854229583cc5954441582e6007153/hn-51104011.mp4",
+      "poster": "media/videos/hn-51104011.jpg",
+      "captions": "media/videos/hn-51104011.vtt",
+      "duration": 35.56,
+      "transcript": "Attacker stole code from two Gemini models Google says that on December twenty-fourth and twenty-fifth, an intruder broke into a standalone cloud testing environment hosting Gemini models. Exploiting a vulnerability involving an employee credential, they obtained copies of code from Gemini Four Hydrogen and Gemini Four Carbon, two widely available models. Google blocked the access, found no model tampering or customer, user, or training data access, and is working with law enforcement to identify the attacker. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:44:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-itbrew-microsoft-patches-1300-flaws",
+      "feedId": "reading:itbrew-microsoft-patches-1300-flaws",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "source": "IT Brew",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@fdc22dba32a18dee9f8bbda7febd32b6a735b8eb/reading-itbrew-microsoft-patches-1300-flaws.mp4",
+      "poster": "media/videos/reading-itbrew-microsoft-patches-1300-flaws.jpg",
+      "captions": "media/videos/reading-itbrew-microsoft-patches-1300-flaws.vtt",
+      "duration": 36.43,
+      "transcript": "Microsoft patched over 1,300 flaws at once Microsoft's closing Patch Tuesday for 2026 addressed at least 1,326 vulnerabilities, its second-largest ever, including 105 rated critical. Attackers are exploiting an unpatched Outlook Web Access bug: view a malicious email, and they can read or send mail as you. A temporary mitigation is back, with no date for a permanent fix, and Exchange Server 2016 and 2019 will get no fix at all. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:44:05Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-itbrew-what-to-expect-when-buying-hardware-in-2027",
+      "feedId": "reading:itbrew-what-to-expect-when-buying-hardware-in-2027",
+      "title": "What to expect when buying hardware in 2027",
+      "source": "IT Brew",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.itbrew.com/stories/what-to-expect-when-buying-hardware-in-2027",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f68993a7f31da4dfdec45573ca85beb05c18a6f2/reading-itbrew-what-to-expect-when-buying-hardware-in-2027.mp4",
+      "poster": "media/videos/reading-itbrew-what-to-expect-when-buying-hardware-in-2027.jpg",
+      "captions": "media/videos/reading-itbrew-what-to-expect-when-buying-hardware-in-2027.vtt",
+      "duration": 37.51,
+      "transcript": "AI memory demand is squeezing hardware buyers Vendors prioritized high-bandwidth memory for AI data centers over common DRAM, creating scarcity and high storage and compute prices through 2026. TrendForce predicted DRAM prices would rise 10 to 15 percent between the third and fourth quarters of 2026, alongside enterprise solid-state drives. Western Digital had basically sold out of hard drives for 2026, so IT leaders are told to reuse, consolidate, and question every purchase. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:43:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-itbrew-return-of-the-saaspocalypse",
+      "feedId": "reading:itbrew-return-of-the-saaspocalypse",
+      "title": "Return of the SaaSpocalypse",
+      "source": "IT Brew",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://www.itbrew.com/stories/return-of-the-saaspocalypse",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@90f470361a96597d329428f9fcd18fe8c0acc0b5/reading-itbrew-return-of-the-saaspocalypse.mp4",
+      "poster": "media/videos/reading-itbrew-return-of-the-saaspocalypse.jpg",
+      "captions": "media/videos/reading-itbrew-return-of-the-saaspocalypse.vtt",
+      "duration": 36.5,
+      "transcript": "The SaaSpocalypse revived build versus buy Panic seized software vendors after AI tools including Claude Cowork promised organizations could automate workflows, generate code, and build apps from natural-language prompts. In theory that reduces the need for traditional SaaS applications, sending many vendor valuations plunging and reviving the build-versus-buy debate for IT teams. For 2027, experts split: maintenance burdens and ending token subsidies may swing the pendulum back toward buying, or toward a blended approach. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:42:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51104864",
+      "feedId": "hn:51104864",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://john-leitch.github.io/win31.html",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@46bddf88a8a0627322e811ea6c17e8c5aa334795/hn-51104864.mp4",
+      "poster": "media/videos/hn-51104864.jpg",
+      "captions": "media/videos/hn-51104864.vtt",
+      "duration": 30.74,
+      "transcript": "Windows 3.1 in your browser, no emulator. This Show HN project ports Windows 3.1 to WebAssembly, bringing the classic system to the browser in a form worth pausing on. The striking part is what is missing: it runs with no emulator and no virtual machine underneath, just the port itself. That makes it a neat demonstration of how far WebAssembly can carry old software, and an easy one to open and try for yourself. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:42:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51105149",
+      "feedId": "hn:51105149",
+      "title": "The next wave of software innovation will come from removing layers",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@78651336cc1aad3c2e8b91ab91f449eb194459bc/hn-51105149.mp4",
+      "poster": "media/videos/hn-51105149.jpg",
+      "captions": "media/videos/hn-51105149.vtt",
+      "duration": 37.53,
+      "transcript": "Software's next wave: removing layers, not adding them. For decades, bigger software systems meant layer upon layer of abstraction, because any problem can supposedly be solved with another level of indirection. But abstractions hide information and are rarely perfectly tailored to precise needs, so they never come for free, however convenient they look. Sergey Tselovalnikov argues the next wave reverses course, and expects established projects in 2027 to reconsider accumulated layers, accelerated by the rising cost of compute. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:41:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51105330",
+      "feedId": "hn:51105330",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/simeronAI/marlin",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@5495425b94d371f9586ec8d87ffffd0d0a125f9f/hn-51105330.mp4",
+      "poster": "media/videos/hn-51105330.jpg",
+      "captions": "media/videos/hn-51105330.vtt",
+      "duration": 36.11,
+      "transcript": "A two-point-six gigabyte model beats a twenty-four-billion rival Marlin Four B is a two-point-six gigabyte open-weight model that its makers say leads every model under four gigabytes. It scored sixty-six percent on a six-exam average at nearly one hundred fifteen tokens per second on an Apple M Four Max, with a two-hundred-fifty-six-thousand-token context. That beats Mistral's twenty-four-billion-parameter Devstral Small Two at sixty-five-point-one percent, plus smaller Mistral models and a fourteen-billion-parameter Phi model. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:41:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51106023",
+      "feedId": "hn:51106023",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@06a5ef1e0bac186a918d0a3fe5daa559281b9039/hn-51106023.mp4",
+      "poster": "media/videos/hn-51106023.jpg",
+      "captions": "media/videos/hn-51106023.vtt",
+      "duration": 37.34,
+      "transcript": "What if language models were small and needy? This Chaos Communication Congress talk argues language is decentralised and personal, reflecting our culture, knowledge, and beliefs, and even our limits. Corporate large language models instead aggregate our collective data into one monolithic simulacrum of human verbal behaviour, mediating how chatbots relate to us. The speaker presents a framework for training tiny chatbots entirely from scratch, with self-made data: faulty, incomplete, and personal, just like humans. Full story on the dashboard.",
+      "createdAt": "2026-12-30T21:40:43Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51106419",
       "feedId": "hn:51106419",
       "title": "Europe's Electricity, Live",

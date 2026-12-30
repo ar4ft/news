@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.717
+A six-pound radar
+
+00:00:01.529 --> 00:00:02.319
+sees through a
+
+00:00:02.131 --> 00:00:03.121
+closed door
+
+00:00:03.654 --> 00:00:04.762
+This tiny Zigbee
+
+00:00:04.574 --> 00:00:05.882
+sensor costs six
+
+00:00:05.694 --> 00:00:06.932
+pounds thirty-five
+
+00:00:06.956 --> 00:00:08.146
+around three fifty
+
+00:00:07.958 --> 00:00:08.630
+bundled
+
+00:00:08.769 --> 00:00:10.478
+It combines millimeter-wave
+
+00:00:10.290 --> 00:00:11.764
+presence with illuminance
+
+00:00:11.835 --> 00:00:13.356
+temperature and humidity
+
+00:00:13.498 --> 00:00:14.582
+on two AAA
+
+00:00:14.394 --> 00:00:15.195
+batteries
+
+00:00:15.718 --> 00:00:16.449
+It needed a
+
+00:00:16.260 --> 00:00:17.498
+custom Home Assistant
+
+00:00:17.310 --> 00:00:17.935
+quirk
+
+00:00:17.994 --> 00:00:19.196
+but then impressed
+
+00:00:19.335 --> 00:00:20.903
+At medium sensitivity
+
+00:00:21.093 --> 00:00:21.988
+one metre from
+
+00:00:21.800 --> 00:00:22.778
+a closed wooden
+
+00:00:22.590 --> 00:00:23.144
+door
+
+00:00:23.345 --> 00:00:24.418
+it detected people
+
+00:00:24.229 --> 00:00:25.290
+walking past
+
+00:00:25.814 --> 00:00:26.981
+Lying flat it
+
+00:00:26.875 --> 00:00:27.983
+even sensed movement
+
+00:00:27.795 --> 00:00:28.431
+in the room
+
+00:00:28.243 --> 00:00:28.915
+above
+
+00:00:29.054 --> 00:00:30.245
+Temperature ran low
+
+00:00:30.422 --> 00:00:31.966
+humidity read fifty-five
+
+00:00:31.778 --> 00:00:32.804
+percent versus a
+
+00:00:32.615 --> 00:00:33.936
+reference forty-two
+
+00:00:33.748 --> 00:00:34.926
+point two seven
+
+00:00:35.454 --> 00:00:36.468
+Full story on
+
+00:00:36.279 --> 00:00:37.175
+the dashboard

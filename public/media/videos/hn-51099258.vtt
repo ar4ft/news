@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.717
+Graphical apps just
+
+00:00:01.529 --> 00:00:02.956
+became normal Emacs
+
+00:00:02.767 --> 00:00:03.498
+buffers
+
+00:00:04.038 --> 00:00:05.111
+EWM
+
+00:00:05.170 --> 00:00:06.384
+the Emacs Wayland
+
+00:00:06.196 --> 00:00:06.880
+Manager
+
+00:00:06.963 --> 00:00:07.882
+is a fast
+
+00:00:07.694 --> 00:00:09.368
+Linux desktop environment
+
+00:00:09.180 --> 00:00:10.323
+written in Rust
+
+00:00:10.229 --> 00:00:11.207
+and based on
+
+00:00:11.019 --> 00:00:11.738
+Smithay
+
+00:00:11.877 --> 00:00:12.667
+It runs as
+
+00:00:12.479 --> 00:00:13.787
+a dynamic module
+
+00:00:13.599 --> 00:00:14.766
+inside your Emacs
+
+00:00:14.578 --> 00:00:15.226
+session
+
+00:00:15.766 --> 00:00:17.145
+Wayland applications
+
+00:00:16.957 --> 00:00:18.395
+appear as regular
+
+00:00:18.207 --> 00:00:19.280
+Emacs buffers
+
+00:00:19.398 --> 00:00:20.317
+managed with the
+
+00:00:20.129 --> 00:00:21.343
+same commands
+
+00:00:21.403 --> 00:00:23.254
+keybindings and workflows
+
+00:00:23.089 --> 00:00:23.949
+as the rest
+
+00:00:23.761 --> 00:00:25.011
+of your configuration
+
+00:00:25.150 --> 00:00:25.975
+The goal is
+
+00:00:25.787 --> 00:00:26.800
+a distraction-free
+
+00:00:26.612 --> 00:00:27.991
+environment optimized
+
+00:00:27.803 --> 00:00:28.994
+for keyboard input
+
+00:00:29.534 --> 00:00:30.725
+It already supports
+
+00:00:30.536 --> 00:00:31.916
+multi-monitor setups
+
+00:00:31.727 --> 00:00:33.000
+with hotplug and
+
+00:00:32.812 --> 00:00:34.050
+fractional scaling
+
+00:00:34.157 --> 00:00:35.052
+screen lock
+
+00:00:35.100 --> 00:00:36.809
+clipboard and drag-and-drop
+
+00:00:36.949 --> 00:00:38.222
+Screen sharing works
+
+00:00:38.034 --> 00:00:39.071
+through the desktop
+
+00:00:38.883 --> 00:00:40.250
+portal and PipeWire
+
+00:00:40.782 --> 00:00:41.796
+Full story on
+
+00:00:41.607 --> 00:00:42.503
+the dashboard

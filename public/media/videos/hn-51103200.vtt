@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.458
+Shell commands
+
+00:00:01.494 --> 00:00:02.873
+but statically typed
+
+00:00:02.697 --> 00:00:03.805
+and checked live
+
+00:00:04.326 --> 00:00:05.328
+The author writes
+
+00:00:05.163 --> 00:00:06.743
+almost all applications
+
+00:00:06.555 --> 00:00:07.887
+in statically typed
+
+00:00:07.699 --> 00:00:09.078
+languages like Gleam
+
+00:00:09.279 --> 00:00:10.292
+then builds and
+
+00:00:10.269 --> 00:00:11.330
+deploys them with
+
+00:00:11.260 --> 00:00:12.698
+untyped shell commands
+
+00:00:12.510 --> 00:00:13.382
+that are rarely
+
+00:00:13.194 --> 00:00:14.821
+tested and frequently
+
+00:00:14.633 --> 00:00:15.481
+destructive
+
+00:00:16.006 --> 00:00:16.654
+So they are
+
+00:00:16.466 --> 00:00:17.680
+building a statically
+
+00:00:17.492 --> 00:00:18.093
+typed
+
+00:00:18.223 --> 00:00:19.378
+structurally edited
+
+00:00:19.190 --> 00:00:19.980
+shell for the
+
+00:00:19.827 --> 00:00:21.064
+EYG language
+
+00:00:21.089 --> 00:00:22.031
+which they say
+
+00:00:21.843 --> 00:00:22.892
+is well suited
+
+00:00:22.704 --> 00:00:23.506
+to the job
+
+00:00:24.038 --> 00:00:25.323
+It offers syntax
+
+00:00:25.135 --> 00:00:25.901
+highlighting
+
+00:00:25.948 --> 00:00:26.950
+type checking on
+
+00:00:26.833 --> 00:00:27.905
+every key press
+
+00:00:28.095 --> 00:00:29.002
+autocomplete
+
+00:00:29.191 --> 00:00:29.828
+jump to the
+
+00:00:29.639 --> 00:00:30.488
+next todo
+
+00:00:30.583 --> 00:00:31.302
+and a view
+
+00:00:31.113 --> 00:00:32.540
+of command history
+
+00:00:32.352 --> 00:00:33.908
+and effects performed
+
+00:00:34.446 --> 00:00:35.460
+Full story on
+
+00:00:35.271 --> 00:00:36.167
+the dashboard
