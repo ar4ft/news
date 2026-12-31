@@ -42,8 +42,8 @@ export function attachClip(
     timer = window.setTimeout(recover, usingBackup ? 8000 : 5000);
   }
 
-  async function recover() {
-    position = video.currentTime || position;
+  async function recover(resumeAt = video.currentTime) {
+    position = resumeAt || position;
     release();
     if (usingBackup) {
       show("failed");
@@ -150,10 +150,27 @@ export function attachClip(
       { signal },
     );
     let last = 0;
+    // Both a normal loop and a user scrub dispatch seeking. A failed stream
+    // can instead jump back to zero with no seek or error event in WebKit.
+    video.addEventListener(
+      "seeking",
+      () => {
+        last = 0;
+      },
+      { signal },
+    );
     video.addEventListener(
       "timeupdate",
       () => {
         if (video.paused || video.seeking || video.currentTime === last) return;
+        if (
+          !usingBackup &&
+          video.currentTime + 1 < last &&
+          last < video.duration - 1
+        ) {
+          void recover(last);
+          return;
+        }
         last = video.currentTime;
         if (state !== "playing") show("playing");
         watch();
