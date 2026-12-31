@@ -165,8 +165,18 @@ async function init(root: HTMLElement) {
         muted
       )
         return;
-      muted = video.muted = true;
-      paintSound();
+      // Autoplay-with-sound was rejected for this clip (common on the
+      // second clip after unmuting the first). Start muted just to get
+      // playback going, then restore the user's sound choice — do not
+      // flip the global muted state, or every next clip stays silent.
+      video.muted = true;
+      video.addEventListener(
+        "playing",
+        () => {
+          if (video === current && !muted) video.muted = false;
+        },
+        { once: true },
+      );
       video.play().catch(() => {});
     }
   }
@@ -216,13 +226,13 @@ async function init(root: HTMLElement) {
     const v = videos[index];
     if (!v || players.has(index)) return;
     const video = el("video");
-    video.muted = true;
+    video.muted = muted;
     video.loop = true;
     video.playsInline = true;
     // Safari still wants the attributes, not just the IDL properties.
     video.setAttribute("playsinline", "");
     video.setAttribute("webkit-playsinline", "");
-    video.setAttribute("muted", "");
+    if (muted) video.setAttribute("muted", "");
     // Neighbors sit in inert slots; loading media there errors on Safari and
     // the error sticks when the slot becomes current. Only the current
     // clip preloads.
