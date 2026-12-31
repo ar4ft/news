@@ -31,7 +31,7 @@ const assert = require("node:assert/strict");
   await page.locator("[data-theme-mode=light]").click();
   assert.equal(await page.locator("html").getAttribute("data-theme"), "light");
   await page.locator("#app-close").click();
-  await page.goto(root + "ideas/");
+  await page.goto(root);
   assert.equal(await page.locator("html").getAttribute("data-theme"), "light");
   await page.locator("#reader-controls-open").click();
   await page.locator("#reader-app").click();
@@ -60,15 +60,6 @@ const assert = require("node:assert/strict");
     true,
   );
   await page.getByRole("button", { name: "Close feeds and backup" }).click();
-  await page.goto(root + "planning/calendar/");
-  assert.equal(
-    await page.locator(".tabs .active").evaluate((n) => {
-      const r = n.getBoundingClientRect(),
-        parent = n.parentElement.getBoundingClientRect();
-      return r.left >= parent.left - 1 && r.right <= parent.right + 1;
-    }),
-    true,
-  );
   await page.goto(root + "news/");
   await page.locator("#news-swipe-dialog").waitFor();
   await page.locator(".news-reel").first().locator(".reel-track").click();

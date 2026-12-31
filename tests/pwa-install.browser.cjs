@@ -28,6 +28,7 @@ const assert = require('node:assert/strict');
     const page = await context.newPage();
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(root);
+    await page.locator('#reader-controls-open').click();
     await page.getByRole('button', { name: 'App', exact: true }).click();
     if (test.expected) {
       assert.match(await page.locator('#app-help').innerText(), test.expected, test.name);

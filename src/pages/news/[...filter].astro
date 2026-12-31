@@ -1,0 +1,11 @@
+---
+import News from '../../components/News.astro';
+import { sections, slug } from '../../lib/model.mjs';
+export function getStaticPaths() {
+  return sections.news.filters.map(filter => ({
+    params: { filter: filter === 'All' ? undefined : slug(filter) },
+    props: { filter }
+  }));
+}
+---
+<News filter={Astro.props.filter} />

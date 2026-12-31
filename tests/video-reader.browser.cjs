@@ -14,9 +14,7 @@ const fs = require("node:fs");
         }
       : {}),
   });
-  const root =
-    process.env.DASHBOARD_TEST_URL ||
-    "http://localhost:4322/news/";
+  const root = process.env.DASHBOARD_TEST_URL || "http://localhost:4322/news/";
   const videos = {
     version: 1,
     videos: [
@@ -47,7 +45,7 @@ const fs = require("node:fs");
       },
       {
         id: "video:reader-three",
-        feedId: "ideas:reader-three",
+        feedId: "news:reader-three",
         title: "Third reader video",
         source: "Reading",
         topics: ["Math"],
@@ -61,6 +59,7 @@ const fs = require("node:fs");
     viewport: { width: 1440, height: 1000 },
     serviceWorkers: "block",
     reducedMotion: "reduce",
+    hasTouch: true,
   });
   await context.route(root + "videos.json", (route) =>
     route.fulfill({ json: videos }),
@@ -70,20 +69,13 @@ const fs = require("node:fs");
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   await page.goto(root + "videos/");
-  await page.locator(".video-card").first().waitFor();
-  assert.equal(await page.locator(".video-card").count(), 3);
-  assert.equal(await page.locator("#video-news-fullscreen").isVisible(), true);
-  assert.equal(await page.locator("#news-swipe-dialog").isHidden(), true);
-  assert.ok(
-    (await page.locator("#video-news-fullscreen").boundingBox()).height >= 44,
-    "Full screen control meets the 44px touch target",
-  );
-
-  await page.locator("#video-news-fullscreen").click();
+  // Default entry goes straight to the swipe player.
   await page.locator("#news-swipe-dialog").waitFor();
   assert.equal(await page.locator("#news-swipe-dialog").isVisible(), true);
   assert.equal(
-    await page.evaluate(() => document.body.classList.contains("news-swipe-open")),
+    await page.evaluate(() =>
+      document.body.classList.contains("news-swipe-open"),
+    ),
     true,
   );
   assert.equal(
@@ -91,40 +83,32 @@ const fs = require("node:fs");
     "1 / 3",
   );
   const first = page.locator(".news-reel").first();
-  assert.match(
-    await first.locator(".reel-date").innerText(),
-    /1 \/ 3/,
-    "The counter sits in the bottom meta, next to the source and date",
-  );
   assert.equal(await first.locator("video").count(), 1);
-  assert.equal(await first.locator(".video-reel-link").count(), 0);
-  assert.equal(await first.locator(".reel-topics").count(), 0);
-  assert.equal(await first.locator(".reel-shade").count(), 0);
-  assert.equal(await first.locator(".reel-source-clipping").count(), 0);
   assert.equal(
-    await first.locator("a.reel-source").first().getAttribute("href"),
+    await page.locator("a.reel-source").getAttribute("href"),
     "https://example.com/one",
   );
   assert.equal(
-    await first.locator("a.reel-dash").getAttribute("href"),
+    await page.locator("a.reel-dash").getAttribute("href"),
     new URL(root).pathname + "news/?item=hn%3Areader-one",
   );
-  assert.ok(await first.locator(".reel-keep").isVisible());
+  assert.ok(await page.locator(".reel-keep").isVisible());
+  assert.ok(await page.locator(".reels-navigation").isVisible());
   assert.equal(
-    await page.locator("#news-swipe-dialog > .reels-navigation").isVisible(),
-    true,
+    await first.locator("video").evaluate((v) => getComputedStyle(v).objectFit),
+    "contain",
   );
-  const titleSize = await first.locator(".reel-title").evaluate((n) =>
-    parseFloat(getComputedStyle(n).fontSize),
+  assert.equal(await page.locator("#news-swipe-scroller video").count(), 2);
+  assert.ok(
+    await first.locator("video").evaluate((v) => v.paused),
+    "Reduced motion prevents autoplay",
   );
-  assert.ok(titleSize >= 13 && titleSize <= 16, `Title should be ~14–15px, got ${titleSize}`);
-  const videoFit = await first.locator("video").evaluate((n) => getComputedStyle(n).objectFit);
-  assert.equal(videoFit, "contain");
-  const preloads = await page.evaluate(() =>
-    [...document.querySelectorAll("#news-swipe-scroller video")].map((v) => v.preload),
-  );
-  assert.equal(preloads[0] === "metadata" || preloads[0] === "auto", true);
-  if (preloads.length > 2) assert.equal(preloads[2], "none");
+  await page.locator("#video-play").click();
+  await page.waitForFunction(() => !document.querySelector("video").paused);
+  await page.locator("#video-news-sound").click();
+  assert.ok(await first.locator("video").evaluate((v) => !v.muted));
+  await page.locator("#video-play").click();
+  assert.ok(await first.locator("video").evaluate((v) => v.paused));
 
   // The burned-in kinetic captions already show the narration, so the plain
   // subtitle track stays hidden until the viewer asks for it with the CC
@@ -133,7 +117,7 @@ const fs = require("node:fs");
     const v = document.querySelector("#news-swipe-scroller video");
     return v && v.textTracks[0] && v.textTracks[0].mode === "hidden";
   });
-  const ccButton = first.locator("button.reel-cc");
+  const ccButton = page.locator("button.reel-cc");
   assert.equal(await ccButton.count(), 1);
   assert.equal(await ccButton.innerText(), "CC");
   assert.equal(await ccButton.getAttribute("aria-pressed"), "false");
@@ -157,11 +141,11 @@ const fs = require("node:fs");
       document.querySelector("#news-swipe-position").textContent === "2 / 3",
   );
   assert.equal(
-    await page.locator(".news-reel:not([inert]) .reel-title").innerText(),
+    await page.locator(".reel-dash").innerText(),
     "Second reader video",
   );
   assert.equal(
-    await page.locator(".news-reel:not([inert]) .reel-keep").getAttribute("aria-label"),
+    await page.locator(".reel-keep").getAttribute("aria-label"),
     "Kept forever: Second reader video",
   );
 
@@ -170,11 +154,20 @@ const fs = require("node:fs");
     () => document.querySelector("#news-swipe-dialog").hidden,
   );
   assert.equal(
-    await page.evaluate(() => document.body.classList.contains("news-swipe-open")),
+    await page.evaluate(() =>
+      document.body.classList.contains("news-swipe-open"),
+    ),
     false,
   );
   assert.equal(await page.locator("#video-news-feed").isVisible(), true);
 
+  assert.equal(await page.locator(".video-card").count(), 3);
+  await page.locator("#video-news-fullscreen").click();
+  assert.equal(
+    await page.locator("#news-swipe-position").textContent(),
+    "2 / 3",
+  );
+  await page.locator("#video-news-close").click();
   await page.locator(".video-card").nth(2).click();
   await page.locator("#news-swipe-dialog").waitFor();
   await page.waitForFunction(
@@ -182,7 +175,7 @@ const fs = require("node:fs");
       document.querySelector("#news-swipe-position").textContent === "3 / 3",
   );
   assert.equal(
-    await page.locator(".news-reel:not([inert]) .reel-title").innerText(),
+    await page.locator(".reel-dash").innerText(),
     "Third reader video",
   );
   await page.locator("#video-news-close").click();
@@ -209,8 +202,8 @@ const fs = require("node:fs");
     ),
     "No horizontal overflow on a phone",
   );
-  assert.equal(await page.locator(".mobile-bottom-nav").isVisible(), true);
-  const nav = await page.locator(".mobile-bottom-nav").boundingBox();
+  assert.equal(await page.locator(".section-switch").isVisible(), true);
+  const nav = await page.locator(".section-switch").boundingBox();
   const reader = await page.locator("#news-swipe-dialog").boundingBox();
   assert.ok(
     reader.y + reader.height <= nav.y + 1,
@@ -221,15 +214,41 @@ const fs = require("node:fs");
     false,
     "Prev/next stay hidden on a phone; swipe is enough",
   );
-  const action = page.locator(".news-reel:not([inert]) .reel-actions a, .news-reel:not([inert]) .reel-actions button").first();
-  const actionBox = await action.boundingBox();
+  const video = await page
+    .locator(".news-reel:not([inert]) video")
+    .boundingBox();
+  const controls = await page.locator(".video-info").boundingBox();
   assert.ok(
-    actionBox && actionBox.height <= 42 && actionBox.width <= 42,
-    `Action buttons should be ~40px, got ${actionBox && actionBox.width}x${actionBox && actionBox.height}`,
+    video.y + video.height <= controls.y + 1,
+    "Controls leave the full clip visible",
   );
+  const client = await context.newCDPSession(page);
+  await client.send("Input.dispatchTouchEvent", {
+    type: "touchStart",
+    touchPoints: [{ x: 190, y: 510 }],
+  });
+  for (let y = 480; y >= 120; y -= 30)
+    await client.send("Input.dispatchTouchEvent", {
+      type: "touchMove",
+      touchPoints: [{ x: 190, y }],
+    });
+  await client.send("Input.dispatchTouchEvent", {
+    type: "touchEnd",
+    touchPoints: [],
+  });
+  await page.waitForFunction(
+    () =>
+      document.querySelector("#news-swipe-position").textContent === "3 / 3",
+  );
+  assert.ok(
+    await page
+      .locator("video")
+      .evaluateAll((nodes) => nodes.every((v) => v.paused)),
+  );
+
   await page.screenshot({ path: "test-output/video-reader-mobile.png" });
 
-  // News cards and swipe reels offer Watch video and play the clip inline.
+  // Reading stays free of autoplay and links to the matching clip.
   const news = await browser.newContext({
     viewport: { width: 390, height: 844 },
     hasTouch: true,
@@ -268,36 +287,27 @@ const fs = require("node:fs");
   newsPage.on("pageerror", (e) => errors.push(e.message));
   await newsPage.goto(root + "news/");
   await newsPage.locator("#news-swipe-dialog").waitFor();
-  await newsPage.waitForFunction(
-    () => document.querySelector(".news-reel video.reel-inline-video"),
-  );
+  await newsPage.locator(".news-reel:not([inert]) .reel-video").waitFor();
+  assert.equal(await newsPage.locator(".news-reel video").count(), 0);
   assert.equal(
-    await newsPage.locator(".news-reel .reel-video").getAttribute("href"),
+    await newsPage
+      .locator(".news-reel:not([inert]) .reel-video")
+      .getAttribute("href"),
     new URL(root).pathname + "videos/#video%3Areader-one",
   );
-  await newsPage.waitForFunction(() => {
-    const v = document.querySelector(".news-reel video.reel-inline-video");
-    return v && v.textTracks[0] && v.textTracks[0].mode === "hidden";
-  });
-  const newsCc = newsPage.locator(".news-reel button.reel-cc");
-  assert.equal(await newsCc.count(), 1);
-  await newsCc.click();
-  await newsPage.waitForFunction(() => {
-    const v = document.querySelector(".news-reel video.reel-inline-video");
-    return v && v.textTracks[0] && v.textTracks[0].mode === "showing";
-  });
-  await newsCc.click();
-  await newsPage.waitForFunction(() => {
-    const v = document.querySelector(".news-reel video.reel-inline-video");
-    return v && v.textTracks[0] && v.textTracks[0].mode === "hidden";
-  });
+  await newsPage.locator(".news-reel:not([inert]) .reel-video").click();
+  await newsPage.locator(".reel-dash").waitFor();
+  assert.equal(
+    await newsPage.locator(".reel-dash").innerText(),
+    "First reader video",
+  );
   await news.close();
 
   assert.deepEqual(errors, []);
   await context.close();
   await browser.close();
   console.log(
-    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, lazy preload, phone layout, and inline news videos.",
+    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, lazy preload, phone layout, real touch swipe and text-only news.",
   );
 })().catch((error) => {
   console.error(error);

@@ -15,9 +15,11 @@ import {
   safeImageUrl,
 } from "../src/lib/workspace.mjs";
 const seed = seedItems(
-  JSON.parse(
-    readFileSync(new URL("../src/data/dashboard.json", import.meta.url)),
-  ),
+  {
+    ...JSON.parse(readFileSync(new URL("../src/data/dashboard.json", import.meta.url))),
+    // Keep testing compatibility with saved tasks from older backups.
+    todos: [{id: "legacy", title: "Legacy task", done: false}],
+  },
 );
 const feed = (changes = {}) => ({
   version: 1,

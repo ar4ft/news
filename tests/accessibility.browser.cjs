@@ -214,7 +214,7 @@ const assert = require("node:assert/strict");
     reducedMotion: "reduce",
   });
   const mobile = await phone.newPage();
-  for (const route of ["news/", "planning/calendar/", ""]) {
+  for (const route of ["news/", ""]) {
     await mobile.goto(root + route);
     if (route === "news/") {
       await showView(mobile, "feed");
@@ -252,18 +252,6 @@ const assert = require("node:assert/strict");
         .getByRole("button", { name: "Filters", exact: true })
         .click();
       assert.ok(await mobile.locator("#topic-filter").isVisible());
-    }
-    if (route === "planning/calendar/") {
-      const targets = await mobile
-        .locator(".calendar-grid button")
-        .evaluateAll((nodes) =>
-          nodes.every(
-            (n) =>
-              n.getBoundingClientRect().width >= 43.5 &&
-              n.getBoundingClientRect().height >= 43.5,
-          ),
-        );
-      assert.equal(targets, true);
     }
   }
   assert.deepEqual(errors, []);

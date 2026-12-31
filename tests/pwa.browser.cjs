@@ -39,6 +39,7 @@ const os = require('node:os');
     const dimensions = await page.evaluate(async src => {const img = new Image();img.src=src;await img.decode();return [img.naturalWidth,img.naturalHeight];}, icon.src);
     assert.deepEqual(dimensions,[size,size]);
   }
+  await page.locator('#reader-controls-open').click();
   await page.getByRole('button',{name:'App',exact:true}).click();
   await page.waitForFunction(() => document.querySelector('#app-status').textContent.includes('Ready for offline'));
   await page.getByRole('button',{name:'Done',exact:true}).click();
@@ -49,7 +50,7 @@ const os = require('node:os');
   const saved = await page.evaluate(() => localStorage.getItem('personal-dashboard:workspace:v1'));
   assert.ok(saved);
   await context.setOffline(true);
-  for (const section of ['ideas/','planning/','news/','news/?offline-test=1','']) {
+  for (const section of ['videos/','news/','news/?offline-test=1','']) {
     await page.goto(root+section);
     await page.waitForFunction(() => Boolean(navigator.serviceWorker.controller));
     assert.ok(await page.locator('main').isVisible());
@@ -61,7 +62,10 @@ const os = require('node:os');
   assert.notEqual(edited,saved);
   await page.reload();
   assert.equal(await page.evaluate(() => localStorage.getItem('personal-dashboard:workspace:v1')),edited);
-  await page.goto(root+'ideas/');
+  await page.goto(root+'news/');
+  await page.locator('#reader-controls-open').click();
+  await page.locator('#workspace-search').fill('window into what builders');
+  await page.locator('[data-close=reader-controls-dialog]').click();
   const images = page.locator('.news-reel img.reel-cover');
   await images.first().waitFor();
   assert.ok(await images.count());

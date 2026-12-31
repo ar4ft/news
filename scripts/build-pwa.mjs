@@ -6,12 +6,12 @@ import config from '../astro.config.mjs';
 const base = `${config.base.replace(/\/$/, '')}/`;
 const manifest = {
   id: base, name: 'Personal Dashboard', short_name: 'Dashboard',
-  description: 'Your news, ideas, boards, tasks and calendar.',
+  description: 'News and short video briefings.',
   start_url: base, scope: base, display: 'standalone',
   lang: 'en', prefer_related_applications: false,
   background_color: '#126773', theme_color: '#126773',
   icons: [192, 512].map(size => ({src: `${base}icons/app-${size}.png`, sizes: `${size}x${size}`, type: 'image/png', purpose: 'any maskable'})),
-  shortcuts: ['news', 'videos', 'ideas', 'planning'].map((section, i) => ({name: ['News', 'Video news', 'Project ideas', 'Todos & calendar'][i], url: `${base}${section}/`}))
+  shortcuts: ['news', 'videos'].map((section, i) => ({name: ['News', 'Videos'][i], url: `${base}${section}/`}))
 };
 await writeFile('dist/manifest.webmanifest', JSON.stringify(manifest, null, 2));
 async function files(dir, prefix = '') {

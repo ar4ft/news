@@ -82,7 +82,8 @@ const fs = require("node:fs");
     requests = [];
   page.on("pageerror", (e) => errors.push(e.message));
   page.on("request", (req) => requests.push(req.url()));
-  for (const section of ["news", "ideas"]) {
+  {
+    const section = "news";
     await page.goto(root + section + "/?item=markdown%3A" + section);
     await page.locator("#detail-dialog[open]").waitFor();
     const body = page.locator(".markdown-content");
@@ -188,6 +189,7 @@ const fs = require("node:fs");
       .locator(".markdown-diagram[data-diagram-state=ready]")
       .nth(1)
       .waitFor();
+    await page.locator(".detail-manage summary").click();
     // Editing stores the original Markdown rather than rendered HTML.
     await page
       .locator("#detail-body button")
@@ -217,14 +219,14 @@ const fs = require("node:fs");
     const key = "personal-dashboard:workspace:v1";
     const state = JSON.parse(localStorage.getItem(key));
     state.custom.push({
-      id: "ideas:local:markdown-offline",
-      section: "ideas",
-      type: "idea",
+      id: "news:local:markdown-offline",
+      section: "news",
+      type: "news",
       title: "Offline Markdown",
       content,
       description: "",
       topics: ["Testing"],
-      status: "explore",
+      status: "inbox",
       createdAt: "2099-01-01T00:00:00Z",
       updatedAt: "2099-01-01T00:00:00Z",
       url: "",
@@ -233,7 +235,7 @@ const fs = require("node:fs");
     localStorage.setItem(key, JSON.stringify(state));
   }, "## Offline notes\n\n![Offline image](media/technology.svg)\n\n```mermaid\nflowchart LR\n  Read --> Build\n```\n\n[Offline clip](media/markdown-demo.mp4)");
   await offline.setOffline(true);
-  await app.goto(root + "ideas/?item=ideas%3Alocal%3Amarkdown-offline");
+  await app.goto(root + "news/?item=news%3Alocal%3Amarkdown-offline");
   await app.locator(".markdown-diagram[data-diagram-state=ready]").waitFor();
   await app.locator(".markdown-content img").evaluate((img) => img.decode());
   const range = await app.evaluate(async (base) => {

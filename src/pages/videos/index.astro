@@ -1,39 +1,48 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
 const owner = new URL(import.meta.env.SITE || 'https://arafkt.github.io').hostname.split('.')[0];
 const repoName = import.meta.env.BASE_URL.replace(/^\/|\/$/g, '') || `${owner}.github.io`;
 const repository = `${owner}/${repoName}`;
 ---
 <Layout title="Video news" active="videos">
-<section id="video-news" class="video-news" data-base={import.meta.env.BASE_URL} data-repo={repository} aria-labelledby="video-news-title">
-  <div id="video-news-feed" class="video-news-feed">
-    <div class="video-news-top">
-      <h1 id="video-news-title">Video news</h1>
-      <span id="video-news-count" aria-live="polite"></span>
-      <button type="button" id="video-news-fullscreen" class="primary-button video-news-fullscreen">Full screen</button>
-    </div>
-    <p class="video-news-intro">Tap a video or Full screen to swipe through them in the same full-screen reader as News.</p>
-    <div id="video-news-cards" class="video-news-cards"></div>
-    <p id="video-news-status" role="status" aria-live="polite">Loading videos…</p>
-  </div>
-  <section id="news-swipe-dialog" class="swipe-reader" aria-labelledby="news-swipe-title" hidden>
-    <div class="reels-topbar">
-      <div class="visually-hidden">
-        <h2 id="news-swipe-title">Video news</h2>
-        <span id="news-swipe-position" aria-live="polite"></span>
+  <section id="video-news" data-base={import.meta.env.BASE_URL} data-repo={repository} aria-label="Video news">
+    <div id="video-news-feed">
+      <div class="video-news-top">
+        <h1>Video library</h1>
+        <span id="video-news-count"></span>
+        <button type="button" id="video-news-fullscreen" disabled><Icon name="play" size={17}/> Resume</button>
       </div>
-      <div class="reader-tools">
-        <button type="button" id="video-news-sound" aria-pressed="false" aria-label="Sound off">🔇</button>
-        <button type="button" id="video-news-close" aria-label="Close full screen">✕</button>
+      <div id="video-news-cards"></div>
+      <p id="video-news-status" role="status">Loading videos…</p>
+    </div>
+    <section id="news-swipe-dialog" class="swipe-reader" aria-label="Video player" hidden>
+      <div id="news-swipe-scroller" tabindex="0" aria-label="Swipe up or down to browse videos"></div>
+      <div class="video-info">
+        <div class="video-timeline">
+          <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Seek video" />
+          <span id="video-time"></span>
+        </div>
+        <div class="video-meta">
+          <a class="reel-source" target="_blank" rel="noopener noreferrer"><span></span><Icon name="external" size={16} /></a>
+          <time></time>
+          <span id="news-swipe-position" aria-live="polite"></span>
+        </div>
+        <h2><a class="reel-dash"></a></h2>
+        <div class="video-controls">
+          <button type="button" id="video-play" aria-label="Play"><Icon name="play"/><Icon name="pause"/></button>
+          <button type="button" id="video-news-sound" aria-label="Sound" aria-pressed="false"><Icon name="muted"/><Icon name="sound"/></button>
+          <button type="button" class="reel-cc" aria-label="Subtitles" aria-pressed="false">CC</button>
+          <button type="button" class="reel-keep"><Icon name="save" /><span></span></button>
+          <button type="button" id="video-news-close"><Icon name="list" size={20}/> Library</button>
+        </div>
       </div>
-    </div>
-    <div id="news-swipe-scroller" tabindex="0" aria-label="Swipe up or down to browse videos"></div>
-    <div class="reels-navigation">
-      <button type="button" id="news-swipe-previous" aria-label="Previous video">↑</button>
-      <button type="button" id="news-swipe-next" aria-label="Next video">↓</button>
-    </div>
-    <p id="news-swipe-status" role="status" aria-live="polite"></p>
+      <div class="reels-navigation">
+        <button type="button" id="news-swipe-previous" aria-label="Previous video"><Icon name="up" /></button>
+        <button type="button" id="news-swipe-next" aria-label="Next video"><Icon name="down" /></button>
+      </div>
+      <p id="news-swipe-status" role="status"></p>
+    </section>
   </section>
-</section>
 </Layout>
 <script>import '../../scripts/video-news';</script>
