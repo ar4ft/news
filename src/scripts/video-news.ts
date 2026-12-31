@@ -451,7 +451,12 @@ async function init(root: HTMLElement) {
     }
   });
 
-  openReader(hashId(), openBtn);
+  // Defer the first mount until after first paint: Safari stalls media
+  // loaded into a just-unhidden scroller during initial page setup, which
+  // left the first-opened clip stuck at 0:00 while later clips played.
+  requestAnimationFrame(() =>
+    requestAnimationFrame(() => openReader(hashId(), openBtn)),
+  );
   window.addEventListener("hashchange", () => {
     const id = hashId();
     if (id && videos.some((v) => v.id === id)) openReader(id);
