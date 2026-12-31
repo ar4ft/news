@@ -1,4 +1,4 @@
-export {};
+import { appleMobile as ios } from "./apple-mobile";
 interface InstallPrompt extends Event { prompt(): Promise<void>; userChoice: Promise<{outcome: string}> }
 const dialog = document.querySelector<HTMLDialogElement>('#app-dialog')!;
 const base = dialog.dataset.base!;
@@ -14,7 +14,6 @@ let offlineReady = false;
 let offlineFailed = false;
 let installed = false;
 const standalone = () => displayMode.matches || Boolean((navigator as Navigator & {standalone?: boolean}).standalone);
-const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
 const android = /Android/.test(navigator.userAgent);
 function refreshInstallation() {
   const runningAsApp = standalone();

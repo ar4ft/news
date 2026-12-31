@@ -1,3 +1,4 @@
+import { appleMobile } from "./apple-mobile";
 import { attachClip, type ClipState } from "./clip-player";
 import {
   parseVideoManifest,
@@ -112,6 +113,9 @@ async function init(root: HTMLElement) {
   const action = feedback.querySelector<HTMLButtonElement>("button")!;
   const direct = feedback.querySelector<HTMLAnchorElement>("a")!;
   const expand = dialog.querySelector<HTMLButtonElement>("#video-expand")!;
+  const nativePoster =
+    dialog.querySelector<HTMLAnchorElement>(".native-poster")!;
+  const nativeOpen = dialog.querySelector<HTMLAnchorElement>(".native-open")!;
   const cover = el("img", "clip-poster");
   cover.alt = "";
   const current = el("video");
@@ -227,22 +231,10 @@ async function init(root: HTMLElement) {
       scroller.children[i].append(poster);
     }
     const v = videos[index];
-    current.replaceChildren();
+    const reel = scroller.children[index];
     cover.hidden = !v.poster;
     if (v.poster) cover.src = v.poster;
-    current.setAttribute("aria-label", v.title);
-    if (v.captions) {
-      const track = el("track");
-      track.kind = "captions";
-      track.srclang = "en";
-      track.label = "English";
-      track.src = v.captions;
-      current.append(track);
-    }
-    const reel = scroller.children[index];
-    reel.append(current, cover, feedback);
     if (v.transcript) reel.append(el("p", "visually-hidden", v.transcript));
-    direct.href = v.src;
     title.textContent = v.title;
     title.href = itemHref(v.feedId, base);
     title.title = "Read story";
@@ -257,9 +249,34 @@ async function init(root: HTMLElement) {
       day: "numeric",
     });
     paintKeep(v);
+    setHash(v.id);
+
+    // Use the same direct navigation as "Open video". In particular, don't
+    // start an embedded request or wait for a media error before enabling it.
+    if (appleMobile) {
+      nativePoster.href = nativeOpen.href = v.src;
+      nativePoster.setAttribute("aria-label", `Play ${v.title} in a new tab`);
+      nativeOpen.querySelector("span")!.textContent = v.duration
+        ? timestamp(v.duration)
+        : "";
+      reel.append(nativePoster);
+      return;
+    }
+
+    current.replaceChildren();
+    current.setAttribute("aria-label", v.title);
+    if (v.captions) {
+      const track = el("track");
+      track.kind = "captions";
+      track.srclang = "en";
+      track.label = "English";
+      track.src = v.captions;
+      current.append(track);
+    }
+    reel.append(current, cover, feedback);
+    direct.href = v.src;
     paintTime();
     paintCaptions();
-    setHash(v.id);
     player = attachClip(current, v.src, paintPlay);
     if (!reduced) player.play();
   }
@@ -279,6 +296,13 @@ async function init(root: HTMLElement) {
   };
   expand.hidden =
     !document.fullscreenEnabled && !nativeVideo.webkitEnterFullscreen;
+  if (appleMobile) {
+    for (const control of [seek.parentElement!, play, soundBtn, cc, expand])
+      control.hidden = true;
+    nativePoster.prepend(cover);
+    nativePoster.hidden = nativeOpen.hidden = false;
+    dialog.classList.add("native-reader");
+  }
   expand.addEventListener("click", () => {
     if (document.fullscreenEnabled) {
       void current
@@ -411,10 +435,11 @@ async function init(root: HTMLElement) {
 
   dialog.addEventListener("keydown", (event) => {
     if (event.altKey || event.ctrlKey || event.metaKey) return;
-    if (event.key.toLowerCase() === "m") toggleSound();
+    if (!appleMobile && event.key.toLowerCase() === "m") toggleSound();
     if (event.key === " " && event.target === scroller) {
       event.preventDefault();
-      togglePlayback();
+      if (appleMobile) nativePoster.click();
+      else togglePlayback();
     }
   });
 

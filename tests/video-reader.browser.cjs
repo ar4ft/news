@@ -406,7 +406,7 @@ const fs = require("node:fs");
   assert.equal(attempts, 1);
   assert.equal(
     await recovery
-      .getByText("Open video", { exact: true })
+      .getByRole("link", { name: "Open video", exact: true })
       .getAttribute("href"),
     cdn,
   );
@@ -433,11 +433,99 @@ const fs = require("node:fs");
   assert.equal(attempts, 2);
   await recovery.close();
 
+  // Apple phones and tablets open the validated MP4 exactly like the old
+  // "Open video" link, even when the iPad requests the desktop site.
+  for (const desktop of [false, true]) {
+    const apple = await browser.newContext({
+      viewport: desktop
+        ? { width: 840, height: 1180 }
+        : { width: 390, height: 844 },
+      isMobile: true,
+      hasTouch: true,
+      serviceWorkers: "block",
+      userAgent: desktop
+        ? "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15) AppleWebKit/605.1.15 Version/18.0 Safari/605.1.15"
+        : "Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 Version/18.0 Mobile/15E148 Safari/604.1",
+    });
+    if (desktop)
+      await apple.addInitScript(() => {
+        Object.defineProperty(navigator, "maxTouchPoints", { get: () => 5 });
+      });
+    const clips = structuredClone(remote);
+    clips.videos[0].duration = 37.58;
+    await apple.route(root + "videos.json", (route) =>
+      route.fulfill({ json: clips }),
+    );
+    await apple.route(cdn, (route) =>
+      route.fulfill({ body: demo, contentType: "video/mp4" }),
+    );
+    const reader = await apple.newPage();
+    reader.setDefaultTimeout(12000);
+    reader.on("pageerror", (e) => errors.push(e.message));
+    const downloads = [];
+    reader.on("request", (r) => {
+      if (r.url().endsWith(".mp4")) downloads.push(r.url());
+    });
+    await reader.goto(root + "videos/#video%3Areader-one");
+    const poster = reader.locator(".news-reel:not([inert]) .native-poster");
+    await poster.waitFor();
+    assert.equal(
+      await reader
+        .locator(
+          "video, .video-timeline:visible, #video-play:visible, .clip-feedback:visible",
+        )
+        .count(),
+      0,
+    );
+    assert.equal(await poster.getAttribute("href"), cdn);
+    assert.equal(await reader.locator(".native-open span").innerText(), "0:37");
+    const [native] = await Promise.all([
+      apple.waitForEvent("page"),
+      poster.tap(),
+    ]);
+    await native.waitForURL(cdn);
+    await native.locator("video").waitFor({ state: "attached" });
+    await native.close();
+    await reader.bringToFront();
+    assert.ok(reader.url().endsWith("#video%3Areader-one"));
+    const gestures = await apple.newCDPSession(reader);
+    await gestures.send("Input.dispatchTouchEvent", {
+      type: "touchStart",
+      touchPoints: [{ x: 170, y: 540 }],
+    });
+    for (let y = 510; y >= 90; y -= 30)
+      await gestures.send("Input.dispatchTouchEvent", {
+        type: "touchMove",
+        touchPoints: [{ x: 170, y }],
+      });
+    await gestures.send("Input.dispatchTouchEvent", {
+      type: "touchEnd",
+      touchPoints: [],
+    });
+    await reader.waitForURL("**/#video%3Areader-two");
+    const second = new URL(root).pathname + "media/markdown-demo.mp4";
+    assert.equal(await poster.getAttribute("href"), second);
+    assert.equal(
+      await reader.locator(".native-open").getAttribute("href"),
+      second,
+    );
+    assert.equal(
+      apple.pages().length,
+      1,
+      "Swiping the poster does not open a tab",
+    );
+    assert.deepEqual(downloads, [], "No embedded MP4 requests on iOS");
+    await reader.locator("#video-news-close").click();
+    await reader.locator("#video-news-fullscreen").click();
+    assert.equal(await poster.getAttribute("href"), second);
+    await apple.close();
+  }
+
   assert.deepEqual(errors, []);
   await context.close();
   await browser.close();
   console.log(
-    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, single-player swipes, gesture-only playback, bounded fallback, phone layout, real touch swipe and text-only news.",
+    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, single-player swipes, gesture-only playback, bounded fallback, native iPhone and iPad links, phone layout, real touch swipe and text-only news.",
   );
 })().catch((error) => {
   console.error(error);
