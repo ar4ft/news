@@ -82,7 +82,7 @@ const fs = require("node:fs");
     await page.locator("#news-swipe-position").textContent(),
     "1 / 3",
   );
-  const first = page.locator(".news-reel").first();
+  const first = page.locator(".clip-stage");
   assert.equal(await first.locator("video").count(), 1);
   assert.equal(
     await page.locator("a.reel-source").getAttribute("href"),
@@ -107,6 +107,12 @@ const fs = require("node:fs");
   await page.waitForFunction(
     () => document.querySelector("video").currentTime > 0.1,
   );
+  assert.ok(
+    await first.locator("video").evaluate((v) => !v.muted),
+    "Manual play starts with sound",
+  );
+  await page.locator("#video-news-sound").click();
+  assert.ok(await first.locator("video").evaluate((v) => v.muted));
   await page.locator("#video-news-sound").click();
   assert.ok(await first.locator("video").evaluate((v) => !v.muted));
   await page.locator("#video-play").click();
@@ -216,9 +222,7 @@ const fs = require("node:fs");
     false,
     "Prev/next stay hidden on a phone; swipe is enough",
   );
-  const video = await page
-    .locator(".news-reel:not([inert]) video")
-    .boundingBox();
+  const video = await page.locator(".clip-stage video").boundingBox();
   const controls = await page.locator(".video-info").boundingBox();
   assert.ok(
     video.y + video.height <= controls.y + 1,
@@ -404,12 +408,7 @@ const fs = require("node:fs");
   const retry = recovery.getByRole("button", { name: "Retry video" });
   await retry.waitFor();
   assert.equal(attempts, 1);
-  assert.equal(
-    await recovery
-      .getByRole("link", { name: "Open video", exact: true })
-      .getAttribute("href"),
-    cdn,
-  );
+  assert.equal(await recovery.locator('a[href$=".mp4"]').count(), 0);
   mode = "stall";
   await retry.click();
   await recovery.waitForFunction(advancing);
@@ -422,7 +421,7 @@ const fs = require("node:fs");
   await recovery.locator("#video-play").click();
   await recovery.locator("#clip-action").waitFor();
   await recovery.locator("#news-swipe-next").click();
-  await recovery.locator('[data-id="video:reader-two"] video').waitFor();
+  await recovery.waitForURL("**/#video%3Areader-two");
   unblock();
   await recovery.waitForFunction(advancing);
   assert.ok(
@@ -433,8 +432,8 @@ const fs = require("node:fs");
   assert.equal(attempts, 2);
   await recovery.close();
 
-  // Apple phones and tablets open the validated MP4 exactly like the old
-  // "Open video" link, even when the iPad requests the desktop site.
+  // Exercise touch input, audible autoplay policy and the persistent player
+  // on an iPhone and a tablet requesting the desktop site.
   for (const desktop of [false, true]) {
     const apple = await browser.newContext({
       viewport: desktop
@@ -451,43 +450,51 @@ const fs = require("node:fs");
       await apple.addInitScript(() => {
         Object.defineProperty(navigator, "maxTouchPoints", { get: () => 5 });
       });
+    await apple.addInitScript(() => {
+      // Browser policy permits inline muted playback before the first tap.
+      const play = HTMLMediaElement.prototype.play;
+      let granted = false;
+      document.addEventListener(
+        "click",
+        () => {
+          granted = true;
+        },
+        true,
+      );
+      HTMLMediaElement.prototype.play = function () {
+        if (!this.muted && !granted)
+          return Promise.reject(
+            new DOMException("Tap for sound", "NotAllowedError"),
+          );
+        return play.call(this);
+      };
+    });
     const clips = structuredClone(remote);
     clips.videos[0].duration = 37.58;
     await apple.route(root + "videos.json", (route) =>
       route.fulfill({ json: clips }),
     );
     await apple.route(cdn, (route) =>
-      route.fulfill({ body: demo, contentType: "video/mp4" }),
+      route.fulfill({
+        body: demo,
+        contentType: "video/mp4",
+        headers: { "Access-Control-Allow-Origin": "*" },
+      }),
     );
     const reader = await apple.newPage();
     reader.setDefaultTimeout(12000);
     reader.on("pageerror", (e) => errors.push(e.message));
-    const downloads = [];
-    reader.on("request", (r) => {
-      if (r.url().endsWith(".mp4")) downloads.push(r.url());
-    });
     await reader.goto(root + "videos/#video%3Areader-one");
-    const poster = reader.locator(".news-reel:not([inert]) .native-poster");
-    await poster.waitFor();
-    assert.equal(
-      await reader
-        .locator(
-          "video, .video-timeline:visible, #video-play:visible, .clip-feedback:visible",
-        )
-        .count(),
-      0,
+    await reader.waitForFunction(advancing);
+    const inline = reader.locator(".clip-stage video");
+    const initial = await inline.elementHandle();
+    assert.ok(
+      await inline.evaluate((v) => v.muted && v.playsInline && !v.paused),
     );
-    assert.equal(await poster.getAttribute("href"), cdn);
-    assert.equal(await reader.locator(".native-open span").innerText(), "0:37");
-    const [native] = await Promise.all([
-      apple.waitForEvent("page"),
-      poster.tap(),
-    ]);
-    await native.waitForURL(cdn);
-    await native.locator("video").waitFor({ state: "attached" });
-    await native.close();
-    await reader.bringToFront();
-    assert.ok(reader.url().endsWith("#video%3Areader-one"));
+    await reader.getByRole("button", { name: "Tap for sound" }).tap();
+    await reader.waitForFunction(() => !document.querySelector("video").muted);
+    assert.equal(await reader.locator("#enable-audio").isVisible(), false);
+    assert.equal(await reader.locator('a[href$=".mp4"]').count(), 0);
     const gestures = await apple.newCDPSession(reader);
     await gestures.send("Input.dispatchTouchEvent", {
       type: "touchStart",
@@ -503,21 +510,33 @@ const fs = require("node:fs");
       touchPoints: [],
     });
     await reader.waitForURL("**/#video%3Areader-two");
-    const second = new URL(root).pathname + "media/markdown-demo.mp4";
-    assert.equal(await poster.getAttribute("href"), second);
-    assert.equal(
-      await reader.locator(".native-open").getAttribute("href"),
-      second,
+    await reader.waitForFunction(advancing);
+    assert.equal(apple.pages().length, 1);
+    assert.ok(
+      await inline.evaluate(
+        (v, first) =>
+          v === first &&
+          !v.muted &&
+          !v.paused &&
+          v.src.endsWith("/markdown-demo.mp4"),
+        initial,
+      ),
     );
-    assert.equal(
-      apple.pages().length,
-      1,
-      "Swiping the poster does not open a tab",
+    await reader.locator("#video-news-sound").tap();
+    await reader.locator("#news-swipe-scroller").focus();
+    await reader.keyboard.press("ArrowDown");
+    await reader.waitForURL("**/#video%3Areader-three");
+    await reader.waitForFunction(advancing);
+    assert.ok(
+      await inline.evaluate((v) => v.muted && !v.paused),
+      "Explicit mute survives swipes",
     );
-    assert.deepEqual(downloads, [], "No embedded MP4 requests on iOS");
+    assert.equal(await reader.locator("#enable-audio").isVisible(), false);
     await reader.locator("#video-news-close").click();
+    assert.ok(await inline.evaluate((v) => v.paused && !v.hasAttribute("src")));
     await reader.locator("#video-news-fullscreen").click();
-    assert.equal(await poster.getAttribute("href"), second);
+    await reader.waitForFunction(advancing);
+    assert.ok(reader.url().endsWith("#video%3Areader-three"));
     await apple.close();
   }
 
@@ -525,7 +544,7 @@ const fs = require("node:fs");
   await context.close();
   await browser.close();
   console.log(
-    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, single-player swipes, gesture-only playback, bounded fallback, native iPhone and iPad links, phone layout, real touch swipe and text-only news.",
+    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, single-player swipes, gesture-only playback, bounded fallback, inline iPhone and iPad playback and sound, phone layout, real touch swipe and text-only news.",
   );
 })().catch((error) => {
   console.error(error);

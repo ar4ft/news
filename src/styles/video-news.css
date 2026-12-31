@@ -37,7 +37,7 @@ body:has(#video-news) .topbar button { background: #24272a; border: 0; color: wh
     padding-top: env(safe-area-inset-top, 0px);
   }
   & #news-swipe-dialog[hidden] { display: none; }
-  & #news-swipe-scroller { outline: none; }
+  & #news-swipe-scroller { position: relative; outline: none; }
   & .video-reel { position: relative; background: black; }
   & .video-reel :is(video, img) {
     display: block;
@@ -50,38 +50,26 @@ body:has(#video-news) .topbar button { background: #24272a; border: 0; color: wh
   & .video-reel img { pointer-events: none; }
   & .clip-poster { position: absolute; inset: 0; }
   & .clip-poster[hidden] { display: none; }
-  & .native-poster:not([hidden]) {
+  & .clip-stage {
     position: absolute;
-    inset: 0;
-    display: grid;
-    place-items: center;
-    touch-action: pan-y pinch-zoom;
+    inset-inline: 0;
+    height: 100%;
+    overflow: hidden;
+    overflow-anchor: none;
   }
-  & .native-poster span {
-    position: relative;
-    display: grid;
-    place-items: center;
-    margin-bottom: 28px;
-    width: 62px;
-    height: 62px;
-    border-radius: 50%;
-    color: #101214;
-    background: #fffffff2;
-    box-shadow: 0 2px 16px #0005;
-  }
-  & .native-poster svg { fill: currentColor; margin-left: 3px; }
-  & .native-poster:active span { background: #d3d5d8; }
-  & .native-reader .video-info { padding-top: 8px; }
-  & .native-open:not([hidden]) {
-    display: inline-flex;
-    gap: 6px;
-    align-items: center;
-    padding: 0 8px;
-    min-height: 44px;
+  & #enable-audio:not([hidden]) {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 24px;
+    border: 1px solid #ffffff36;
+    padding-inline: 16px;
     font-weight: 600;
+    white-space: nowrap;
+    background: #17181bcc;
+    backdrop-filter: blur(12px);
   }
-  & .native-open span { color: var(--reading-muted); font-weight: 400; }
-  & .native-open span:empty { display: none; }
   & .video-info { padding: 0 16px; min-width: 0; }
   & .video-timeline:not([hidden]), & .video-meta, & .video-controls {
     display: flex;
@@ -160,7 +148,7 @@ body:has(#video-news) .topbar button { background: #24272a; border: 0; color: wh
     gap: 12px;
   }
   & .reels-navigation button { border-radius: 50%; background: #ffffff12; }
-  & .clip-feedback {
+  & .clip-feedback:not([hidden]) {
     position: absolute;
     inset: 0;
     pointer-events: none;
@@ -212,14 +200,6 @@ body:has(#video-news) .topbar button { background: #24272a; border: 0; color: wh
     & #news-swipe-status { background: none; font-size: 1rem; }
     & #clip-action { min-height: 48px; }
     & #clip-action svg { width: 20px; }
-    & a:not([hidden]) {
-      display: inline-flex;
-      align-items: center;
-      min-height: 44px;
-      pointer-events: auto;
-      font-size: .9375rem;
-      gap: 4px;
-    }
   }
 }
 @keyframes clip-load { to { transform: rotate(360deg); } }

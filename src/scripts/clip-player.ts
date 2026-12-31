@@ -8,10 +8,19 @@ export function attachClip(
   video: HTMLVideoElement,
   src: string,
   render: (state: ClipState) => void,
+  options: { stream: string; wantsSound: () => boolean },
 ) {
   let state: ClipState = "paused";
   let lifetime = new AbortController();
   let usingBackup = false;
+  const tried = new Set<string>();
+  function nextSource() {
+    const local = options.stream;
+    if (local && navigator.serviceWorker?.controller && !tried.has(local))
+      return local;
+    if (!tried.has(src)) return src;
+    return "";
+  }
   let timer = 0;
   let request = 0;
   let position = 0;
@@ -21,11 +30,14 @@ export function attachClip(
     render(next);
   }
 
-  function release() {
+  function detach() {
     request++;
     lifetime.abort();
     clearTimeout(timer);
-    video.pause();
+  }
+
+  function release() {
+    detach();
     video.removeAttribute("src");
     video.load();
   }
@@ -45,6 +57,17 @@ export function attachClip(
   async function recover(resumeAt = video.currentTime) {
     position = resumeAt || position;
     release();
+    // A fresh install may have gained a worker since the first request.
+    // Conversely, a stale worker may not support the local stream yet.
+    const alternate = nextSource();
+    if (alternate) {
+      usingBackup = false;
+      lifetime = new AbortController();
+      load(alternate);
+      play();
+      return;
+    }
+
     if (usingBackup) {
       show("failed");
       return;
@@ -62,7 +85,10 @@ export function attachClip(
     lifetime = new AbortController();
     const { signal } = lifetime;
     show("backup");
-    timer = window.setTimeout(fail, 20000);
+    const backupFailed = () => {
+      if (!signal.aborted) void recover(position);
+    };
+    timer = window.setTimeout(backupFailed, 20000);
     try {
       const response = await fetch(url, { signal, credentials: "omit" });
       if (response.status !== 200) throw new Error("Incomplete video");
@@ -74,7 +100,7 @@ export function attachClip(
         throw new Error("Invalid clip size");
       const reader = new FileReader();
       signal.addEventListener("abort", () => reader.abort(), { once: true });
-      reader.onerror = fail;
+      reader.onerror = backupFailed;
       reader.onload = () => {
         if (signal.aborted) return;
         clearTimeout(timer);
@@ -83,7 +109,7 @@ export function attachClip(
       };
       reader.readAsDataURL(file.slice(0, file.size, "video/mp4"));
     } catch {
-      if (!signal.aborted) fail();
+      backupFailed();
     }
   }
 
@@ -94,17 +120,19 @@ export function attachClip(
     show("paused");
   }
 
-  function play() {
+  function play(muted = !options.wantsSound()) {
     const id = ++request;
-    show("loading");
+    video.defaultMuted = video.muted = muted;
+    if (state !== "playing") show("loading");
     watch();
     // This call must stay inside the tap handler. Waiting for metadata first
     // can lose iOS user activation, especially when autoplay is restricted.
     video.play().catch((error) => {
       if (id !== request) return;
-      if (error.name === "NotAllowedError" && !video.muted) {
-        video.muted = true;
-        play();
+      if (error.name === "NotAllowedError" && !muted) {
+        // Keep the user's sound preference; the restriction only applies
+        // to this play request. An explicit tap can grant audio later.
+        play(true);
       } else if (
         error.name === "NotAllowedError" ||
         error.name === "AbortError"
@@ -117,6 +145,7 @@ export function attachClip(
   }
 
   function load(url: string) {
+    if (!usingBackup) tried.add(url);
     const { signal } = lifetime;
     video.addEventListener(
       "error",
@@ -180,7 +209,8 @@ export function attachClip(
     video.src = url;
   }
 
-  load(src);
+  video.muted = !options.wantsSound();
+  load(nextSource());
   show("paused");
   return {
     play,
@@ -198,11 +228,15 @@ export function attachClip(
         if (!video.hasAttribute("src")) {
           usingBackup = false;
           lifetime = new AbortController();
-          load(src);
+          tried.clear();
+          load(nextSource());
         }
         play();
       }
     },
+    // Replacing src stops the previous clip. A separate synchronous pause
+    // here can block the entire scroll while WebKit drains its decoder.
+    detach,
     dispose: release,
   };
 }

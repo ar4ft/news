@@ -4,6 +4,7 @@ import {
   parseVideoManifest,
   itemHref,
   VIDEO_MANIFEST_MAX_BYTES,
+  VIDEO_CDN_SRC,
 } from "../lib/videos.mjs";
 import type { Video } from "../lib/videos.mjs";
 import { installSwipeScroller } from "./swipe-scroller";
@@ -111,18 +112,15 @@ async function init(root: HTMLElement) {
   const date = dialog.querySelector<HTMLTimeElement>("time")!;
   const feedback = dialog.querySelector<HTMLElement>(".clip-feedback")!;
   const action = feedback.querySelector<HTMLButtonElement>("button")!;
-  const direct = feedback.querySelector<HTMLAnchorElement>("a")!;
   const expand = dialog.querySelector<HTMLButtonElement>("#video-expand")!;
-  const nativePoster =
-    dialog.querySelector<HTMLAnchorElement>(".native-poster")!;
-  const nativeOpen = dialog.querySelector<HTMLAnchorElement>(".native-open")!;
-  const cover = el("img", "clip-poster");
-  cover.alt = "";
-  const current = el("video");
-  current.defaultMuted = current.muted = true;
-  current.playsInline = current.loop = true;
-  current.setAttribute("webkit-playsinline", "");
+  const stage = dialog.querySelector<HTMLElement>(".clip-stage")!;
+  const cover = stage.querySelector<HTMLImageElement>(".clip-poster")!;
+  const current = stage.querySelector<HTMLVideoElement>("video")!;
+  const enableAudio = stage.querySelector<HTMLButtonElement>("#enable-audio")!;
   current.preload = reduced ? "metadata" : "auto";
+  current.crossOrigin = "anonymous";
+  let wantsSound = true;
+  let playbackState: ClipState = "paused";
   let player: ReturnType<typeof attachClip> | undefined;
   let active = -1;
   let captions = false;
@@ -135,9 +133,15 @@ async function init(root: HTMLElement) {
   function paintSound() {
     soundBtn.setAttribute("aria-pressed", String(!current.muted));
     soundBtn.title = current.muted ? "Unmute" : "Mute";
+    enableAudio.hidden = !(
+      wantsSound &&
+      current.muted &&
+      playbackState === "playing"
+    );
   }
 
   function paintPlay(state: ClipState) {
+    playbackState = state;
     const busy = state === "loading" || state === "backup";
     const failed = state === "failed";
     const playing = state === "playing" || busy;
@@ -150,7 +154,6 @@ async function init(root: HTMLElement) {
     action.hidden = playing;
     action.setAttribute("aria-label", failed ? "Retry video" : "Play video");
     action.querySelector("span")!.textContent = failed ? "Retry" : "";
-    direct.hidden = !failed;
     message.textContent = failed
       ? "Couldn’t play this video."
       : state === "backup"
@@ -180,7 +183,11 @@ async function init(root: HTMLElement) {
   }
 
   function toggleSound() {
-    current.muted = !current.muted;
+    wantsSound = current.muted;
+    current.muted = !wantsSound;
+    // Keep this inside the user gesture. Safari grants audio per player.
+    if (wantsSound && playbackState !== "failed" && playbackState !== "backup")
+      player?.play();
     paintSound();
   }
 
@@ -209,29 +216,69 @@ async function init(root: HTMLElement) {
         : "Keep";
   }
 
-  function clearClip() {
-    player?.dispose();
+  // Same-origin ranges avoid Safari's cross-site media request failures.
+  // The worker revalidates the pinned path before fetching the MP4.
+  function streamPath(src: string) {
+    if (!appleMobile || !VIDEO_CDN_SRC.test(src)) return "";
+    return (
+      base.replace(/\/$/, "") +
+      "/media/videos/stream/" +
+      src.slice(src.indexOf("@") + 1)
+    );
+  }
+
+  let warmedIndex = -1;
+  function warmNext() {
+    if (
+      active < 0 ||
+      active === warmedIndex ||
+      document.hidden ||
+      current.paused ||
+      current.currentTime < 0.7 ||
+      !navigator.serviceWorker?.controller
+    )
+      return;
+    const nextClip = videos[active + 1];
+    if (!nextClip) return;
+    const url = streamPath(nextClip.src);
+    if (!url) return;
+    const connection = (
+      navigator as Navigator & {
+        connection?: { saveData?: boolean; effectiveType?: string };
+      }
+    ).connection;
+    if (connection?.saveData || connection?.effectiveType?.includes("2g"))
+      return;
+    warmedIndex = active;
+    void fetch(url, { method: "HEAD", credentials: "omit" }).catch(() => {});
+  }
+
+  function clearClip(switching = false) {
+    if (switching) player?.detach();
+    else player?.dispose();
     player = undefined;
     if (active < 0) return;
     for (let i = active - 1; i <= active + 1; i++)
-      scroller.children[i]?.replaceChildren();
+      slots[i]?.replaceChildren();
     active = -1;
   }
 
   function syncPlayback(index: number) {
     if (dialog.hidden || index === active) return;
-    clearClip();
+    clearClip(true);
     active = index;
-    // Posters provide swipe previews without competing MP4 downloads.
+    // Keep a single connected player; detaching it can revoke playback in Safari.
+    stage.style.top = `${index * 100}%`;
+    // The incoming story has a poster even before it reaches the snap point.
     for (const i of [index - 1, index + 1]) {
       if (!videos[i]?.poster) continue;
       const poster = el("img");
       poster.alt = "";
       poster.src = videos[i].poster;
-      scroller.children[i].append(poster);
+      slots[i].append(poster);
     }
     const v = videos[index];
-    const reel = scroller.children[index];
+    const reel = slots[index];
     cover.hidden = !v.poster;
     if (v.poster) cover.src = v.poster;
     if (v.transcript) reel.append(el("p", "visually-hidden", v.transcript));
@@ -251,18 +298,6 @@ async function init(root: HTMLElement) {
     paintKeep(v);
     setHash(v.id);
 
-    // Use the same direct navigation as "Open video". In particular, don't
-    // start an embedded request or wait for a media error before enabling it.
-    if (appleMobile) {
-      nativePoster.href = nativeOpen.href = v.src;
-      nativePoster.setAttribute("aria-label", `Play ${v.title} in a new tab`);
-      nativeOpen.querySelector("span")!.textContent = v.duration
-        ? timestamp(v.duration)
-        : "";
-      reel.append(nativePoster);
-      return;
-    }
-
     current.replaceChildren();
     current.setAttribute("aria-label", v.title);
     if (v.captions) {
@@ -273,18 +308,23 @@ async function init(root: HTMLElement) {
       track.src = v.captions;
       current.append(track);
     }
-    reel.append(current, cover, feedback);
-    direct.href = v.src;
     paintTime();
     paintCaptions();
-    player = attachClip(current, v.src, paintPlay);
+    player = attachClip(current, v.src, paintPlay, {
+      stream: streamPath(v.src),
+      wantsSound: () => wantsSound,
+    });
     if (!reduced) player.play();
   }
 
   current.addEventListener("click", () => {
-    if (!current.controls) player?.toggle(true);
+    if (current.controls) return;
+    if (!enableAudio.hidden) toggleSound();
+    else player?.toggle(true);
   });
+  enableAudio.addEventListener("click", toggleSound);
   current.addEventListener("volumechange", paintSound);
+  if (appleMobile) current.addEventListener("timeupdate", warmNext);
   current.addEventListener("seeked", () => {
     cover.hidden = true;
   });
@@ -296,13 +336,6 @@ async function init(root: HTMLElement) {
   };
   expand.hidden =
     !document.fullscreenEnabled && !nativeVideo.webkitEnterFullscreen;
-  if (appleMobile) {
-    for (const control of [seek.parentElement!, play, soundBtn, cc, expand])
-      control.hidden = true;
-    nativePoster.prepend(cover);
-    nativePoster.hidden = nativeOpen.hidden = false;
-    dialog.classList.add("native-reader");
-  }
   expand.addEventListener("click", () => {
     if (document.fullscreenEnabled) {
       void current
@@ -343,12 +376,15 @@ async function init(root: HTMLElement) {
   });
 
   // Each lightweight slot provides a native snap point for touch and wheel input.
-  videos.forEach((v) => {
+  const slots = videos.map((v) => {
     const slot = el("article", "news-reel video-reel");
     slot.dataset.id = v.id;
     slot.inert = true;
     scroller.append(slot);
+    return slot;
   });
+
+  scroller.append(stage);
 
   function buildLibrary() {
     if (cards.childElementCount) return;
@@ -435,11 +471,10 @@ async function init(root: HTMLElement) {
 
   dialog.addEventListener("keydown", (event) => {
     if (event.altKey || event.ctrlKey || event.metaKey) return;
-    if (!appleMobile && event.key.toLowerCase() === "m") toggleSound();
+    if (event.key.toLowerCase() === "m") toggleSound();
     if (event.key === " " && event.target === scroller) {
       event.preventDefault();
-      if (appleMobile) nativePoster.click();
-      else togglePlayback();
+      togglePlayback();
     }
   });
 

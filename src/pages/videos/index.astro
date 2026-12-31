@@ -18,9 +18,6 @@ const repository = `${owner}/${repoName}`;
     </div>
     <section id="news-swipe-dialog" class="swipe-reader" aria-label="Video player" hidden>
       <div id="news-swipe-scroller" tabindex="0" aria-label="Swipe up or down to browse videos"></div>
-      <a class="native-poster" target="_blank" rel="noopener noreferrer" hidden>
-        <span><Icon name="play" size={30}/></span>
-      </a>
       <div class="video-info">
         <div class="video-timeline">
           <input type="range" min="0" max="1" step="0.1" value="0" aria-label="Seek video" />
@@ -33,7 +30,6 @@ const repository = `${owner}/${repoName}`;
         </div>
         <h2><a class="reel-dash"></a></h2>
         <div class="video-controls">
-          <a class="native-open" target="_blank" rel="noopener noreferrer" hidden>Open video <span></span><Icon name="external" size={16}/></a>
           <button type="button" id="video-play" aria-label="Play"><Icon name="play"/><Icon name="pause"/></button>
           <button type="button" id="video-news-sound" aria-label="Sound" aria-pressed="false"><Icon name="muted"/><Icon name="sound"/></button>
           <button type="button" class="reel-cc" aria-label="Subtitles" aria-pressed="false">CC</button>
@@ -46,10 +42,14 @@ const repository = `${owner}/${repoName}`;
         <button type="button" id="news-swipe-previous" aria-label="Previous video"><Icon name="up" /></button>
         <button type="button" id="news-swipe-next" aria-label="Next video"><Icon name="down" /></button>
       </div>
-      <div class="clip-feedback" hidden>
-        <p id="news-swipe-status" role="status"></p>
-        <button type="button" id="clip-action"><Icon name="play" size={30}/><span></span></button>
-        <a target="_blank" rel="noopener noreferrer" hidden>Open video <Icon name="external" size={16}/></a>
+      <div class="video-reel clip-stage">
+        <video playsinline webkit-playsinline loop preload="none"></video>
+        <img class="clip-poster" alt="" hidden />
+        <button type="button" id="enable-audio" hidden><Icon name="sound" size={19}/>Tap for sound</button>
+        <div class="clip-feedback" hidden>
+          <p id="news-swipe-status" role="status"></p>
+          <button type="button" id="clip-action"><Icon name="play" size={30}/><span></span></button>
+        </div>
       </div>
     </section>
   </section>

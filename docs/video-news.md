@@ -36,8 +36,8 @@
   jsDelivr URL `https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@<40-hex commit>/<slug>.mp4` (any other https host is
   rejected by `src/lib/videos.mjs` and the schema). Posters and VTT captions always stay local in `media/videos/`.
 - Keep each MP4 under 6 MB (H.264 + AAC, `+faststart`); jsDelivr's per-file limit is 20 MB. `npm test` checks local files.
-- MP4s are never precached by the service worker: local `media/videos/` is excluded from the precache, and the worker
-  ignores cross-origin requests, so jsDelivr URLs always go to the network. `videos.json` is network-first.
+- The service worker excludes `media/videos/` from its precache. It serves `videos.json` network-first.
+  On iPhone and iPad, the worker can buffer the current and next MP4 in memory to serve byte ranges.
 - Generate entries with `video/make.py` (see `video/README.md`).
 
 Agents adding news: follow the step-by-step prompt in [`docs/video-agents.md`](video-agents.md).
@@ -86,13 +86,13 @@ Policy: **one video per new news story**, kept 60 days, pinned videos forever.
 
 Videos opens directly in the player. Swipe up or down or use the arrow keys to change clips. Choose **Library** or press Escape to browse titles and durations. **Resume** returns to the current clip. A `videos/#<id>` link opens the matching video directly.
 
-On iPhone and iPad, tap the poster or **Open video** to play the MP4 directly in a new tab with native playback controls. Return to the reader tab to swipe to the next story. The reader loads posters only on these devices, including iPadOS in desktop mode.
+The player stays inline on all devices. It tries to start with sound and loops the current clip. If the browser blocks sound, playback starts muted. Tap the picture or **Tap for sound** to enable audio. The same player keeps your sound choice as you swipe. Reduced motion disables autoplay. If the browser blocks autoplay entirely, tap **Play**.
 
-On other devices, tap the video or press Space with the player focused to pause or resume. The sound button and M toggle audio. The controls below the frame include a seek bar, optional subtitles, full screen where supported and **Keep**. The headline opens the news item and the source opens the original link. The current video starts muted unless sound was enabled. Reduced motion disables autoplay.
+Tap the video or press Space with the player focused to pause or resume. The sound button and M toggle audio. The controls below the frame include a seek bar, optional subtitles, full screen where supported and **Keep**. The headline opens the news item and the source opens the original link. News displays text and offers **Watch** when a clip is available.
 
-News displays text and offers **Watch** when a clip is available. One player follows the active clip. Adjacent clips load only their posters. Swiping or opening the library cancels pending playback and recovery.
+On iPhone and iPad, the active service worker serves same-origin byte ranges for validated, SHA-pinned MP4s. It holds at most two clips in memory and starts preparing the next clip after playback begins, unless the browser reports data saving or a slow connection. The browser can also play directly from the CDN while the worker installs.
 
-If the browser blocks inline autoplay, tap the central **Play** button. A tap calls `play()` immediately so it retains the browser’s user activation. If playback fails or stops advancing for five seconds, the player tries one complete download from `raw.githubusercontent.com` at the same validated commit and filename. The fallback plays from memory, with a 12 MB limit, to avoid more range requests. It is never added to the offline cache. If that fails, choose **Retry** or **Open video**.
+If a clip fails or stops advancing for five seconds, the player tries any remaining source and then a complete download from `raw.githubusercontent.com` at the same validated commit and filename. The fallback plays from memory with a 12 MB limit. Swiping or opening the library cancels playback and recovery for the previous video. **Retry** starts a fresh attempt inline.
 
 ## Automatic pipeline (GitHub Actions)
 
