@@ -1,0 +1,19 @@
+{
+  "hook": "Graphics kit for your terminal",
+  "hookText": "Graphics kit for your terminal",
+  "beats": [
+    {
+      "say": "Terminal Graphics Kit is a toolkit for putting graphics into the terminal.",
+      "visual": 0
+    },
+    {
+      "say": "Terminals are where developers live, so richer visuals there can make command-line tools clearer without leaving the shell.",
+      "visual": 1
+    },
+    {
+      "say": "Try it if your tools still communicate in plain text only. Better terminal visuals can mean charts, images, and interfaces without abandoning keyboard-driven workflows. The shell keeps getting richer.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

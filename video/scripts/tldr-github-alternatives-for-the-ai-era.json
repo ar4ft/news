@@ -1,0 +1,23 @@
+{
+  "hook": "GitHub alternatives built for agent load",
+  "hookText": "GitHub alternatives built for agent load",
+  "beats": [
+    {
+      "say": "GitHub reliability has been terrible this year, dipping below a single nine, meaning outages about ten percent of the time, roughly three days a month, with availability still below ninety-five percent. The cause, this analysis argues, is a tenfold or more increase in agent-generated code that GitHub was unprepared for.",
+      "visual": 0,
+      "stat": "10%",
+      "statLabel": "of the time with outages, per analysis"
+    },
+    {
+      "say": "Few alternatives are performant, built for ten to one hundred times agentic load, and proven hosting large repositories. Entire, founded by GitHub's last CEO Thomas Dohmke, is called the most serious contender: GitHub-compatible mirroring, a reinvented pull request called Trails, and more than four hundred pushes per second, around ten times faster than other alternatives listed. Anthropic built Scion and OpenAI built Pando in-house after outgrowing GitHub, but both are closed.",
+      "visual": 1,
+      "stat": "400+",
+      "statLabel": "pushes per second claimed for Entire"
+    },
+    {
+      "say": "Other options carry limits: Pierre was acquired by OpenAI, Cursor Origin is early beta without enterprise controls, Cloudflare Artifacts has no user interface, and Codeberg restricts mostly AI-generated projects. Why it matters is that source control is becoming agent infrastructure, not just human collaboration. Watch whether Entire and peers prove reliability at enterprise scale.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

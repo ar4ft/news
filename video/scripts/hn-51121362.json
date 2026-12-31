@@ -1,0 +1,21 @@
+{
+  "hook": "Your USB-C cable is lying to you",
+  "hookText": "Your USB-C cable is lying to you",
+  "beats": [
+    {
+      "say": "A cheap USB-C powered Ethernet switch only worked with a USB-C to USB-A cable, not USB-C to USB-C. The reason was two missing five point one kilo-ohm resistors near the receptacle. A compliant USB-C power source keeps power off until it detects those resistors, while USB-A always supplies five volts, so the non-compliant device never turned on.",
+      "visual": 0
+    },
+    {
+      "say": "Adapters are another trap. USB-C has two sets of high-speed pins, one per orientation, while USB-A has one, so passive adapters wire only one side. In the wrong orientation, a hub falls back to USB 2.0 at four hundred eighty megabits per second instead of five gigabits, capping a gigabit Ethernet dongle around three hundred megabits. Fixing orientation then created radio interference with a nearby two point four gigahertz keyboard dongle, a documented USB 3 problem.",
+      "visual": 1,
+      "stat": "480 Mbps",
+      "statLabel": "USB 2.0 fallback speed"
+    },
+    {
+      "say": "The post also warns that some adapters can create a dangerous A-to-A cable connecting two five-volt sources, splitters break power negotiation, and extension cables are out of spec. Why it matters is that one connector does not mean one capability. Watch specifications, not just plug shape, when buying cables and adapters.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

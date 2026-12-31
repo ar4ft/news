@@ -1,0 +1,19 @@
+{
+  "hook": "RSS might be best social network",
+  "hookText": "RSS might be best social network",
+  "beats": [
+    {
+      "say": "All social networks are bad, this argument goes, partly because a town square the size of the entire human race is not something people are designed for.",
+      "visual": 0
+    },
+    {
+      "say": "RSS offers the opposite: you choose sources, read in your own client, and no algorithm ranks you against everyone else. It is a protocol, not a platform, so nobody owns the feed.",
+      "visual": 1
+    },
+    {
+      "say": "That makes it a quiet case for smaller, user-controlled reading over engagement feeds.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

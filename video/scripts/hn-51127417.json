@@ -1,0 +1,19 @@
+{
+  "hook": "iOS installs over air, no VPN",
+  "hookText": "iOS installs over air, no VPN",
+  "beats": [
+    {
+      "say": "This open-source tool ships signed iOS, CarPlay, and WidgetKit builds directly to a registered iPhone over the air using Cloudflare Workers.",
+      "visual": 0
+    },
+    {
+      "say": "No VPN, no storage bucket, no twenty-five mebibyte app ceiling, and no waiting fifteen to thirty minutes for TestFlight processing.",
+      "visual": 1
+    },
+    {
+      "say": "A passcode gate and ephemeral tickets protect the download. Installing on a real device over cellular, even with the Mac lid closed, removes a familiar testing bottleneck.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

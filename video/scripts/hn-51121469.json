@@ -1,0 +1,19 @@
+{
+  "hook": "Withings reverses GrapheneOS ban",
+  "hookText": "Withings reverses GrapheneOS ban",
+  "beats": [
+    {
+      "say": "Withings has reversed its banning of GrapheneOS after pressure from users.",
+      "visual": 0
+    },
+    {
+      "say": "For a wearables company, blocking a privacy-focused phone system cuts directly against customers who chose its devices for health data. Reversing the ban restores access for those users.",
+      "visual": 1
+    },
+    {
+      "say": "Watch whether the reversal is permanent and clearly documented. Health devices collect sensitive data, so the phone system they pair with is part of the product, not an afterthought for privacy-conscious owners.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

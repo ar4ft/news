@@ -1,0 +1,19 @@
+{
+  "hook": "Swift property wrappers, write once, reuse",
+  "hookText": "Swift property wrappers, write once, reuse",
+  "beats": [
+    {
+      "say": "Swift's propertyWrapper lets you write logic once and reuse it everywhere a property needs the same behaviour.",
+      "visual": 0
+    },
+    {
+      "say": "Instead of repeating validation, storage, or transformation code, you wrap it in a type and annotate.",
+      "visual": 1
+    },
+    {
+      "say": "A small language feature that removes a lot of boilerplate. It is the kind of abstraction that pays off across a whole codebase, not just one screen. Reuse beats repetition.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

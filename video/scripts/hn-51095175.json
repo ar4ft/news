@@ -1,0 +1,19 @@
+{
+  "hook": "Cheap WiFi chip measures distance precisely",
+  "hookText": "Cheap WiFi chip measures distance precisely",
+  "beats": [
+    {
+      "say": "The ESP32-C3 has an undocumented feature timestamping WiFi packets with about one point five nanosecond accuracy.",
+      "visual": 0
+    },
+    {
+      "say": "Espressif only exposes it internally for WiFi fine timing measurement, so researchers built a third-party library exposing timestamps directly for custom distance protocols.",
+      "visual": 1
+    },
+    {
+      "say": "A cheap chip gains a precise ranging tool its maker never advertised. Precise timestamps open experiments in indoor positioning and custom ranging protocols on inexpensive hardware.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Open model sees, hears, speaks, acts",
+  "hookText": "Open model sees, hears, speaks, acts",
+  "beats": [
+    {
+      "say": "OpenBMB has released MiniCPM-o 5.5 as open weights under Apache 2.0. It is built on a thirty-five billion parameter mixture-of-experts architecture, with about three billion active, and it continuously processes live video and audio while speaking, reasoning, and executing tools.",
+      "visual": 0
+    },
+    {
+      "say": "The key idea is full-duplex interaction extended to tool use. Time-division multiplexing interleaves perception, speech generation, reasoning, and tool execution on one timeline, so it keeps watching and conversing while a tool runs, and adapts when you interrupt. OpenBMB reports eighty-six point four on the full-duplex test FDB version 1.5, ahead of the eighty point one it lists for GPT-Live-1.",
+      "visual": 1
+    },
+    {
+      "say": "Scheduling and quantization cut memory use by eighty-two percent, from forty-two point four gibibytes to seven point five eight, and decision delay from two point two eight seconds to zero point eight eight. That brings real-time use to an M4 iPad, and a desktop companion can hand longer jobs to coding agents in the background. Watch whether open full-duplex agents hold up outside the maker's benchmarks. The weights and code are on Hugging Face, so developers can test interruption, tool use, and latency themselves rather than trusting a launch video.",
+      "visual": 2,
+      "stat": "82%",
+      "statLabel": "memory reduction reported"
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "Cheaper model, three tries, beats frontier",
+  "hookText": "Cheaper model, three tries, beats frontier",
+  "beats": [
+    {
+      "say": "Suppose you have ten dollars to solve a hard programming problem. On Terminal-Bench 4.1, the best single attempt at that price looks like a frontier model. But this analysis asks why compare single attempts when some models cost orders of magnitude more than others.",
+      "visual": 0
+    },
+    {
+      "say": "Pass at k is the probability that at least one of k independent solutions passes. Kimi K3.1 Pro scores fifty-nine point seven percent pass at one, at three dollars twenty-nine per task, against sixty-eight point two percent for GPT-6.3 Astra at five dollars one. Yet Kimi dominates for two or more attempts, and its pass at five is eighty-four point eight percent, the highest of any model at any price up to five attempts. Astra aces more tasks consistently but completely flunks seventeen; Kimi solved all but ten at least once.",
+      "visual": 1,
+      "stat": "84.8%",
+      "statLabel": "Kimi pass at five on Terminal-Bench 4.1"
+    },
+    {
+      "say": "The mechanism is diversity: extra attempts amplify tasks where a model has any chance, so inconsistent breadth can beat consistent narrowness. That suggests training and sampling for diversity, not only single-attempt scores. Watch whether harnesses start buying several cheap attempts and selecting the best, instead of one expensive call.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

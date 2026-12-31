@@ -1,0 +1,19 @@
+{
+  "hook": "Linux 7.5 speeds memory mapping",
+  "hookText": "Linux 7.5 speeds memory mapping",
+  "beats": [
+    {
+      "say": "Linux 7.5 is speeding up ioremap, vmalloc, and vmap using contiguous memory.",
+      "visual": 0
+    },
+    {
+      "say": "These are core kernel paths for mapping memory, so improvements there can benefit drivers and systems broadly.",
+      "visual": 1
+    },
+    {
+      "say": "Watch benchmark results as the release approaches. Kernel memory mapping sits underneath drivers, filesystems, and virtualisation, so small gains can spread widely across workloads. Phoronix is tracking the change as Linux 7.5 development continues, and benchmark results will show where the improvement actually lands in practice.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

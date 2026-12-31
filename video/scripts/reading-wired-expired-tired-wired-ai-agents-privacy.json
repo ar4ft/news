@@ -1,0 +1,19 @@
+{
+  "hook": "AI agents break privacy differently",
+  "hookText": "AI agents break privacy differently",
+  "beats": [
+    {
+      "say": "Targeted advertising tracked clicks and taps, but AI agents complete tasks on your behalf across services.",
+      "visual": 0
+    },
+    {
+      "say": "People are giving agents more data and dramatically more access than they ever granted tech giants, connecting email, messages, files, and social accounts, while memory tools pool profile information.",
+      "visual": 1
+    },
+    {
+      "say": "The richest dataset about you may now be your agent. Privacy settings designed for browsers were not designed for assistants that act across your whole digital life.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

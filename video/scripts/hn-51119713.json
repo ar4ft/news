@@ -1,0 +1,19 @@
+{
+  "hook": "Who gets Moon radio spectrum?",
+  "hookText": "Who gets Moon radio spectrum?",
+  "beats": [
+    {
+      "say": "In October and November 2027, about one hundred sixty countries meet in Shanghai for the World Radiocommunication Conference.",
+      "visual": 0
+    },
+    {
+      "say": "For the first time, they are expected to consider dedicated frequency bands for communication on and around the Moon, ahead of Artemis missions.",
+      "visual": 1
+    },
+    {
+      "say": "Lunar radio rules are being written before the traffic arrives. Spectrum decisions made in 2027 could shape lunar communications for decades, so operators are positioning early.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

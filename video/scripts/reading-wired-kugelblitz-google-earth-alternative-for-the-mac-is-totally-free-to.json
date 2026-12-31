@@ -1,0 +1,19 @@
+{
+  "hook": "Free Google Earth alternative for Mac",
+  "hookText": "Free Google Earth alternative for Mac",
+  "beats": [
+    {
+      "say": "Kugelblitz is a free Mac app with a three-dimensional globe you can zoom around, built entirely with the Mac in mind.",
+      "visual": 0
+    },
+    {
+      "say": "It runs smoothly on Apple Silicon, with satellite, topographical, and street maps, as Google Earth's desktop version heads toward shutdown in 2027.",
+      "visual": 1
+    },
+    {
+      "say": "A small free app fills a beloved niche. Zooming from orbit to a street still feels like magic, even decades after Google Earth launched.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

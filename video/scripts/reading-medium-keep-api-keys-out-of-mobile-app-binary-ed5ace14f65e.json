@@ -1,0 +1,19 @@
+{
+  "hook": "Keep API keys out of app binaries",
+  "hookText": "Keep API keys out of app binaries",
+  "beats": [
+    {
+      "say": "Every string in an APK or IPA can be read back out by anyone who downloads your app.",
+      "visual": 0
+    },
+    {
+      "say": "So decide which keys can ship, which must stay on a server, and how to fence both, while still shipping working features.",
+      "visual": 1
+    },
+    {
+      "say": "A mobile binary is a public document, not a safe. Treat anything shipped in the binary as published, and design server-side controls accordingly from the start.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

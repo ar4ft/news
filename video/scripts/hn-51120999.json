@@ -1,0 +1,21 @@
+{
+  "hook": "Ladybird browser finally lands on Windows",
+  "hookText": "Ladybird browser finally lands on Windows",
+  "beats": [
+    {
+      "say": "The Ladybird alpha is now available for Windows, starting with version 2026.53.0, after so many users kept asking that the team made it a priority ahead of its original plan. It joins the existing macOS and Linux builds, so the independent browser engine is now testable on all three major desktop platforms.",
+      "visual": 0,
+      "stat": "2026.53.0",
+      "statLabel": "first Windows alpha version"
+    },
+    {
+      "say": "This is a native Windows build with the same engine as the other platforms. It draws pages with Direct3D, decodes video on the GPU, and runs web content in a sandbox. It also integrates with Windows spell checking and media controls, can download and install its own updates, and for now it is for x64 PCs only.",
+      "visual": 1
+    },
+    {
+      "say": "The Windows version is the youngest of the three, so expect bugs the others do not have, and the team makes no promises about security in the alpha. You can report a broken site from inside the browser, and decide whether to send a crash report after a crash. Watch whether Windows feedback, across far more kinds of PCs than the team can test, closes the gap with macOS and Linux.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

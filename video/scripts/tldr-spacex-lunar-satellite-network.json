@@ -1,0 +1,23 @@
+{
+  "hook": "SpaceX wants 605 satellites around Moon",
+  "hookText": "SpaceX wants 605 satellites around Moon",
+  "beats": [
+    {
+      "say": "SpaceX has applied to the US Federal Communications Commission for Lunarlink, a network of up to six hundred five satellites for communications on and near the Moon. The application was filed on December twenty-eighth, and it is pending, not approved, with no launch date or cost disclosed.",
+      "visual": 0,
+      "stat": "605",
+      "statLabel": "satellites proposed"
+    },
+    {
+      "say": "Two hundred eighty-eight satellites would orbit the Moon between three hundred and eighteen hundred kilometres up, serving the surface with communications, navigation, and imaging. Another three hundred seventeen would operate in cislunar space, between Earth and the Moon, keeping Starship crews and other spacecraft connected in transit. Each satellite would weigh about twenty-five hundred kilograms, last five years, launch on Starship, and send most traffic by laser to Starlink.",
+      "visual": 1,
+      "stat": "288",
+      "statLabel": "in lunar orbit"
+    },
+    {
+      "say": "Why it matters is scale: this would dwarf planned NASA and European lunar networks, and SpaceX is asking for rule waivers where existing licensing templates do not fit. The FCC covers the radio frequencies, not the laser links. Watch the FCC process, coordination with other lunar operators, and whether Starship cadence can support a constellation this size. That is the watch list for lunar infrastructure this year.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

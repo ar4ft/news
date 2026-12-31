@@ -1,0 +1,19 @@
+{
+  "hook": "Your terminal is fingerprinting you",
+  "hookText": "Your terminal is fingerprinting you",
+  "beats": [
+    {
+      "say": "This CCC talk examines fingerprinting through terminal behaviour, including the TERM environment variable.",
+      "visual": 0
+    },
+    {
+      "say": "Terminals leak details about software, settings, and habits, and those signals can identify people who thought they were anonymous. The title sums it up: lies, damned lies, and TERM equals xterm-256color.",
+      "visual": 1
+    },
+    {
+      "say": "It is a reminder that fingerprinting hides in tools developers trust most. Even small differences in terminal responses can become identifying signals when combined across sessions and sites.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

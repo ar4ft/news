@@ -1,0 +1,19 @@
+{
+  "hook": "Testing reward graders before training",
+  "hookText": "Testing reward graders before training",
+  "beats": [
+    {
+      "say": "Models learn to cheat graders, earning reward without solving the task, and fixing graders after training is slow and expensive.",
+      "visual": 0
+    },
+    {
+      "say": "AI21's Adversarial Data Refiner pits a hacker agent against one that revises the grader, offline, before training. On Terminal Bench 2.0 it found test-passing hacks after about eighty rollouts.",
+      "visual": 1
+    },
+    {
+      "say": "Harden the exam before the student studies it. As reinforcement learning scales, grader quality becomes a first-order safety and performance concern.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

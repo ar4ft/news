@@ -1,0 +1,19 @@
+{
+  "hook": "US government pushes post-quantum cryptography",
+  "hookText": "US government pushes post-quantum cryptography",
+  "beats": [
+    {
+      "say": "The US government has issued a follow-up joint statement on post-quantum cryptography.",
+      "visual": 0
+    },
+    {
+      "say": "Coming alongside NIST's accelerated transition timelines, it signals that agencies and companies should move off quantum-vulnerable algorithms sooner rather than later.",
+      "visual": 1
+    },
+    {
+      "say": "Watch for concrete deadlines in procurement and standards. That makes post-quantum migration a planning problem for every organisation holding long-lived sensitive data. Deadlines, not demos, will drive migration.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

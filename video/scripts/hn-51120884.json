@@ -1,0 +1,19 @@
+{
+  "hook": "How language models really predict words",
+  "hookText": "How language models really predict words",
+  "beats": [
+    {
+      "say": "This visual guide starts with a simple question: type the capital of France is, and how would a program answer Paris? A bigram model just looks up the current word and samples the next, so it cannot use earlier context. That is the problem transformers were built to solve.",
+      "visual": 0
+    },
+    {
+      "say": "Tokens become embeddings, then layer after layer updates them. Attention moves information between tokens, using queries and keys to decide how much each token takes from earlier ones, while rotary position embeddings encode word order. Causal masking stops a token seeing the future, softmax turns scores into weights, and values carry the information actually shared. A multilayer perceptron then processes each token, and residual connections let later layers build on earlier work.",
+      "visual": 1
+    },
+    {
+      "say": "The payoff is representation with context: an early layer can establish that the Eiffel Tower is in France, and a later layer can use that to find the capital. Why it matters is that this one mechanism, repeated across many layers, underlies modern language models. Watch the full guide if you want the matrices made intuitive, step by step.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

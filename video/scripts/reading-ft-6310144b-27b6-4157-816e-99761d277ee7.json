@@ -1,0 +1,19 @@
+{
+  "hook": "US urges faster encryption upgrade",
+  "hookText": "US urges faster encryption upgrade",
+  "beats": [
+    {
+      "say": "The US is urging companies to accelerate encryption upgrades, amid concerns AI will crack technology underpinning internet security.",
+      "visual": 0
+    },
+    {
+      "say": "The warning comes from the National Security Agency, aligning with NIST's faster post-quantum transition timelines.",
+      "visual": 1
+    },
+    {
+      "say": "Encryption migration is becoming an executive deadline, not a research project. Companies that wait for a quantum breakthrough announcement will already be too late to migrate calmly. Planning now beats panic later.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Chinese GPU claims 96 gigabytes VRAM",
+  "hookText": "Chinese GPU claims 96 gigabytes VRAM",
+  "beats": [
+    {
+      "say": "Moore Threads says its S180 graphics card offers ninety-six gigabytes of VRAM, with RTX 5080-class performance.",
+      "visual": 0
+    },
+    {
+      "say": "The company claims fifty-seven point six teraflops of FP32 and nine hundred twenty teraflops of dense FP4 for AI.",
+      "visual": 1
+    },
+    {
+      "say": "That memory capacity targets local AI as much as gaming. Independent benchmarks will matter, because headline teraflops rarely tell the whole performance story. Memory capacity is the headline for local models.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

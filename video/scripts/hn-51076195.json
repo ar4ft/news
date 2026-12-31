@@ -1,0 +1,19 @@
+{
+  "hook": "ARM once had hardware Java",
+  "hookText": "ARM once had hardware Java",
+  "beats": [
+    {
+      "say": "Jazelle was an obscure ARM feature for executing Java bytecode in hardware.",
+      "visual": 0
+    },
+    {
+      "say": "This dig explores how that hardware JVM worked and why it existed, from an era when phones ran Java applications and speed mattered more than flexibility.",
+      "visual": 1
+    },
+    {
+      "say": "It is a fossil of mobile computing, preserved in silicon history. It also shows how much performance pressure shaped early mobile hardware design decisions. Hardware history still surprises.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,21 @@
+{
+  "hook": "SpaceX reportedly trained Grok on Claude",
+  "hookText": "SpaceX reportedly trained Grok on Claude",
+  "beats": [
+    {
+      "say": "The New York Times reported that SpaceX engineers covertly used Anthropic models to train Grok for more than a year, using distillation, feeding one model's answers into another. Anthropic prohibits that in its terms without written permission, and most other labs do too.",
+      "visual": 0
+    },
+    {
+      "say": "After senior Anthropic leaders complained, SpaceX and Tesla staff were told access was disabled effective immediately last month, and projects involving hundreds of workers training Grok were shut down. One project reportedly aimed to collect a million step-by-step Claude coding examples, and capped out after about a hundred thousand samples. After an earlier January cutoff, some engineers reportedly used personal accounts and third-party services such as Blackbox AI.",
+      "visual": 1,
+      "stat": "1M",
+      "statLabel": "coding examples reportedly targeted"
+    },
+    {
+      "say": "Elon Musk disputed the significance, saying Grok trains on about one hundred thirty trillion tokens and calling the Anthropic examples microscopic, while saying he cut Anthropic off over tainted data. The twist is that Anthropic also relies on SpaceX compute, reportedly up to about one hundred twenty billion dollars through 2029. Watch whether audit rights, restored access, and the rules on distillation harden across rival labs.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

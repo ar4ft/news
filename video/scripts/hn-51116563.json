@@ -1,0 +1,19 @@
+{
+  "hook": "Seven reasons to switch to Julia",
+  "hookText": "Seven reasons to switch to Julia",
+  "beats": [
+    {
+      "say": "Julia is a free, open-source, high-level language, dynamically typed if you want, JIT compiled through LLVM, with functional influences and mutable structs.",
+      "visual": 0
+    },
+    {
+      "say": "The author tried C++, Rust, Python, R, and MATLAB for scientific computing, and argues none handles matrices, clarity, and speed as effortlessly.",
+      "visual": 1
+    },
+    {
+      "say": "Seven opinionated reasons, starting with one-based indexing. For numerical work, language design details like indexing and broadcasting shape everyday code clarity.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

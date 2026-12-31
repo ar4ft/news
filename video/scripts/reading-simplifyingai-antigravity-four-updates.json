@@ -1,0 +1,19 @@
+{
+  "hook": "Google adds four Antigravity updates",
+  "hookText": "Google adds four Antigravity updates",
+  "beats": [
+    {
+      "say": "Google rolled out four updates to Antigravity, its agent app, live for personal accounts on web and in the latest app.",
+      "visual": 0
+    },
+    {
+      "say": "An enhanced file viewer previews HTML, charts, tables, Markdown, and notebooks. You can fork a remote session into a second sandbox, use interactive MCP apps in web chats, and sync marketplace plugins across desktop and web.",
+      "visual": 1
+    },
+    {
+      "say": "Agents produce more than text; now you can inspect it properly.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

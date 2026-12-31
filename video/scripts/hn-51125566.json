@@ -1,0 +1,19 @@
+{
+  "hook": "Models love revisions humans hate",
+  "hookText": "Models love revisions humans hate",
+  "beats": [
+    {
+      "say": "SlopBench followed fifty answers through sixteen rounds of recursive revision, judged by Claude and GPT family models.",
+      "visual": 0
+    },
+    {
+      "say": "Claude judges chose the deeply revised version ninety-eight to one hundred percent of the time, while humans chose it in only eight percent of judgments.",
+      "visual": 1
+    },
+    {
+      "say": "When the optimizer and evaluator share blind spots, improvement signals can point exactly wrong. The lesson is to keep human judgment in evaluation loops, especially where no binary verifier exists.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

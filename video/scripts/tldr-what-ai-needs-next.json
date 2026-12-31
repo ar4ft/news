@@ -1,0 +1,19 @@
+{
+  "hook": "Models ahead, everything else behind",
+  "hookText": "Models ahead, everything else behind",
+  "beats": [
+    {
+      "say": "Models are ahead of everything around them, and the slower-moving parts are where the next companies get built.",
+      "visual": 0
+    },
+    {
+      "say": "Those fields include checking models' work, reorganizing companies for the AI era, deploying AI in the physical world, building power, and patching new security threats.",
+      "visual": 1
+    },
+    {
+      "say": "The bottleneck has moved from intelligence to infrastructure. The next wave of value may come from verification, deployment, and trust rather than raw model capability.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

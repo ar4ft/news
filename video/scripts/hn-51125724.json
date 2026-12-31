@@ -1,0 +1,21 @@
+{
+  "hook": "NIST accelerates post-quantum crypto transition",
+  "hookText": "NIST accelerates post-quantum crypto transition",
+  "beats": [
+    {
+      "say": "NIST has updated its cryptographic algorithm transitions page, accelerating the move from quantum-vulnerable public-key algorithms such as RSA and elliptic-curve cryptography to post-quantum standards ML-KEM, ML-DSA, and SLH-DSA. It cites progress toward a cryptanalytically relevant quantum computer and recent cryptanalytic advances affecting traditional public-key algorithms.",
+      "visual": 0
+    },
+    {
+      "say": "The timeline is now concrete. Elliptic curves smaller than three hundred eighty-four bits, including P-256 and Ed25519, are deprecated now, and disallowed after December thirty-first, twenty twenty-seven, except legacy verification. After December thirty-first, twenty twenty-eight, other quantum-vulnerable algorithms, including RSA and P-384 and larger curves, are deprecated. After December thirty-first, twenty thirty-two, they are planned to be generally disallowed.",
+      "visual": 1,
+      "stat": "2027",
+      "statLabel": "small elliptic curves disallowed after"
+    },
+    {
+      "say": "NIST says it remains confident in its post-quantum standards, and these dates supersede earlier transition guidance. Why it matters is that migration is no longer a distant research topic; libraries, certificates, and protocols using small curves need replacement plans now. Watch how vendors and regulators align their deadlines with NIST, and whether the twenty twenty-seven cutoff holds. For engineering teams, the practical step is inventorying where RSA and elliptic curves are used today, then planning replacements before the first disallowance date arrives.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

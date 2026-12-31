@@ -1,0 +1,19 @@
+{
+  "hook": "Card skimmer hides in icon",
+  "hookText": "Card skimmer hides in icon",
+  "beats": [
+    {
+      "say": "A card skimmer hid inside an icon, using an invisible one-pixel image that runs a supposed font as JavaScript.",
+      "visual": 0
+    },
+    {
+      "say": "It hides the real Stripe form, shows a fake one, steals card data, then completes payment through Stripe, so customers still get their orders.",
+      "visual": 1
+    },
+    {
+      "say": "Nobody notices, which is exactly the point of the attack. Checkout pages deserve the same scrutiny as login pages, because payment data is the prize.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

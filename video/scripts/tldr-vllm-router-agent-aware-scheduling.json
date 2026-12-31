@@ -1,0 +1,19 @@
+{
+  "hook": "Scheduling whole agent sessions, not requests",
+  "hookText": "Scheduling whole agent sessions, not requests",
+  "beats": [
+    {
+      "say": "vLLM-Router, the routing layer for vLLM inference clusters, can now schedule a coding agent's whole multi-turn session as one program.",
+      "visual": 0
+    },
+    {
+      "say": "Treating the session as a unit should help routing respect context and continuity across turns, instead of treating each request alone.",
+      "visual": 1
+    },
+    {
+      "say": "Inference infrastructure is adapting to agents, not just prompts. Agent workloads are multi-turn by nature, so schedulers need to think in sessions and programs.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

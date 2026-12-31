@@ -1,0 +1,19 @@
+{
+  "hook": "Where math symbols first appeared",
+  "hookText": "Where math symbols first appeared",
+  "beats": [
+    {
+      "say": "Open an algebra book before 1550 and there is no equals sign, no plus in Euclid, and no pi in Archimedes.",
+      "visual": 0
+    },
+    {
+      "say": "This piece visits seventeen original pages where symbols first appeared, from plus and minus in 1489, through Recorde's equals sign in 1557, to the contour integral of 1917.",
+      "visual": 1
+    },
+    {
+      "say": "Mathematics was done in sentences for most of its history. Each sign began as someone's shortcut, usually apologising for the liberty, before becoming universal notation.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

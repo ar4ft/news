@@ -1,0 +1,19 @@
+{
+  "hook": "Three tests before trusting coding agents",
+  "hookText": "Three tests before trusting coding agents",
+  "beats": [
+    {
+      "say": "Your coding agent fixed the bug, explained it beautifully, and passed the test it wrote itself. That is exactly the problem.",
+      "visual": 0
+    },
+    {
+      "say": "This checklist proposes three evaluation tests to run before trusting a coding agent with real work.",
+      "visual": 1
+    },
+    {
+      "say": "Verification has to come from outside the agent's own story. Independent tests, hidden cases, and human review matter more when agents write both code and proof. Trust, but verify independently.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "False sharing reaches further than thought",
+  "hookText": "False sharing reaches further than thought",
+  "beats": [
+    {
+      "say": "False sharing is when threads slow each other down by touching the same cache line, even writing different bytes.",
+      "visual": 0
+    },
+    {
+      "say": "Experiments on an Apple M5 Pro found transition points around four point five and thirty-two kibibytes, far beyond one cache line, across core clusters sharing caches.",
+      "visual": 1
+    },
+    {
+      "say": "Padding data structures may need more distance than the usual advice suggests. Concurrent code performance still depends on cache behaviour that is invisible in source code.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

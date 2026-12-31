@@ -1,0 +1,23 @@
+{
+  "hook": "Telegram open-sources tiny on-device speech recognition",
+  "hookText": "Telegram open-sources tiny on-device speech recognition",
+  "beats": [
+    {
+      "say": "Telegram has opened TinyASR, the speech-to-text model it trained for its own apps, for anyone to use free under the Apache 2.0 license. It runs on phone, computer, or browser, covers seventy-five languages, and keeps audio on the device instead of sending it to a server.",
+      "visual": 0,
+      "stat": "75",
+      "statLabel": "languages covered"
+    },
+    {
+      "say": "Each language pack is only about thirty to thirty-eight mebibytes, using roughly one hundred mebibytes of memory. Telegram reports about thirty-nine times real-time speed on a Galaxy Z Fold7, and about one hundred twenty times real-time on Apple Silicon. Output includes punctuation, capitals, word timestamps, and paragraph breaks, with live captioning and a separate four-mebibyte model that identifies which of seventy-eight languages is being spoken.",
+      "visual": 1,
+      "stat": "39x",
+      "statLabel": "real-time speed on Galaxy Z Fold7"
+    },
+    {
+      "say": "On the FLEURS test, its English word error rate is seven point eight percent, against eleven point six for Google ML Kit and seven point four for Apple Speech, though accuracy varies by language. Why it matters is bundling: packs this small can ship inside an app, commercially, with no connection or per-request cost. Watch real-world accuracy in your language before building on it.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

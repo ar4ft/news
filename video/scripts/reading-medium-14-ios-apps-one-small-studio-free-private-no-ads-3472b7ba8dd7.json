@@ -1,0 +1,19 @@
+{
+  "hook": "Fourteen iOS apps, no ads, no tracking",
+  "hookText": "Fourteen iOS apps, no ads, no tracking",
+  "beats": [
+    {
+      "say": "One small studio in Germany builds fourteen private iOS apps and games with no ads, no tracking, and no dark patterns.",
+      "visual": 0
+    },
+    {
+      "say": "It is a counter-model to subscription-heavy, data-hungry app economics: small, private, and free.",
+      "visual": 1
+    },
+    {
+      "say": "Watch whether that model can sustain a studio. Small private apps are also a reminder that useful software does not require surveillance advertising. That deserves attention.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
