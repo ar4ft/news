@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.741
+Scheduling whole agent
+
+00:00:01.553 --> 00:00:03.274
+sessions not requests
+
+00:00:03.798 --> 00:00:04.977
+vLLM-Router
+
+00:00:05.024 --> 00:00:05.991
+the routing layer
+
+00:00:05.803 --> 00:00:07.135
+for vLLM inference
+
+00:00:06.947 --> 00:00:07.713
+clusters
+
+00:00:07.819 --> 00:00:08.809
+can now schedule
+
+00:00:08.621 --> 00:00:09.670
+a coding agent's
+
+00:00:09.482 --> 00:00:11.062
+whole multi-turn session
+
+00:00:10.944 --> 00:00:12.170
+as one program
+
+00:00:12.694 --> 00:00:13.778
+Treating the session
+
+00:00:13.590 --> 00:00:14.415
+as a unit
+
+00:00:14.239 --> 00:00:15.158
+should help routing
+
+00:00:14.970 --> 00:00:16.502
+respect context and
+
+00:00:16.326 --> 00:00:17.941
+continuity across turns
+
+00:00:18.107 --> 00:00:19.274
+instead of treating
+
+00:00:19.097 --> 00:00:20.382
+each request alone
+
+00:00:20.918 --> 00:00:22.333
+Inference infrastructure
+
+00:00:22.156 --> 00:00:23.158
+is adapting to
+
+00:00:22.970 --> 00:00:23.677
+agents
+
+00:00:23.736 --> 00:00:25.151
+not just prompts
+
+00:00:25.290 --> 00:00:26.516
+Agent workloads are
+
+00:00:26.328 --> 00:00:27.825
+multi-turn by nature
+
+00:00:27.932 --> 00:00:29.228
+so schedulers need
+
+00:00:29.040 --> 00:00:29.724
+to think in
+
+00:00:29.535 --> 00:00:31.080
+sessions and programs
+
+00:00:31.614 --> 00:00:32.628
+Full story on
+
+00:00:32.439 --> 00:00:33.335
+the dashboard

@@ -1,0 +1,223 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.611
+GitHub alternatives
+
+00:00:01.423 --> 00:00:02.449
+built for agent
+
+00:00:02.260 --> 00:00:02.826
+load
+
+00:00:03.366 --> 00:00:04.698
+GitHub reliability
+
+00:00:04.510 --> 00:00:05.547
+has been terrible
+
+00:00:05.359 --> 00:00:06.054
+this year
+
+00:00:06.267 --> 00:00:07.139
+dipping below a
+
+00:00:06.951 --> 00:00:07.870
+single nine
+
+00:00:08.130 --> 00:00:09.332
+meaning outages about
+
+00:00:09.144 --> 00:00:10.052
+ten percent of
+
+00:00:09.864 --> 00:00:10.535
+the time
+
+00:00:10.819 --> 00:00:11.915
+roughly three days
+
+00:00:11.727 --> 00:00:12.328
+a month
+
+00:00:12.411 --> 00:00:13.884
+with availability still
+
+00:00:13.696 --> 00:00:15.453
+below ninety-five percent
+
+00:00:15.592 --> 00:00:16.582
+The cause this
+
+00:00:16.394 --> 00:00:17.608
+analysis argues
+
+00:00:17.715 --> 00:00:18.752
+is a tenfold
+
+00:00:18.564 --> 00:00:19.660
+or more increase
+
+00:00:19.472 --> 00:00:20.591
+in agent-generated
+
+00:00:20.403 --> 00:00:21.641
+code that GitHub
+
+00:00:21.453 --> 00:00:22.844
+was unprepared for
+
+00:00:23.374 --> 00:00:24.612
+Few alternatives are
+
+00:00:24.424 --> 00:00:25.213
+performant
+
+00:00:25.273 --> 00:00:26.168
+built for ten
+
+00:00:25.980 --> 00:00:26.923
+to one hundred
+
+00:00:26.735 --> 00:00:28.126
+times agentic load
+
+00:00:28.150 --> 00:00:29.517
+and proven hosting
+
+00:00:29.329 --> 00:00:30.744
+large repositories
+
+00:00:30.883 --> 00:00:31.755
+Entire
+
+00:00:31.803 --> 00:00:33.099
+founded by GitHub's
+
+00:00:32.911 --> 00:00:34.184
+last CEO Thomas
+
+00:00:33.996 --> 00:00:34.574
+Dohmke
+
+00:00:34.692 --> 00:00:35.364
+is called the
+
+00:00:35.175 --> 00:00:36.673
+most serious contender
+
+00:00:36.897 --> 00:00:38.453
+GitHub-compatible mirroring
+
+00:00:38.654 --> 00:00:39.845
+a reinvented pull
+
+00:00:39.657 --> 00:00:41.083
+request called Trails
+
+00:00:41.119 --> 00:00:42.062
+and more than
+
+00:00:41.874 --> 00:00:43.182
+four hundred pushes
+
+00:00:42.994 --> 00:00:43.760
+per second
+
+00:00:43.937 --> 00:00:45.187
+around ten times
+
+00:00:44.999 --> 00:00:46.059
+faster than other
+
+00:00:45.871 --> 00:00:47.097
+alternatives listed
+
+00:00:47.239 --> 00:00:48.819
+Anthropic built Scion
+
+00:00:48.631 --> 00:00:49.857
+and OpenAI built
+
+00:00:49.668 --> 00:00:51.177
+Pando in-house after
+
+00:00:50.989 --> 00:00:52.074
+outgrowing GitHub
+
+00:00:52.121 --> 00:00:52.875
+but both are
+
+00:00:52.687 --> 00:00:53.441
+closed
+
+00:00:53.966 --> 00:00:55.180
+Other options carry
+
+00:00:54.992 --> 00:00:55.628
+limits
+
+00:00:55.758 --> 00:00:56.890
+Pierre was acquired
+
+00:00:56.702 --> 00:00:57.716
+by OpenAI
+
+00:00:57.846 --> 00:00:59.201
+Cursor Origin is
+
+00:00:59.049 --> 00:01:00.239
+early beta without
+
+00:01:00.086 --> 00:01:01.466
+enterprise controls
+
+00:01:01.572 --> 00:01:02.881
+Cloudflare Artifacts
+
+00:01:02.692 --> 00:01:03.730
+has no user
+
+00:01:03.541 --> 00:01:05.227
+interface and Codeberg
+
+00:01:05.039 --> 00:01:07.067
+restricts mostly AI-generated
+
+00:01:06.879 --> 00:01:07.739
+projects
+
+00:01:07.878 --> 00:01:08.868
+Why it matters
+
+00:01:08.739 --> 00:01:09.635
+is that source
+
+00:01:09.447 --> 00:01:10.791
+control is becoming
+
+00:01:10.650 --> 00:01:11.887
+agent infrastructure
+
+00:01:11.982 --> 00:01:12.949
+not just human
+
+00:01:12.760 --> 00:01:13.786
+collaboration
+
+00:01:13.928 --> 00:01:15.307
+Watch whether Entire
+
+00:01:15.119 --> 00:01:16.203
+and peers prove
+
+00:01:16.015 --> 00:01:17.760
+reliability at enterprise
+
+00:01:17.572 --> 00:01:18.184
+scale
+
+00:01:18.726 --> 00:01:19.740
+Full story on
+
+00:01:19.551 --> 00:01:20.447
+the dashboard

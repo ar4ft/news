@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.529
+Seven reasons to
+
+00:00:01.341 --> 00:00:02.602
+switch to Julia
+
+00:00:03.126 --> 00:00:04.092
+Julia is a
+
+00:00:03.904 --> 00:00:05.307
+free open-source
+
+00:00:05.390 --> 00:00:06.498
+high-level language
+
+00:00:06.475 --> 00:00:07.666
+dynamically typed if
+
+00:00:07.477 --> 00:00:08.090
+you want
+
+00:00:08.244 --> 00:00:09.564
+JIT compiled through
+
+00:00:09.459 --> 00:00:10.460
+LLVM
+
+00:00:10.543 --> 00:00:12.182
+with functional influences
+
+00:00:11.994 --> 00:00:13.515
+and mutable structs
+
+00:00:14.038 --> 00:00:15.016
+The author tried
+
+00:00:14.828 --> 00:00:15.865
+C++
+
+00:00:15.972 --> 00:00:16.608
+Rust
+
+00:00:16.679 --> 00:00:17.516
+Python
+
+00:00:17.576 --> 00:00:19.038
+R and MATLAB
+
+00:00:18.849 --> 00:00:20.276
+for scientific computing
+
+00:00:20.276 --> 00:00:21.431
+and argues none
+
+00:00:21.243 --> 00:00:22.587
+handles matrices
+
+00:00:22.670 --> 00:00:24.250
+clarity and speed
+
+00:00:24.062 --> 00:00:25.158
+as effortlessly
+
+00:00:25.694 --> 00:00:27.380
+Seven opinionated reasons
+
+00:00:27.463 --> 00:00:28.830
+starting with one-based
+
+00:00:28.642 --> 00:00:29.467
+indexing
+
+00:00:29.606 --> 00:00:30.856
+For numerical work
+
+00:00:30.951 --> 00:00:32.589
+language design details
+
+00:00:32.401 --> 00:00:33.721
+like indexing and
+
+00:00:33.533 --> 00:00:34.818
+broadcasting shape
+
+00:00:34.748 --> 00:00:36.257
+everyday code clarity
+
+00:00:36.798 --> 00:00:37.812
+Full story on
+
+00:00:37.623 --> 00:00:38.519
+the dashboard

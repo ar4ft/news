@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.576
+Cheap WiFi chip
+
+00:00:01.388 --> 00:00:03.274
+measures distance precisely
+
+00:00:03.798 --> 00:00:06.356
+The ESP32-C3 has
+
+00:00:06.168 --> 00:00:07.736
+an undocumented feature
+
+00:00:07.548 --> 00:00:09.399
+timestamping WiFi packets
+
+00:00:09.482 --> 00:00:10.331
+with about one
+
+00:00:10.142 --> 00:00:11.463
+point five nanosecond
+
+00:00:11.274 --> 00:00:12.135
+accuracy
+
+00:00:12.670 --> 00:00:14.320
+Espressif only exposes
+
+00:00:14.132 --> 00:00:15.205
+it internally for
+
+00:00:15.017 --> 00:00:16.195
+WiFi fine timing
+
+00:00:16.007 --> 00:00:16.714
+measurement
+
+00:00:16.856 --> 00:00:18.200
+so researchers built
+
+00:00:18.083 --> 00:00:19.415
+a third-party library
+
+00:00:19.227 --> 00:00:20.688
+exposing timestamps
+
+00:00:20.500 --> 00:00:21.809
+directly for custom
+
+00:00:21.620 --> 00:00:22.905
+distance protocols
+
+00:00:23.438 --> 00:00:24.298
+A cheap chip
+
+00:00:24.110 --> 00:00:25.195
+gains a precise
+
+00:00:25.006 --> 00:00:26.020
+ranging tool its
+
+00:00:25.832 --> 00:00:27.376
+maker never advertised
+
+00:00:27.515 --> 00:00:28.871
+Precise timestamps
+
+00:00:28.742 --> 00:00:29.932
+open experiments in
+
+00:00:29.744 --> 00:00:30.935
+indoor positioning
+
+00:00:30.747 --> 00:00:32.008
+and custom ranging
+
+00:00:31.820 --> 00:00:33.753
+protocols on inexpensive
+
+00:00:33.565 --> 00:00:34.296
+hardware
+
+00:00:34.830 --> 00:00:35.844
+Full story on
+
+00:00:35.655 --> 00:00:36.551
+the dashboard

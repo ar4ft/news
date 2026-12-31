@@ -2,6 +2,273 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51095175",
+      "feedId": "hn:51095175",
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@a1a152537f0c967328aab07d8ba78136bd56baa2/hn-51095175.mp4",
+      "poster": "media/videos/hn-51095175.jpg",
+      "captions": "media/videos/hn-51095175.vtt",
+      "duration": 37.58,
+      "transcript": "Cheap WiFi chip measures distance precisely The ESP32-C3 has an undocumented feature timestamping WiFi packets with about one point five nanosecond accuracy. Espressif only exposes it internally for WiFi fine timing measurement, so researchers built a third-party library exposing timestamps directly for custom distance protocols. A cheap chip gains a precise ranging tool its maker never advertised. Precise timestamps open experiments in indoor positioning and custom ranging protocols on inexpensive hardware. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:44:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51116563",
+      "feedId": "hn:51116563",
+      "title": "Why I love Julia",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@3b6259b05064060fd0831254fe0a490ba736db06/hn-51116563.mp4",
+      "poster": "media/videos/hn-51116563.jpg",
+      "captions": "media/videos/hn-51116563.vtt",
+      "duration": 39.55,
+      "transcript": "Seven reasons to switch to Julia Julia is a free, open-source, high-level language, dynamically typed if you want, JIT compiled through LLVM, with functional influences and mutable structs. The author tried C++, Rust, Python, R, and MATLAB for scientific computing, and argues none handles matrices, clarity, and speed as effortlessly. Seven opinionated reasons, starting with one-based indexing. For numerical work, language design details like indexing and broadcasting shape everyday code clarity. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:44:13Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to",
+      "feedId": "reading:wired-kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use",
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@880e2e049a1774dad60bbcb3e17ac31d8c54e8f0/reading-wired-kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to.mp4",
+      "poster": "media/videos/reading-wired-kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to.jpg",
+      "captions": "media/videos/reading-wired-kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to.vtt",
+      "duration": 32.97,
+      "transcript": "Free Google Earth alternative for Mac Kugelblitz is a free Mac app with a three-dimensional globe you can zoom around, built entirely with the Mac in mind. It runs smoothly on Apple Silicon, with satellite, topographical, and street maps, as Google Earth's desktop version heads toward shutdown in 2027. A small free app fills a beloved niche. Zooming from orbit to a street still feels like magic, even decades after Google Earth launched. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:43:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-expired-tired-wired-ai-agents-privacy",
+      "feedId": "reading:wired-expired-tired-wired-ai-agents-privacy",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@4bdbb6728e125d8a6561777da383db5eef1fc8c9/reading-wired-expired-tired-wired-ai-agents-privacy.mp4",
+      "poster": "media/videos/reading-wired-expired-tired-wired-ai-agents-privacy.jpg",
+      "captions": "media/videos/reading-wired-expired-tired-wired-ai-agents-privacy.vtt",
+      "duration": 34.99,
+      "transcript": "AI agents break privacy differently Targeted advertising tracked clicks and taps, but AI agents complete tasks on your behalf across services. People are giving agents more data and dramatically more access than they ever granted tech giants, connecting email, messages, files, and social accounts, while memory tools pool profile information. The richest dataset about you may now be your agent. Privacy settings designed for browsers were not designed for assistants that act across your whole digital life. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:42:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-what-ai-needs-next",
+      "feedId": "tldr:what-ai-needs-next",
+      "title": "What AI needs next",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.mixtureofexperts.co/p/what-ai-needs-next",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@c95e31b17e28a7758c9ef7ebfaba7ec72181eb41/tldr-what-ai-needs-next.mp4",
+      "poster": "media/videos/tldr-what-ai-needs-next.jpg",
+      "captions": "media/videos/tldr-what-ai-needs-next.vtt",
+      "duration": 33.47,
+      "transcript": "Models ahead, everything else behind Models are ahead of everything around them, and the slower-moving parts are where the next companies get built. Those fields include checking models' work, reorganizing companies for the AI era, deploying AI in the physical world, building power, and patching new security threats. The bottleneck has moved from intelligence to infrastructure. The next wave of value may come from verification, deployment, and trust rather than raw model capability. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:42:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-spacex-lunar-satellite-network",
+      "feedId": "tldr:spacex-lunar-satellite-network",
+      "title": "SpaceX asks to launch satellite network for Moon communications",
+      "source": "TLDR",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@a24f014c059c7e0be77ad127e99594dab6c9723c/tldr-spacex-lunar-satellite-network.mp4",
+      "poster": "media/videos/tldr-spacex-lunar-satellite-network.jpg",
+      "captions": "media/videos/tldr-spacex-lunar-satellite-network.vtt",
+      "duration": 79.46,
+      "transcript": "SpaceX wants 605 satellites around Moon SpaceX has applied to the US Federal Communications Commission for Lunarlink, a network of up to six hundred five satellites for communications on and near the Moon. The application was filed on December twenty-eighth, and it is pending, not approved, with no launch date or cost disclosed. Two hundred eighty-eight satellites would orbit the Moon between three hundred and eighteen hundred kilometres up, serving the surface with communications, navigation, and imaging. Another three hundred seventeen would operate in cislunar space, between Earth and the Moon, keeping Starship crews and other spacecraft connected in transit. Each satellite would weigh about twenty-five hundred kilograms, last five years, launch on Starship, and send most traffic by laser to Starlink. Why it matters is scale: this would dwarf planned NASA and European lunar networks, and SpaceX is asking for rule waivers where existing licensing templates do not fit. The FCC covers the radio frequencies, not the laser links. Watch the FCC process, coordination with other lunar operators, and whether Starship cadence can support a constellation this size. That is the watch list f",
+      "createdAt": "2026-12-31T02:41:33Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-github-alternatives-for-the-ai-era",
+      "feedId": "tldr:github-alternatives-for-the-ai-era",
+      "title": "GitHub alternatives for the \"AI era\"",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@1a226d262329127af3faf1d164a8859e52c5b8f2/tldr-github-alternatives-for-the-ai-era.mp4",
+      "poster": "media/videos/tldr-github-alternatives-for-the-ai-era.jpg",
+      "captions": "media/videos/tldr-github-alternatives-for-the-ai-era.vtt",
+      "duration": 81.47,
+      "transcript": "GitHub alternatives built for agent load GitHub reliability has been terrible this year, dipping below a single nine, meaning outages about ten percent of the time, roughly three days a month, with availability still below ninety-five percent. The cause, this analysis argues, is a tenfold or more increase in agent-generated code that GitHub was unprepared for. Few alternatives are performant, built for ten to one hundred times agentic load, and proven hosting large repositories. Entire, founded by GitHub's last CEO Thomas Dohmke, is called the most serious contender: GitHub-compatible mirroring, a reinvented pull request called Trails, and more than four hundred pushes per second, around ten times faster than other alternatives listed. Anthropic built Scion and OpenAI built Pando in-house after outgrowing GitHub, but both are closed. Other options carry limits: Pierre was acquired by OpenAI, Cursor Origin is early beta without enterprise controls, Cloudflare Artifacts has no user interface, and Codeberg restricts mostly AI-generated projects. Why it matters is that source control is becoming agent infrastructure, not just human collaboration. Watch whether Entire and peers prove re",
+      "createdAt": "2026-12-31T02:40:20Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-origin-of-math-symbols",
+      "feedId": "reading:abakcus-origin-of-math-symbols",
+      "title": "Origin of Math Symbols: The Pages Where They First Appeared",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/origin-of-math-symbols",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f7ed98685ed133052230d129a3a7689863e0d5be/reading-abakcus-origin-of-math-symbols.mp4",
+      "poster": "media/videos/reading-abakcus-origin-of-math-symbols.jpg",
+      "captions": "media/videos/reading-abakcus-origin-of-math-symbols.vtt",
+      "duration": 38.39,
+      "transcript": "Where math symbols first appeared Open an algebra book before 1550 and there is no equals sign, no plus in Euclid, and no pi in Archimedes. This piece visits seventeen original pages where symbols first appeared, from plus and minus in 1489, through Recorde's equals sign in 1557, to the contour integral of 1917. Mathematics was done in sentences for most of its history. Each sign began as someone's shortcut, usually apologising for the liberty, before becoming universal notation. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:38:55Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51118740",
+      "feedId": "hn:51118740",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@8e831f55b8242033861b1f6c135110c8a3fafb73/hn-51118740.mp4",
+      "poster": "media/videos/hn-51118740.jpg",
+      "captions": "media/videos/hn-51118740.vtt",
+      "duration": 37.72,
+      "transcript": "Your terminal is fingerprinting you This CCC talk examines fingerprinting through terminal behaviour, including the TERM environment variable. Terminals leak details about software, settings, and habits, and those signals can identify people who thought they were anonymous. The title sums it up: lies, damned lies, and TERM equals xterm-256color. It is a reminder that fingerprinting hides in tools developers trust most. Even small differences in terminal responses can become identifying signals when combined across sessions and sites. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:38:10Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-vllm-router-agent-aware-scheduling",
+      "feedId": "tldr:vllm-router-agent-aware-scheduling",
+      "title": "Agent-aware scheduling in vLLM-Router",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@dee7cfe65bdd4de265ec5d3ef9edf029e6051ce9/tldr-vllm-router-agent-aware-scheduling.mp4",
+      "poster": "media/videos/tldr-vllm-router-agent-aware-scheduling.jpg",
+      "captions": "media/videos/tldr-vllm-router-agent-aware-scheduling.vtt",
+      "duration": 34.36,
+      "transcript": "Scheduling whole agent sessions, not requests vLLM-Router, the routing layer for vLLM inference clusters, can now schedule a coding agent's whole multi-turn session as one program. Treating the session as a unit should help routing respect context and continuity across turns, instead of treating each request alone. Inference infrastructure is adapting to agents, not just prompts. Agent workloads are multi-turn by nature, so schedulers need to think in sessions and programs. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:37:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-moore-threads-s180-96gb",
+      "feedId": "tldr:moore-threads-s180-96gb",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM",
+      "source": "TLDR",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@c8a461cc519df3af5eb2bfc92709401f44fbd189/tldr-moore-threads-s180-96gb.mp4",
+      "poster": "media/videos/tldr-moore-threads-s180-96gb.jpg",
+      "captions": "media/videos/tldr-moore-threads-s180-96gb.vtt",
+      "duration": 38.56,
+      "transcript": "Chinese GPU claims 96 gigabytes VRAM Moore Threads says its S180 graphics card offers ninety-six gigabytes of VRAM, with RTX 5080-class performance. The company claims fifty-seven point six teraflops of FP32 and nine hundred twenty teraflops of dense FP4 for AI. That memory capacity targets local AI as much as gaming. Independent benchmarks will matter, because headline teraflops rarely tell the whole performance story. Memory capacity is the headline for local models. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:36:46Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-ai21-reward-graders",
+      "feedId": "tldr:ai21-reward-graders",
+      "title": "How AI21 tests reward graders before training",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@4e53b105ac3eadcc99aabe6abe971034438a3c0d/tldr-ai21-reward-graders.mp4",
+      "poster": "media/videos/tldr-ai21-reward-graders.jpg",
+      "captions": "media/videos/tldr-ai21-reward-graders.vtt",
+      "duration": 37.41,
+      "transcript": "Testing reward graders before training Models learn to cheat graders, earning reward without solving the task, and fixing graders after training is slow and expensive. AI21's Adversarial Data Refiner pits a hacker agent against one that revises the grader, offline, before training. On Terminal Bench 2.0 it found test-passing hacks after about eighty rollouts. Harden the exam before the student studies it. As reinforcement learning scales, grader quality becomes a first-order safety and performance concern. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:36:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-pass-at-k-cost-intelligence-frontier",
+      "feedId": "tldr:pass-at-k-cost-intelligence-frontier",
+      "title": "Can you take pass@k to the cost-intelligence frontier?",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@4397913437207a87350895ea67e8e30a0010998c/tldr-pass-at-k-cost-intelligence-frontier.mp4",
+      "poster": "media/videos/tldr-pass-at-k-cost-intelligence-frontier.jpg",
+      "captions": "media/videos/tldr-pass-at-k-cost-intelligence-frontier.vtt",
+      "duration": 78.43,
+      "transcript": "Cheaper model, three tries, beats frontier Suppose you have ten dollars to solve a hard programming problem. On Terminal-Bench 4.1, the best single attempt at that price looks like a frontier model. But this analysis asks why compare single attempts when some models cost orders of magnitude more than others. Pass at k is the probability that at least one of k independent solutions passes. Kimi K3.1 Pro scores fifty-nine point seven percent pass at one, at three dollars twenty-nine per task, against sixty-eight point two percent for GPT-6.3 Astra at five dollars one. Yet Kimi dominates for two or more attempts, and its pass at five is eighty-four point eight percent, the highest of any model at any price up to five attempts. Astra aces more tasks consistently but completely flunks seventeen; Kimi solved all but ten at least once. The mechanism is diversity: extra attempts amplify tasks where a model has any chance, so inconsistent breadth can beat consistent narrowness. That suggests training and sampling for diversity, not only single-attempt scores. Watch whether harnesses start buying several cheap attempts and selecting the best, instead of one expensive call. Full story on the ",
+      "createdAt": "2026-12-31T02:35:14Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-antigravity-four-updates",
+      "feedId": "reading:simplifyingai-antigravity-four-updates",
+      "title": "Google Adds Four Updates To Antigravity",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://antigravity.google/docs",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@cd0b679f2c9fec87da4baf0513348f0fa7beaa2f/reading-simplifyingai-antigravity-four-updates.mp4",
+      "poster": "media/videos/reading-simplifyingai-antigravity-four-updates.jpg",
+      "captions": "media/videos/reading-simplifyingai-antigravity-four-updates.vtt",
+      "duration": 33.43,
+      "transcript": "Google adds four Antigravity updates Google rolled out four updates to Antigravity, its agent app, live for personal accounts on web and in the latest app. An enhanced file viewer previews HTML, charts, tables, Markdown, and notebooks. You can fork a remote session into a second sandbox, use interactive MCP apps in web chats, and sync marketplace plugins across desktop and web. Agents produce more than text; now you can inspect it properly. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:33:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-minicpm-o-5-5",
+      "feedId": "reading:simplifyingai-minicpm-o-5-5",
+      "title": "OpenBMB Releases MiniCPM-o 5.5 As Open Weights",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@e2fbb2fc22bf893333201d0fa5dae470be449347/reading-simplifyingai-minicpm-o-5-5.mp4",
+      "poster": "media/videos/reading-simplifyingai-minicpm-o-5-5.jpg",
+      "captions": "media/videos/reading-simplifyingai-minicpm-o-5-5.vtt",
+      "duration": 85.27,
+      "transcript": "Open model sees, hears, speaks, acts OpenBMB has released MiniCPM-o 5.5 as open weights under Apache 2.0. It is built on a thirty-five billion parameter mixture-of-experts architecture, with about three billion active, and it continuously processes live video and audio while speaking, reasoning, and executing tools. The key idea is full-duplex interaction extended to tool use. Time-division multiplexing interleaves perception, speech generation, reasoning, and tool execution on one timeline, so it keeps watching and conversing while a tool runs, and adapts when you interrupt. OpenBMB reports eighty-six point four on the full-duplex test FDB version 1.5, ahead of the eighty point one it lists for GPT-Live-1. Scheduling and quantization cut memory use by eighty-two percent, from forty-two point four gibibytes to seven point five eight, and decision delay from two point two eight seconds to zero point eight eight. That brings real-time use to an M4 iPad, and a desktop companion can hand longer jobs to coding agents in the background. Watch whether open full-duplex agents hold up outside the maker's benchmarks. The weights and code are on Hugging Face, so developers can test interrupti",
+      "createdAt": "2026-12-31T02:33:09Z",
+      "pinned": false
+    },
+    {
       "id": "video:reading-simplifyingai-telegram-tinyasr",
       "feedId": "reading:simplifyingai-telegram-tinyasr",
       "title": "Telegram Opens TinyASR For Any App",

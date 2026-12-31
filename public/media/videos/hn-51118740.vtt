@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.352
+Your terminal is
+
+00:00:01.164 --> 00:00:02.248
+fingerprinting you
+
+00:00:02.766 --> 00:00:04.004
+This CCC talk
+
+00:00:03.816 --> 00:00:05.242
+examines fingerprinting
+
+00:00:05.054 --> 00:00:06.421
+through terminal behaviour
+
+00:00:06.563 --> 00:00:07.553
+including the TERM
+
+00:00:07.365 --> 00:00:08.697
+environment variable
+
+00:00:09.238 --> 00:00:10.700
+Terminals leak details
+
+00:00:10.512 --> 00:00:11.643
+about software
+
+00:00:11.773 --> 00:00:13.271
+settings and habits
+
+00:00:13.094 --> 00:00:14.202
+and those signals
+
+00:00:14.014 --> 00:00:15.311
+can identify people
+
+00:00:15.122 --> 00:00:15.888
+who thought they
+
+00:00:15.700 --> 00:00:16.749
+were anonymous
+
+00:00:16.888 --> 00:00:17.820
+The title sums
+
+00:00:17.631 --> 00:00:18.162
+it up
+
+00:00:18.233 --> 00:00:19.070
+lies
+
+00:00:19.117 --> 00:00:20.390
+damned lies and
+
+00:00:20.238 --> 00:00:23.221
+TERM equals xterm-256color
+
+00:00:23.750 --> 00:00:24.257
+It is a
+
+00:00:24.068 --> 00:00:25.530
+reminder that fingerprinting
+
+00:00:25.342 --> 00:00:26.367
+hides in tools
+
+00:00:26.179 --> 00:00:27.877
+developers trust most
+
+00:00:28.016 --> 00:00:29.395
+Even small differences
+
+00:00:29.207 --> 00:00:30.633
+in terminal responses
+
+00:00:30.457 --> 00:00:31.825
+can become identifying
+
+00:00:31.636 --> 00:00:32.933
+signals when combined
+
+00:00:32.745 --> 00:00:33.947
+across sessions and
+
+00:00:33.759 --> 00:00:34.454
+sites
+
+00:00:34.974 --> 00:00:35.988
+Full story on
+
+00:00:35.799 --> 00:00:36.695
+the dashboard

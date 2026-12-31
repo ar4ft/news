@@ -1,0 +1,229 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.564
+Open model sees
+
+00:00:01.411 --> 00:00:03.003
+hears speaks acts
+
+00:00:03.534 --> 00:00:05.184
+OpenBMB has released
+
+00:00:04.996 --> 00:00:07.177
+MiniCPM-o 5.5 as
+
+00:00:06.989 --> 00:00:08.003
+open weights under
+
+00:00:07.815 --> 00:00:09.536
+Apache 2.0
+
+00:00:09.675 --> 00:00:10.417
+It is built
+
+00:00:10.229 --> 00:00:11.278
+on a thirty-five
+
+00:00:11.090 --> 00:00:13.083
+billion parameter mixture-of-experts
+
+00:00:12.894 --> 00:00:13.767
+architecture
+
+00:00:13.885 --> 00:00:14.828
+with about three
+
+00:00:14.640 --> 00:00:15.618
+billion active
+
+00:00:15.760 --> 00:00:16.880
+and it continuously
+
+00:00:16.692 --> 00:00:18.330
+processes live video
+
+00:00:18.142 --> 00:00:19.297
+and audio while
+
+00:00:19.109 --> 00:00:19.781
+speaking
+
+00:00:19.982 --> 00:00:21.656
+reasoning and executing
+
+00:00:21.468 --> 00:00:22.116
+tools
+
+00:00:22.654 --> 00:00:23.715
+The key idea
+
+00:00:23.527 --> 00:00:25.224
+is full-duplex interaction
+
+00:00:25.048 --> 00:00:26.120
+extended to tool
+
+00:00:25.932 --> 00:00:26.580
+use
+
+00:00:26.720 --> 00:00:28.370
+Time-division multiplexing
+
+00:00:28.182 --> 00:00:29.431
+interleaves perception
+
+00:00:29.609 --> 00:00:30.870
+speech generation
+
+00:00:31.095 --> 00:00:32.521
+reasoning and tool
+
+00:00:32.333 --> 00:00:33.653
+execution on one
+
+00:00:33.465 --> 00:00:34.231
+timeline
+
+00:00:34.420 --> 00:00:35.245
+so it keeps
+
+00:00:35.057 --> 00:00:36.613
+watching and conversing
+
+00:00:36.425 --> 00:00:37.203
+while a tool
+
+00:00:37.014 --> 00:00:38.394
+runs and adapts
+
+00:00:38.217 --> 00:00:39.290
+when you interrupt
+
+00:00:39.432 --> 00:00:41.495
+OpenBMB reports eighty-six
+
+00:00:41.307 --> 00:00:42.273
+point four on
+
+00:00:42.085 --> 00:00:43.488
+the full-duplex test
+
+00:00:43.382 --> 00:00:45.328
+FDB version 1.5
+
+00:00:45.529 --> 00:00:46.141
+ahead of the
+
+00:00:46.036 --> 00:00:46.920
+eighty point one
+
+00:00:46.731 --> 00:00:47.545
+it lists for
+
+00:00:47.356 --> 00:00:48.936
+GPT-Live-1
+
+00:00:49.478 --> 00:00:51.282
+Scheduling and quantization
+
+00:00:51.094 --> 00:00:52.343
+cut memory use
+
+00:00:52.155 --> 00:00:53.640
+by eighty-two percent
+
+00:00:53.782 --> 00:00:55.103
+from forty-two point
+
+00:00:54.914 --> 00:00:56.128
+four gibibytes to
+
+00:00:55.940 --> 00:00:56.989
+seven point five
+
+00:00:56.825 --> 00:00:57.284
+eight
+
+00:00:57.391 --> 00:00:58.605
+and decision delay
+
+00:00:58.417 --> 00:00:59.501
+from two point
+
+00:00:59.313 --> 00:01:00.409
+two eight seconds
+
+00:01:00.221 --> 00:01:01.258
+to zero point
+
+00:01:01.070 --> 00:01:01.777
+eight eight
+
+00:01:01.916 --> 00:01:03.189
+That brings real-time
+
+00:01:03.001 --> 00:01:03.661
+use to an
+
+00:01:03.520 --> 00:01:04.663
+M4 iPad
+
+00:01:04.746 --> 00:01:05.736
+and a desktop
+
+00:01:05.548 --> 00:01:06.786
+companion can hand
+
+00:01:06.598 --> 00:01:07.682
+longer jobs to
+
+00:01:07.494 --> 00:01:08.590
+coding agents in
+
+00:01:08.402 --> 00:01:09.310
+the background
+
+00:01:09.452 --> 00:01:10.630
+Watch whether open
+
+00:01:10.442 --> 00:01:11.715
+full-duplex agents
+
+00:01:11.527 --> 00:01:12.635
+hold up outside
+
+00:01:12.447 --> 00:01:13.838
+the maker's benchmarks
+
+00:01:13.980 --> 00:01:14.758
+The weights and
+
+00:01:14.570 --> 00:01:15.347
+code are on
+
+00:01:15.159 --> 00:01:16.291
+Hugging Face so
+
+00:01:16.103 --> 00:01:17.387
+developers can test
+
+00:01:17.199 --> 00:01:18.024
+interruption
+
+00:01:18.202 --> 00:01:19.251
+tool use and
+
+00:01:19.086 --> 00:01:20.241
+latency themselves
+
+00:01:20.053 --> 00:01:21.196
+rather than trusting
+
+00:01:21.008 --> 00:01:21.987
+a launch video
+
+00:01:22.518 --> 00:01:23.532
+Full story on
+
+00:01:23.343 --> 00:01:24.239
+the dashboard
