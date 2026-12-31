@@ -144,6 +144,17 @@ async function init(root: HTMLElement) {
   }
 
   async function startVideo(video: HTMLVideoElement) {
+    // Safari errors the first clip when play() races the initial layout /
+    // metadata load on a fresh page open; wait until it can actually play.
+    if (video.readyState < 3) {
+      await new Promise<void>((resolve) => {
+        const done = () => resolve();
+        video.addEventListener("canplay", done, { once: true });
+        video.addEventListener("error", done, { once: true });
+        setTimeout(done, 4000);
+      });
+      if (video !== current) return;
+    }
     try {
       await video.play();
     } catch (error) {
@@ -243,8 +254,15 @@ async function init(root: HTMLElement) {
         retried = true;
         setTimeout(() => {
           if (current !== video) return;
-          video.load();
-          if (!reduced) void startVideo(video);
+          // Recreate the element: a Safari media error on first load does
+          // not reliably clear with load() on the same element.
+          players.delete(index);
+          scroller.children[index].replaceChildren();
+          mount(index, true);
+          current = players.get(index)!;
+          current.muted = muted;
+          paintCaptions();
+          if (!reduced) void startVideo(current);
         }, 400);
         return;
       }
