@@ -126,6 +126,14 @@ export function installNewsSwipe(host: HTMLElement, options: Options) {
     get(".reel-title").textContent = item.title;
     get(".reel-description").textContent =
       item.description || item.content.slice(0, 300);
+    // Same pipeline as the videos: the narrated script ships in the video
+    // manifest, so the story can show it as readable history text.
+    const script = options.video(item.id)?.transcript?.trim();
+    if (script) {
+      const box = el("details", "story-script");
+      box.append(el("summary", "", "Video script"), el("p", "", script));
+      get(".story-copy").append(box);
+    }
     const link = reel.querySelector<HTMLAnchorElement>(".reel-source")!;
     const source = safeUrl(item.url);
     if (source) link.href = source;

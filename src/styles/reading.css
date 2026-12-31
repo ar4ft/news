@@ -298,3 +298,7 @@ body:has([data-section="news"][data-view="swipe"]) {
   & .detail-manage :is(button, select) { margin: 4px 8px 4px 0; }
   & .detail-navigation { margin-top: 12px; }
 }
+
+.story-script { margin-top: 10px; font-size: .95rem; }
+.story-script summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.story-script p { margin-top: 6px; line-height: 1.55; white-space: pre-wrap; }
