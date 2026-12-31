@@ -109,6 +109,7 @@ async function init(root: HTMLElement) {
   const source = dialog.querySelector<HTMLAnchorElement>(".reel-source")!;
   const date = dialog.querySelector<HTMLTimeElement>("time")!;
   const players = new Map<number, HTMLVideoElement>();
+  const stallRetried = new Set<number>();
   let current: HTMLVideoElement | undefined;
   let captions = false;
 
@@ -236,7 +237,7 @@ async function init(root: HTMLElement) {
     // Neighbors sit in inert slots; loading media there errors on Safari and
     // the error sticks when the slot becomes current. Only the current
     // clip preloads.
-    video.preload = eager ? "metadata" : "none";
+    video.preload = eager ? "auto" : "metadata";
     if (v.poster) video.poster = v.poster;
     video.setAttribute("aria-label", v.title);
     if (v.captions) {
@@ -302,7 +303,7 @@ async function init(root: HTMLElement) {
     mount(index, true);
     mount(index + 1);
     current = players.get(index)!;
-    if (current.preload === "none") current.preload = "metadata";
+    if (current.preload !== "auto") current.preload = "auto";
     // A neighbor mounted earlier may carry a stale error; reload it now
     // that its slot is current and no longer inert.
     if (current.error) current.load();
@@ -329,7 +330,25 @@ async function init(root: HTMLElement) {
     paintCaptions();
     paintPlay();
     setHash(v.id);
-    if (!reduced && !current.error) void startVideo(current);
+    if (!reduced && !current.error) {
+      void startVideo(current);
+      // Stall watchdog: Safari can leave the first clip at 0:00 with no
+      // error and no metadata, so the error retry never fires. Recreate
+      // the element once, same recovery as the error path.
+      const watched = current;
+      setTimeout(() => {
+        if (current !== watched || watched.currentTime > 0.1 || watched.error || stallRetried.has(index)) return;
+        stallRetried.add(index);
+        players.delete(index);
+        scroller.children[index].replaceChildren();
+        mount(index, true);
+        current = players.get(index)!;
+        current.muted = muted;
+        paintCaptions();
+        paintPlay();
+        void startVideo(current);
+      }, 6000);
+    }
   }
 
   play.addEventListener("click", togglePlayback);
