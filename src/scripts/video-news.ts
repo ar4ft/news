@@ -1,3 +1,4 @@
+import { attachClip, type ClipState } from "./clip-player";
 import {
   parseVideoManifest,
   itemHref,
@@ -44,7 +45,6 @@ async function init(root: HTMLElement) {
   const closeBtn =
     dialog.querySelector<HTMLButtonElement>("#video-news-close")!;
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let muted = true;
   let videos: Video[] = [];
   let lastFocus: HTMLElement | null = null;
 
@@ -108,9 +108,19 @@ async function init(root: HTMLElement) {
   const title = dialog.querySelector<HTMLAnchorElement>(".reel-dash")!;
   const source = dialog.querySelector<HTMLAnchorElement>(".reel-source")!;
   const date = dialog.querySelector<HTMLTimeElement>("time")!;
-  const players = new Map<number, HTMLVideoElement>();
-  const stallRetried = new Set<number>();
-  let current: HTMLVideoElement | undefined;
+  const feedback = dialog.querySelector<HTMLElement>(".clip-feedback")!;
+  const action = feedback.querySelector<HTMLButtonElement>("button")!;
+  const direct = feedback.querySelector<HTMLAnchorElement>("a")!;
+  const expand = dialog.querySelector<HTMLButtonElement>("#video-expand")!;
+  const cover = el("img", "clip-poster");
+  cover.alt = "";
+  const current = el("video");
+  current.defaultMuted = current.muted = true;
+  current.playsInline = current.loop = true;
+  current.setAttribute("webkit-playsinline", "");
+  current.preload = reduced ? "metadata" : "auto";
+  let player: ReturnType<typeof attachClip> | undefined;
+  let active = -1;
   let captions = false;
 
   function timestamp(seconds: number) {
@@ -119,22 +129,39 @@ async function init(root: HTMLElement) {
   }
 
   function paintSound() {
-    soundBtn.setAttribute("aria-pressed", String(!muted));
-    soundBtn.title = muted ? "Unmute" : "Mute";
+    soundBtn.setAttribute("aria-pressed", String(!current.muted));
+    soundBtn.title = current.muted ? "Unmute" : "Mute";
   }
 
-  function paintPlay() {
-    const playing = current && !current.paused;
-    play.dataset.playing = String(!!playing);
-    play.title = current?.error ? "Retry" : playing ? "Pause" : "Play";
+  function paintPlay(state: ClipState) {
+    const busy = state === "loading" || state === "backup";
+    const failed = state === "failed";
+    const playing = state === "playing" || busy;
+    play.dataset.playing = String(playing);
+    play.title = failed ? "Retry" : playing ? "Pause" : "Play";
     play.setAttribute("aria-label", play.title);
+    if (state === "playing") cover.hidden = true;
+    feedback.hidden = state === "playing";
+    feedback.dataset.state = state;
+    action.hidden = playing;
+    action.setAttribute("aria-label", failed ? "Retry video" : "Play video");
+    action.querySelector("span")!.textContent = failed ? "Retry" : "";
+    direct.hidden = !failed;
+    message.textContent = failed
+      ? "Couldn’t play this video."
+      : state === "backup"
+        ? "Loading backup…"
+        : busy
+          ? "Loading…"
+          : "";
+    paintSound();
   }
 
   function paintTime() {
-    if (!current) return;
+    if (active < 0) return;
     const duration = current.duration || videos[swipe.getIndex()].duration;
     const time = current.currentTime;
-    seek.disabled = !current.duration;
+    expand.disabled = seek.disabled = !current.duration;
     seek.max = String(duration || 1);
     seek.value = String(time);
     seek.style.setProperty("--played", `${(100 * time) / (duration || 1)}%`);
@@ -144,62 +171,17 @@ async function init(root: HTMLElement) {
     seek.setAttribute("aria-valuetext", clock.textContent);
   }
 
-  async function startVideo(video: HTMLVideoElement) {
-    // Safari errors the first clip when play() races the initial layout /
-    // metadata load on a fresh page open; wait until it can actually play.
-    if (video.readyState < 3) {
-      await new Promise<void>((resolve) => {
-        const done = () => resolve();
-        video.addEventListener("canplay", done, { once: true });
-        video.addEventListener("error", done, { once: true });
-        setTimeout(done, 4000);
-      });
-      if (video !== current) return;
-    }
-    try {
-      await video.play();
-    } catch (error) {
-      // A fast swipe can abort a pending play request. Never restart an old clip.
-      if (
-        video !== current ||
-        (error as Error).name !== "NotAllowedError" ||
-        muted
-      )
-        return;
-      // Autoplay-with-sound was rejected for this clip (common on the
-      // second clip after unmuting the first). Start muted just to get
-      // playback going, then restore the user's sound choice — do not
-      // flip the global muted state, or every next clip stays silent.
-      video.muted = true;
-      video.addEventListener(
-        "playing",
-        () => {
-          if (video === current && !muted) video.muted = false;
-        },
-        { once: true },
-      );
-      video.play().catch(() => {});
-    }
-  }
-
   function togglePlayback() {
-    if (!current) return;
-    if (current.error) {
-      message.textContent = "";
-      current.load();
-    }
-    if (current.paused) void startVideo(current);
-    else current.pause();
+    player?.toggle();
   }
 
   function toggleSound() {
-    muted = !muted;
-    if (current) current.muted = muted;
+    current.muted = !current.muted;
     paintSound();
   }
 
   function paintCaptions() {
-    const track = current?.textTracks[0];
+    const track = current.textTracks[0];
     cc.hidden = !track;
     if (track) track.mode = captions ? "showing" : "hidden";
     cc.setAttribute("aria-pressed", String(captions));
@@ -223,92 +205,44 @@ async function init(root: HTMLElement) {
         : "Keep";
   }
 
-  function mount(index: number, eager = false) {
+  function clearClip() {
+    player?.dispose();
+    player = undefined;
+    if (active < 0) return;
+    for (let i = active - 1; i <= active + 1; i++)
+      scroller.children[i]?.replaceChildren();
+    active = -1;
+  }
+
+  function syncPlayback(index: number) {
+    if (dialog.hidden || index === active) return;
+    clearClip();
+    active = index;
+    // Posters provide swipe previews without competing MP4 downloads.
+    for (const i of [index - 1, index + 1]) {
+      if (!videos[i]?.poster) continue;
+      const poster = el("img");
+      poster.alt = "";
+      poster.src = videos[i].poster;
+      scroller.children[i].append(poster);
+    }
     const v = videos[index];
-    if (!v || players.has(index)) return;
-    const video = el("video");
-    video.muted = muted;
-    video.loop = true;
-    video.playsInline = true;
-    // Safari still wants the attributes, not just the IDL properties.
-    video.setAttribute("playsinline", "");
-    video.setAttribute("webkit-playsinline", "");
-    if (muted) video.setAttribute("muted", "");
-    // Neighbors sit in inert slots; loading media there errors on Safari and
-    // the error sticks when the slot becomes current. Only the current
-    // clip preloads.
-    video.preload = eager ? "auto" : "metadata";
-    if (v.poster) video.poster = v.poster;
-    video.setAttribute("aria-label", v.title);
+    current.replaceChildren();
+    cover.hidden = !v.poster;
+    if (v.poster) cover.src = v.poster;
+    current.setAttribute("aria-label", v.title);
     if (v.captions) {
       const track = el("track");
       track.kind = "captions";
       track.srclang = "en";
       track.label = "English";
       track.src = v.captions;
-      video.append(track);
+      current.append(track);
     }
-    video.addEventListener("click", togglePlayback);
-    for (const event of ["play", "pause", "loadedmetadata", "timeupdate"]) {
-      video.addEventListener(event, () => {
-        if (current !== video) return;
-        if (event === "play" || event === "pause") paintPlay();
-        else paintTime();
-      });
-    }
-    let retried = false;
-    video.addEventListener("error", () => {
-      if (current !== video) return;
-      // One automatic reload: transient Safari media errors are common when
-      // a clip was mounted as a neighbor before becoming current.
-      if (!retried) {
-        retried = true;
-        setTimeout(() => {
-          if (current !== video) return;
-          // Recreate the element: a Safari media error on first load does
-          // not reliably clear with load() on the same element.
-          players.delete(index);
-          scroller.children[index].replaceChildren();
-          mount(index, true);
-          current = players.get(index)!;
-          current.muted = muted;
-          paintCaptions();
-          if (!reduced) void startVideo(current);
-        }, 400);
-        return;
-      }
-      message.textContent = "Video unavailable. Tap play to retry.";
-      paintPlay();
-    });
     const reel = scroller.children[index];
-    reel.append(video);
-    // Set src only once attached, with the track already in place (Safari).
-    video.src = v.src;
+    reel.append(current, cover, feedback);
     if (v.transcript) reel.append(el("p", "visually-hidden", v.transcript));
-    players.set(index, video);
-  }
-
-  function syncPlayback(index: number) {
-    if (dialog.hidden) return;
-    current?.pause();
-    // The feed has thousands of videos. Keep only the current clip and its
-    // neighbors mounted, even when opening a deep link near the end.
-    for (const [i, video] of players) {
-      if (Math.abs(i - index) <= 1) continue;
-      players.delete(i);
-      scroller.children[i].replaceChildren();
-      video.removeAttribute("src");
-      video.load();
-    }
-    mount(index, true);
-    mount(index + 1);
-    current = players.get(index)!;
-    if (current.preload !== "auto") current.preload = "auto";
-    // A neighbor mounted earlier may carry a stale error; reload it now
-    // that its slot is current and no longer inert.
-    if (current.error) current.load();
-    const v = videos[index];
-    current.muted = muted;
+    direct.href = v.src;
     title.textContent = v.title;
     title.href = itemHref(v.feedId, base);
     title.title = "Read story";
@@ -322,38 +256,43 @@ async function init(root: HTMLElement) {
       month: "short",
       day: "numeric",
     });
-    message.textContent = current.error
-      ? "Video unavailable. Tap play to retry."
-      : "";
     paintKeep(v);
     paintTime();
     paintCaptions();
-    paintPlay();
     setHash(v.id);
-    if (!reduced && !current.error) {
-      void startVideo(current);
-      // Stall watchdog: Safari can leave the first clip at 0:00 with no
-      // error and no metadata, so the error retry never fires. Recreate
-      // the element once, same recovery as the error path.
-      const watched = current;
-      setTimeout(() => {
-        if (current !== watched || watched.currentTime > 0.1 || watched.error || stallRetried.has(index)) return;
-        stallRetried.add(index);
-        players.delete(index);
-        scroller.children[index].replaceChildren();
-        mount(index, true);
-        current = players.get(index)!;
-        current.muted = muted;
-        paintCaptions();
-        paintPlay();
-        void startVideo(current);
-      }, 6000);
-    }
+    player = attachClip(current, v.src, paintPlay);
+    if (!reduced) player.play();
   }
+
+  current.addEventListener("click", () => {
+    if (!current.controls) player?.toggle(true);
+  });
+  current.addEventListener("volumechange", paintSound);
+  current.addEventListener("seeked", () => {
+    cover.hidden = true;
+  });
+  for (const event of ["loadedmetadata", "timeupdate", "emptied"])
+    current.addEventListener(event, paintTime);
+  action.addEventListener("click", togglePlayback);
+  const nativeVideo = current as HTMLVideoElement & {
+    webkitEnterFullscreen?: () => void;
+  };
+  expand.hidden =
+    !document.fullscreenEnabled && !nativeVideo.webkitEnterFullscreen;
+  expand.addEventListener("click", () => {
+    if (document.fullscreenEnabled) {
+      void current
+        .requestFullscreen()
+        .catch(() => nativeVideo.webkitEnterFullscreen?.());
+    } else if (current.readyState) nativeVideo.webkitEnterFullscreen?.();
+  });
+  current.addEventListener("fullscreenchange", () => {
+    current.controls = document.fullscreenElement === current;
+  });
 
   play.addEventListener("click", togglePlayback);
   seek.addEventListener("input", () => {
-    if (current) current.currentTime = Number(seek.value);
+    if (current.readyState) current.currentTime = Number(seek.value);
   });
   cc.addEventListener("click", () => {
     captions = !captions;
@@ -450,8 +389,7 @@ async function init(root: HTMLElement) {
 
   function closeReader() {
     if (dialog.hidden) return;
-    current?.pause();
-    current = undefined;
+    clearClip();
     buildLibrary();
     dialog.hidden = true;
     feed.hidden = false;

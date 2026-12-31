@@ -33,6 +33,7 @@ const repository = `${owner}/${repoName}`;
           <button type="button" id="video-play" aria-label="Play"><Icon name="play"/><Icon name="pause"/></button>
           <button type="button" id="video-news-sound" aria-label="Sound" aria-pressed="false"><Icon name="muted"/><Icon name="sound"/></button>
           <button type="button" class="reel-cc" aria-label="Subtitles" aria-pressed="false">CC</button>
+          <button type="button" id="video-expand" aria-label="Full screen" hidden><Icon name="expand"/></button>
           <button type="button" class="reel-keep"><Icon name="save" /><span></span></button>
           <button type="button" id="video-news-close"><Icon name="list" size={20}/> Library</button>
         </div>
@@ -41,7 +42,11 @@ const repository = `${owner}/${repoName}`;
         <button type="button" id="news-swipe-previous" aria-label="Previous video"><Icon name="up" /></button>
         <button type="button" id="news-swipe-next" aria-label="Next video"><Icon name="down" /></button>
       </div>
-      <p id="news-swipe-status" role="status"></p>
+      <div class="clip-feedback" hidden>
+        <p id="news-swipe-status" role="status"></p>
+        <button type="button" id="clip-action"><Icon name="play" size={30}/><span></span></button>
+        <a target="_blank" rel="noopener noreferrer" hidden>Open video <Icon name="external" size={16}/></a>
+      </div>
     </section>
   </section>
 </Layout>

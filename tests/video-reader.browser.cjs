@@ -98,13 +98,15 @@ const fs = require("node:fs");
     await first.locator("video").evaluate((v) => getComputedStyle(v).objectFit),
     "contain",
   );
-  assert.equal(await page.locator("#news-swipe-scroller video").count(), 2);
+  assert.equal(await page.locator("#news-swipe-scroller video").count(), 1);
   assert.ok(
     await first.locator("video").evaluate((v) => v.paused),
     "Reduced motion prevents autoplay",
   );
   await page.locator("#video-play").click();
-  await page.waitForFunction(() => !document.querySelector("video").paused);
+  await page.waitForFunction(
+    () => document.querySelector("video").currentTime > 0.1,
+  );
   await page.locator("#video-news-sound").click();
   assert.ok(await first.locator("video").evaluate((v) => !v.muted));
   await page.locator("#video-play").click();
@@ -303,11 +305,139 @@ const fs = require("node:fs");
   );
   await news.close();
 
+  // Simulate Safari's gesture requirement before metadata is available.
+  const touch = await browser.newContext({
+    viewport: { width: 390, height: 844 },
+    hasTouch: true,
+    isMobile: true,
+    serviceWorkers: "block",
+  });
+  const mobile = await touch.newPage();
+  mobile.setDefaultTimeout(15000);
+  mobile.on("pageerror", (e) => errors.push(e.message));
+  await mobile.route(root + "videos.json", (route) =>
+    route.fulfill({ json: videos }),
+  );
+  await mobile.addInitScript(() => {
+    const native = HTMLMediaElement.prototype.play;
+    let tapping = false;
+    document.addEventListener(
+      "click",
+      () => {
+        tapping = true;
+      },
+      true,
+    );
+    document.addEventListener("click", () => {
+      tapping = false;
+    });
+    HTMLMediaElement.prototype.play = function () {
+      if (!tapping)
+        return Promise.reject(
+          new DOMException("Tap required", "NotAllowedError"),
+        );
+      window.tapped = true;
+      return native.call(this);
+    };
+  });
+  let allowMedia;
+  const pending = new Promise((resolve) => {
+    allowMedia = resolve;
+  });
+  await mobile.route("**/markdown-demo.mp4", async (route) => {
+    await pending;
+    await route.continue();
+  });
+  await mobile.goto(root + "videos/", { waitUntil: "domcontentloaded" });
+  await mobile.getByRole("button", { name: "Play video", exact: true }).tap();
+  assert.ok(
+    await mobile.evaluate(() => window.tapped),
+    "Tap calls play synchronously",
+  );
+  allowMedia();
+  const advancing = () => document.querySelector("video")?.currentTime > 0.15;
+  await mobile.waitForFunction(advancing);
+  await mobile.locator("video").tap();
+  await mobile.locator("#clip-action").waitFor();
+  await touch.close();
+
+  // A stalled or failed stream gets exactly one same-commit fallback. No
+  // callback from a previous clip can start playback after a swipe.
+  const recovery = await browser.newPage({ serviceWorkers: "block" });
+  recovery.setDefaultTimeout(15000);
+  recovery.on("pageerror", (e) => errors.push(e.message));
+  const pinned = "a".repeat(40);
+  const cdn =
+    "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@" +
+    pinned +
+    "/one.mp4";
+  const mirror =
+    "https://raw.githubusercontent.com/arafkt/dashboard-videos/" +
+    pinned +
+    "/one.mp4";
+  const remote = structuredClone(videos);
+  remote.videos[0].src = cdn;
+  await recovery.route(root + "videos.json", (route) =>
+    route.fulfill({ json: remote }),
+  );
+  const demo = fs.readFileSync("public/media/markdown-demo.mp4");
+  let attempts = 0;
+  let mode = "fail";
+  let unblock;
+  const stall = new Promise((resolve) => {
+    unblock = resolve;
+  });
+  await recovery.route(cdn, async (route) => {
+    if (mode === "stall") await stall;
+    await route.abort();
+  });
+  await recovery.route(mirror, async (route) => {
+    attempts++;
+    if (mode === "fail") return route.abort();
+    return route.fulfill({
+      body: demo,
+      contentType: "application/octet-stream",
+      headers: { "Access-Control-Allow-Origin": "*" },
+    });
+  });
+  await recovery.goto(root + "videos/");
+  const retry = recovery.getByRole("button", { name: "Retry video" });
+  await retry.waitFor();
+  assert.equal(attempts, 1);
+  assert.equal(
+    await recovery
+      .getByText("Open video", { exact: true })
+      .getAttribute("href"),
+    cdn,
+  );
+  mode = "stall";
+  await retry.click();
+  await recovery.waitForFunction(advancing);
+  assert.equal(attempts, 2);
+  assert.ok(
+    await recovery
+      .locator("video")
+      .evaluate((v) => v.src.startsWith("data:video/mp4;base64,")),
+  );
+  await recovery.locator("#video-play").click();
+  await recovery.locator("#clip-action").waitFor();
+  await recovery.locator("#news-swipe-next").click();
+  await recovery.locator('[data-id="video:reader-two"] video').waitFor();
+  unblock();
+  await recovery.waitForFunction(advancing);
+  assert.ok(
+    await recovery
+      .locator("video")
+      .evaluate((v) => v.src.endsWith("/markdown-demo.mp4")),
+  );
+  assert.equal(attempts, 2);
+  await recovery.close();
+
   assert.deepEqual(errors, []);
   await context.close();
   await browser.close();
   console.log(
-    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, lazy preload, phone layout, real touch swipe and text-only news.",
+    "Video reader checks passed: full-screen button, card and hash entry, swipe keys, Esc, links, keep, single-player swipes, gesture-only playback, bounded fallback, phone layout, real touch swipe and text-only news.",
   );
 })().catch((error) => {
   console.error(error);

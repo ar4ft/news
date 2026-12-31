@@ -166,12 +166,3 @@ body [data-section] #news-swipe-dialog[hidden],
 #reader-controls-dialog .tabs a {
   min-height: 44px;
 }
-
-/* Video reels fill the player area (the rewrite dropped the old cover class). */
-#video-news .video-reel { position: relative; background: #000; }
-#video-news .video-reel video {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}

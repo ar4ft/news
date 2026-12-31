@@ -86,9 +86,11 @@ Policy: **one video per new news story**, kept 60 days, pinned videos forever.
 
 Videos opens directly in the player. Swipe up or down or use the arrow keys to change clips. Choose **Library** or press Escape to browse titles and durations. **Resume** returns to the current clip. A `videos/#<id>` link opens the matching video directly.
 
-Tap the video or press Space with the player focused to pause or resume. The sound button and M toggle audio. The controls below the frame include a seek bar, optional subtitles and **Keep**. The headline opens the news item and the source opens the original link. The current video starts muted unless sound was enabled. Reduced motion disables autoplay.
+Tap the video or press Space with the player focused to pause or resume. The sound button and M toggle audio. The controls below the frame include a seek bar, optional subtitles, full screen where supported and **Keep**. The headline opens the news item and the source opens the original link. The current video starts muted unless sound was enabled. Reduced motion disables autoplay.
 
-News displays text and offers **Watch** when a clip is available. Only the active video and nearby players are mounted. Leaving a clip pauses it.
+News displays text and offers **Watch** when a clip is available. One player follows the active clip. Adjacent clips load only their posters. Swiping or opening the library cancels pending playback and recovery.
+
+If Safari blocks autoplay, tap the central **Play** button. A tap calls `play()` immediately so it retains the browser’s user activation. If playback fails or stops advancing for five seconds, the player tries one complete download from `raw.githubusercontent.com` at the same validated commit and filename. The fallback plays from memory, with a 12 MB limit, to avoid more range requests. It is never added to the offline cache. If that fails, choose **Retry** or **Open video**.
 
 ## Automatic pipeline (GitHub Actions)
 

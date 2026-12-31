@@ -77,7 +77,7 @@ const os = require('node:os');
   assert.deepEqual(errors,[]);
   await context.close();
   fs.rmSync(profile, {recursive:true, force:true});
-  // A controlled server produces a second build to exercise the waiting/update lifecycle.
+  // A controlled server produces a second build to exercise automatic activation and reload.
   let newer = false;
   const base = manifest.scope;
   const server = http.createServer((req,res) => {
@@ -103,9 +103,11 @@ const os = require('node:os');
   await updatePage.evaluate(()=>localStorage.setItem('pwa-test','preserve me'));
   const initial=await updatePage.evaluate(()=>caches.keys());
   newer=true;
-  await updatePage.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();});
-  await updatePage.locator('#app-update').waitFor({state:'visible'});
-  await Promise.all([updatePage.waitForEvent('load'),updatePage.getByRole('button',{name:'Update',exact:true}).click()]);
+  // The worker skips waiting on install and controllerchange reloads the page.
+  await Promise.all([
+    updatePage.waitForEvent('load'),
+    updatePage.evaluate(async()=>{const reg=await navigator.serviceWorker.getRegistration();await reg.update();}),
+  ]);
   await updatePage.waitForFunction(async()=>!(await navigator.serviceWorker.getRegistration()).waiting);
   assert.equal(await updatePage.evaluate(()=>localStorage.getItem('pwa-test')),'preserve me');
   const after=await updatePage.evaluate(()=>caches.keys());
