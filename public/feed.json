@@ -78010,6 +78010,651 @@
       "url": "https://abakcus.com/book-lists/mit-press-essential-knowledge-series",
       "createdAt": "2026-12-29T08:00:00Z",
       "updatedAt": "2026-12-29T08:00:00Z"
+    },
+    {
+      "id": "hn:51120999",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Ladybird is now available for Windows",
+      "description": "The Ladybird browser is now available for Windows, bringing the independent browser engine to a new platform.",
+      "content": "The Ladybird browser is now available for Windows, bringing the independent browser engine to a new platform.\n\n[Read the article](https://ladybird.org/posts/windows-alpha/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51120999)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "frabjoused",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "createdAt": "2026-12-30T16:50:14Z",
+      "updatedAt": "2026-12-30T16:50:14Z"
+    },
+    {
+      "id": "hn:51120884",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "description": "An intuitive, visual guide to how large language models work.",
+      "content": "An intuitive, visual guide to how large language models work.\n\n[Read the article](https://www.jonathanlhuang.com/llms/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51120884)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "jonathanhuang",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "createdAt": "2026-12-30T16:38:29Z",
+      "updatedAt": "2026-12-30T16:38:29Z"
+    },
+    {
+      "id": "hn:51121955",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "description": "SpaceX reportedly used Anthropic's AI to help train Grok, according to the New York Times.",
+      "content": "SpaceX reportedly used Anthropic's AI to help train Grok, according to the New York Times.\n\n[Read the article](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51121955)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "mraniki",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "createdAt": "2026-12-30T18:09:34Z",
+      "updatedAt": "2026-12-30T18:09:34Z"
+    },
+    {
+      "id": "hn:51123718",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "description": "A case for RSS as the best social media network, platform and protocol.",
+      "content": "A case for RSS as the best social media network, platform and protocol.\n\n[Read the article](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51123718)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "speckx",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "createdAt": "2026-12-30T20:12:23Z",
+      "updatedAt": "2026-12-30T20:12:23Z"
+    },
+    {
+      "id": "hn:51121362",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Down the USB-C rabbit hole",
+      "description": "A deep dive down the USB-C rabbit hole and its many cables, modes and quirks.",
+      "content": "A deep dive down the USB-C rabbit hole and its many cables, modes and quirks.\n\n[Read the article](https://chuck.is/usb-c/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51121362)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "speckx",
+      "url": "https://chuck.is/usb-c/",
+      "createdAt": "2026-12-30T17:21:28Z",
+      "updatedAt": "2026-12-30T17:21:28Z"
+    },
+    {
+      "id": "hn:51125724",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "description": "NIST's project on cryptographic algorithm transitions, covering the move to new standards.",
+      "content": "NIST's project on cryptographic algorithm transitions, covering the move to new standards.\n\n[Read the article](https://csrc.nist.gov/projects/crypto-transitions)\n\n[HN discussion](https://news.ycombinator.com/item?id=51125724)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "jacobedawson",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "createdAt": "2026-12-30T22:47:32Z",
+      "updatedAt": "2026-12-30T22:47:32Z"
+    },
+    {
+      "id": "hn:51121469",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "description": "Withings has reversed its banning of GrapheneOS after pressure from users.",
+      "content": "Withings has reversed its banning of GrapheneOS after pressure from users.\n\n[Read the article](https://support.withings.com/hc/en-us/community/posts/54581480694033)\n\n[HN discussion](https://news.ycombinator.com/item?id=51121469)",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "privacyishuman",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "createdAt": "2026-12-30T17:30:17Z",
+      "updatedAt": "2026-12-30T17:30:17Z"
+    },
+    {
+      "id": "hn:51118740",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "description": "A CCC talk on fingerprinting people through terminal behaviour, including the TERM environment variable.",
+      "content": "A CCC talk on fingerprinting people through terminal behaviour, including the TERM environment variable.\n\n[Read the article](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)\n\n[HN discussion](https://news.ycombinator.com/item?id=51118740)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "ryan-c",
+      "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+      "createdAt": "2026-12-30T13:37:33Z",
+      "updatedAt": "2026-12-30T13:37:33Z"
+    },
+    {
+      "id": "hn:51076195",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "description": "Digging into Jazelle, an obscure hardware JVM for ARM processors.",
+      "content": "Digging into Jazelle, an obscure hardware JVM for ARM processors.\n\n[Read the article](https://fractalfir.github.io/generated_html/jazelle.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51076195)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "mands",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "createdAt": "2026-12-27T17:39:29Z",
+      "updatedAt": "2026-12-27T17:39:29Z"
+    },
+    {
+      "id": "hn:51125217",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "description": "A US government follow-up joint statement on post-quantum cryptography.",
+      "content": "A US government follow-up joint statement on post-quantum cryptography.\n\n[Read the article](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51125217)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "ledoge",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "createdAt": "2026-12-30T22:10:02Z",
+      "updatedAt": "2026-12-30T22:10:02Z"
+    },
+    {
+      "id": "hn:51123381",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Terminal Graphics Kit",
+      "description": "Terminal Graphics Kit, a toolkit for graphics in the terminal.",
+      "content": "Terminal Graphics Kit, a toolkit for graphics in the terminal.\n\n[Read the article](https://www.tgk.dev/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51123381)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "Rezo",
+      "url": "https://www.tgk.dev/",
+      "createdAt": "2026-12-30T19:51:05Z",
+      "updatedAt": "2026-12-30T19:51:05Z"
+    },
+    {
+      "id": "hn:51125566",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "description": "Research on when models prefer outputs that humans strongly reject, in open-ended domains.",
+      "content": "Research on when models prefer outputs that humans strongly reject, in open-ended domains.\n\n[Read the article](https://arxiv.org/abs/2612.40127)\n\n[HN discussion](https://news.ycombinator.com/item?id=51125566)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "stinger",
+      "url": "https://arxiv.org/abs/2612.40127",
+      "createdAt": "2026-12-30T22:34:47Z",
+      "updatedAt": "2026-12-30T22:34:47Z"
+    },
+    {
+      "id": "hn:51119713",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Who gets the moon's radio spectrum?",
+      "description": "Who gets to use the Moon's radio spectrum as lunar activity grows?",
+      "content": "Who gets to use the Moon's radio spectrum as lunar activity grows?\n\n[Read the article](https://spectrum.ieee.org/moon-radio-spectrum)\n\n[HN discussion](https://news.ycombinator.com/item?id=51119713)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "pseudolus",
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "createdAt": "2026-12-30T15:06:49Z",
+      "updatedAt": "2026-12-30T15:06:49Z"
+    },
+    {
+      "id": "hn:51076460",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Spooky False Sharing at a Distance",
+      "description": "Spooky false sharing at a distance: a performance pitfall where unrelated data slows code down.",
+      "content": "Spooky false sharing at a distance: a performance pitfall where unrelated data slows code down.\n\n[Read the article](https://orlp.net/blog/spooky-false-sharing/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51076460)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "todsacerdoti",
+      "url": "https://orlp.net/blog/spooky-false-sharing/",
+      "createdAt": "2026-12-27T18:05:04Z",
+      "updatedAt": "2026-12-27T18:05:04Z"
+    },
+    {
+      "id": "hn:51095175",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+      "description": "How researchers liberated WiFi-based distance measurement on the proprietary ESP32-C3 hardware.",
+      "content": "How researchers liberated WiFi-based distance measurement on the proprietary ESP32-C3 hardware.\n\n[Read the article](https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3)\n\n[HN discussion](https://news.ycombinator.com/item?id=51095175)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "dverlaeckt80",
+      "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+      "createdAt": "2026-12-28T22:04:32Z",
+      "updatedAt": "2026-12-28T22:04:32Z"
+    },
+    {
+      "id": "hn:51116563",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Why I love Julia",
+      "description": "A developer explains why they love the Julia programming language.",
+      "content": "A developer explains why they love the Julia programming language.\n\n[Read the article](https://blog.ofdisorder.de/blogs/006.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51116563)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "ndr",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "createdAt": "2026-12-30T09:22:20Z",
+      "updatedAt": "2026-12-30T09:22:20Z"
+    },
+    {
+      "id": "hn:51122603",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "description": "A card skimmer hid inside an icon as an invisible one-pixel image.",
+      "content": "A card skimmer hid inside an icon as an invisible one-pixel image.\n\n[Read the article](https://twitter.com/Scott_Helme/status/2138230239595503641)\n\n[HN discussion](https://news.ycombinator.com/item?id=51122603)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "coloneltcb",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "createdAt": "2026-12-30T18:58:40Z",
+      "updatedAt": "2026-12-30T18:58:40Z"
+    },
+    {
+      "id": "hn:51127417",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers",
+      "description": "Show HN: zero-VPN iOS over-the-air installs using Cloudflare Workers.",
+      "content": "Show HN: zero-VPN iOS over-the-air installs using Cloudflare Workers.\n\n[Read the article](https://github.com/zacalex/ios-ota-deploy)\n\n[HN discussion](https://news.ycombinator.com/item?id=51127417)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "qinjiahuangus",
+      "url": "https://github.com/zacalex/ios-ota-deploy",
+      "createdAt": "2026-12-31T01:44:35Z",
+      "updatedAt": "2026-12-31T01:44:35Z"
+    },
+    {
+      "id": "hn:51126921",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Linux 7.5 Speeding Up IOremap, Vmalloc and Vmap with Contiguous Memory",
+      "description": "Linux 7.5 speeds up ioremap, vmalloc and vmap using contiguous memory.",
+      "content": "Linux 7.5 speeds up ioremap, vmalloc and vmap using contiguous memory.\n\n[Read the article](https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap)\n\n[HN discussion](https://news.ycombinator.com/item?id=51126921)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "Bender",
+      "url": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
+      "createdAt": "2026-12-31T00:44:36Z",
+      "updatedAt": "2026-12-31T00:44:36Z"
+    },
+    {
+      "id": "reading:wired-expired-tired-wired-ai-agents-privacy",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "description": "AI agents are destroying online privacy in entirely new ways, beyond what targeted advertising did.",
+      "content": "AI agents are destroying online privacy in entirely new ways, beyond what targeted advertising did.\n\n[Read the article](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "createdAt": "2026-12-30T11:00:00Z",
+      "updatedAt": "2026-12-30T11:00:00Z",
+      "author": "Matt Burgess"
+    },
+    {
+      "id": "reading:wired-kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "This Google Earth Alternative for the Mac Is Totally Free to Use",
+      "description": "Kugelblitz is a free Google Earth alternative for the Mac, a virtual 3D atlas you can zoom around.",
+      "content": "Kugelblitz is a free Google Earth alternative for the Mac, a virtual 3D atlas you can zoom around.\n\n[Read the article](https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/",
+      "createdAt": "2026-12-30T10:30:00Z",
+      "updatedAt": "2026-12-30T10:30:00Z",
+      "author": "Justin Pot"
+    },
+    {
+      "id": "reading:ft-6310144b-27b6-4157-816e-99761d277ee7",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "US urges companies to accelerate efforts to upgrade encryption",
+      "description": "The US is urging companies to accelerate encryption upgrades amid concerns AI will crack current internet security.",
+      "content": "The US is urging companies to accelerate encryption upgrades amid concerns AI will crack current internet security.\n\n[Read the article](https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "Reading",
+      "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+      "createdAt": "2026-12-30T22:27:46Z",
+      "updatedAt": "2026-12-30T22:27:46Z"
+    },
+    {
+      "id": "reading:medium-agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Agent Evals: 3 Tests Before You Trust a Coding Agent",
+      "description": "Three evaluation tests to run before trusting a coding agent that fixes bugs and passes tests it wrote itself.",
+      "content": "Three evaluation tests to run before trusting a coding agent that fixes bugs and passes tests it wrote itself.\n\n[Read the article](https://ai.plainenglish.io/agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://ai.plainenglish.io/agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f",
+      "createdAt": "2026-12-31T01:35:58Z",
+      "updatedAt": "2026-12-31T01:35:58Z",
+      "author": "Kumaravel"
+    },
+    {
+      "id": "reading:medium-keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How to Keep API Keys Out of Your Mobile App Binary and Still Ship Working Features",
+      "description": "Every string in an APK or IPA can be read back out, so here is how to decide which keys ship and which stay on a server.",
+      "content": "Every string in an APK or IPA can be read back out, so here is how to decide which keys ship and which stay on a server.\n\n[Read the article](https://levelup.gitconnected.com/keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://levelup.gitconnected.com/keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e",
+      "createdAt": "2026-12-30T21:38:37Z",
+      "updatedAt": "2026-12-30T21:38:37Z",
+      "author": "Muhammad Shaheer Bin Junaid"
+    },
+    {
+      "id": "reading:medium-14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "14 iOS Apps, One Small Studio — Free, Private, No Ads",
+      "description": "One small studio builds 14 private iOS apps and games with no ads, no tracking and no dark patterns.",
+      "content": "One small studio builds 14 private iOS apps and games with no ads, no tracking and no dark patterns.\n\n[Read the article](https://medium.com/@grahammiranda13wins/14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7)",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@grahammiranda13wins/14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7",
+      "createdAt": "2026-12-30T20:03:03Z",
+      "updatedAt": "2026-12-30T20:03:03Z",
+      "author": "Grahammirandawins"
+    },
+    {
+      "id": "reading:medium-propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99cc6231c140",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "@propertyWrapper in Swift: Write Logic Once, Reuse It Everywhere",
+      "description": "Using Swift's @propertyWrapper to write logic once and reuse it everywhere.",
+      "content": "Using Swift's @propertyWrapper to write logic once and reuse it everywhere.\n\n[Read the article](https://medium.com/code-lab-notes/propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99cc6231c140)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/code-lab-notes/propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99cc6231c140",
+      "createdAt": "2026-12-30T18:49:59Z",
+      "updatedAt": "2026-12-30T18:49:59Z",
+      "author": "Code Lab Notes"
+    },
+    {
+      "id": "tldr:github-alternatives-for-the-ai-era",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "GitHub alternatives for the \"AI era\"",
+      "description": "GitHub's reliability dropped as agent-generated code surged; this ranks alternatives built for agentic load, with Entire as the most serious contender.",
+      "content": "GitHub's reliability dropped as agent-generated code surged; this ranks alternatives built for agentic load, with Entire as the most serious contender.\n\n[Read the article](https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+      "createdAt": "2026-12-30T11:00:47Z",
+      "updatedAt": "2026-12-30T11:00:47Z"
+    },
+    {
+      "id": "tldr:spacex-lunar-satellite-network",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "SpaceX asks to launch satellite network for Moon communications",
+      "description": "SpaceX applied to launch up to 288 satellites in Moon orbit plus 317 in cislunar space, a 605-spacecraft network for lunar communications.",
+      "content": "SpaceX applied to launch up to 288 satellites in Moon orbit plus 317 in cislunar space, a 605-spacecraft network for lunar communications.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+      "createdAt": "2026-12-30T11:00:47Z",
+      "updatedAt": "2026-12-30T11:00:47Z"
+    },
+    {
+      "id": "tldr:what-ai-needs-next",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What AI needs next",
+      "description": "Models are ahead of everything around them; the next companies will be built on checking models' work, reorganizing for AI, physical deployment, power and security.",
+      "content": "Models are ahead of everything around them; the next companies will be built on checking models' work, reorganizing for AI, physical deployment, power and security.\n\n[Read the article](https://www.mixtureofexperts.co/p/what-ai-needs-next)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.mixtureofexperts.co/p/what-ai-needs-next",
+      "createdAt": "2026-12-30T11:00:47Z",
+      "updatedAt": "2026-12-30T11:00:47Z"
+    },
+    {
+      "id": "tldr:pass-at-k-cost-intelligence-frontier",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Can you take pass@k to the cost-intelligence frontier?",
+      "description": "Pass@k is the chance at least one of k agent solutions succeeds; this explores improving pass@k and using best-of-k in practice.",
+      "content": "Pass@k is the chance at least one of k agent solutions succeeds; this explores improving pass@k and using best-of-k in practice.\n\n[Read the article](https://lukasschwab.me/blog/gen/pass-at-k.html)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://lukasschwab.me/blog/gen/pass-at-k.html",
+      "createdAt": "2026-12-30T14:00:38Z",
+      "updatedAt": "2026-12-30T14:00:38Z"
+    },
+    {
+      "id": "tldr:ai21-reward-graders",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "How AI21 tests reward graders before training",
+      "description": "AI21 pairs an agent that tries to earn credit without solving a task with another that revises the grader to close each loophole.",
+      "content": "AI21 pairs an agent that tries to earn credit without solving a task with another that revises the grader to close each loophole.\n\n[Read the article](https://www.ai21.com/blog/find-reward-hacks-before-rl-training)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://www.ai21.com/blog/find-reward-hacks-before-rl-training",
+      "createdAt": "2026-12-30T14:00:38Z",
+      "updatedAt": "2026-12-30T14:00:38Z"
+    },
+    {
+      "id": "tldr:moore-threads-s180-96gb",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM",
+      "description": "Moore Threads says the S180 offers 57.6 TFLOPS of FP32 and 920 TFLOPS of dense FP4 for AI, with 96GB of VRAM.",
+      "content": "Moore Threads says the S180 offers 57.6 TFLOPS of FP32 and 920 TFLOPS of dense FP4 for AI, with 96GB of VRAM.\n\n[Read the article](https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai",
+      "createdAt": "2026-12-30T14:00:38Z",
+      "updatedAt": "2026-12-30T14:00:38Z"
+    },
+    {
+      "id": "tldr:vllm-router-agent-aware-scheduling",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Agent-aware scheduling in vLLM-Router",
+      "description": "vLLM-Router can now schedule a coding agent's whole multi-turn session as one program.",
+      "content": "vLLM-Router can now schedule a coding agent's whole multi-turn session as one program.\n\n[Read the article](https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "createdAt": "2026-12-30T14:00:38Z",
+      "updatedAt": "2026-12-30T14:00:38Z"
+    },
+    {
+      "id": "reading:simplifyingai-telegram-tinyasr",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Telegram Opens TinyASR For Any App",
+      "description": "Telegram opened TinyASR, its on-device speech-to-text model covering 75 languages under Apache 2.0, with 30 to 38 MiB language packs.",
+      "content": "Telegram opened TinyASR, its on-device speech-to-text model covering 75 languages under Apache 2.0, with 30 to 38 MiB language packs.\n\n[Read the article](https://huggingface.co/TelegramMessenger/TinyASR)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "createdAt": "2026-12-30T14:12:07Z",
+      "updatedAt": "2026-12-30T14:12:07Z"
+    },
+    {
+      "id": "reading:simplifyingai-minicpm-o-5-5",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenBMB Releases MiniCPM-o 5.5 As Open Weights",
+      "description": "MiniCPM-o 5.5 is an open model that watches live video, listens and speaks at once, with memory use cut 82% to 7.58 GiB.",
+      "content": "MiniCPM-o 5.5 is an open model that watches live video, listens and speaks at once, with memory use cut 82% to 7.58 GiB.\n\n[Read the article](https://huggingface.co/openbmb/MiniCPM-o-5_5)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "createdAt": "2026-12-30T14:12:07Z",
+      "updatedAt": "2026-12-30T14:12:07Z"
+    },
+    {
+      "id": "reading:simplifyingai-antigravity-four-updates",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Google Adds Four Updates To Antigravity",
+      "description": "Google added four Antigravity updates: an enhanced file viewer, session forking in a new sandbox, interactive MCP apps, and plugin sync across desktop and web.",
+      "content": "Google added four Antigravity updates: an enhanced file viewer, session forking in a new sandbox, interactive MCP apps, and plugin sync across desktop and web.\n\n[Read the article](https://antigravity.google/docs)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://antigravity.google/docs",
+      "createdAt": "2026-12-30T14:12:07Z",
+      "updatedAt": "2026-12-30T14:12:07Z"
+    },
+    {
+      "id": "reading:abakcus-origin-of-math-symbols",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Origin of Math Symbols: The Pages Where They First Appeared",
+      "description": "Seventeen original pages where math symbols first appeared, from the plus sign of 1489 and the first equals sign to the contour integral of 1917.",
+      "content": "Seventeen original pages where math symbols first appeared, from the plus sign of 1489 and the first equals sign to the contour integral of 1917.\n\n[Read the article](https://abakcus.com/articles/origin-of-math-symbols)",
+      "topics": [
+        "Math"
+      ],
+      "source": "Reading",
+      "url": "https://abakcus.com/articles/origin-of-math-symbols",
+      "createdAt": "2026-12-30T12:00:00Z",
+      "updatedAt": "2026-12-30T12:00:00Z"
     }
   ]
 }
