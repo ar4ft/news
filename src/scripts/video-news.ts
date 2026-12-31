@@ -201,16 +201,22 @@ async function init(root: HTMLElement) {
         : "Keep";
   }
 
-  function mount(index: number) {
+  function mount(index: number, eager = false) {
     const v = videos[index];
     if (!v || players.has(index)) return;
     const video = el("video");
     video.muted = true;
     video.loop = true;
     video.playsInline = true;
-    video.preload = "metadata";
+    // Safari still wants the attributes, not just the IDL properties.
+    video.setAttribute("playsinline", "");
+    video.setAttribute("webkit-playsinline", "");
+    video.setAttribute("muted", "");
+    // Neighbors sit in inert slots; loading media there errors on Safari and
+    // the error sticks when the slot becomes current. Only the current
+    // clip preloads.
+    video.preload = eager ? "metadata" : "none";
     if (v.poster) video.poster = v.poster;
-    video.src = v.src;
     video.setAttribute("aria-label", v.title);
     if (v.captions) {
       const track = el("track");
@@ -228,13 +234,27 @@ async function init(root: HTMLElement) {
         else paintTime();
       });
     }
+    let retried = false;
     video.addEventListener("error", () => {
       if (current !== video) return;
+      // One automatic reload: transient Safari media errors are common when
+      // a clip was mounted as a neighbor before becoming current.
+      if (!retried) {
+        retried = true;
+        setTimeout(() => {
+          if (current !== video) return;
+          video.load();
+          if (!reduced) void startVideo(video);
+        }, 400);
+        return;
+      }
       message.textContent = "Video unavailable. Tap play to retry.";
       paintPlay();
     });
     const reel = scroller.children[index];
     reel.append(video);
+    // Set src only once attached, with the track already in place (Safari).
+    video.src = v.src;
     if (v.transcript) reel.append(el("p", "visually-hidden", v.transcript));
     players.set(index, video);
   }
@@ -251,9 +271,13 @@ async function init(root: HTMLElement) {
       video.removeAttribute("src");
       video.load();
     }
-    mount(index);
+    mount(index, true);
     mount(index + 1);
     current = players.get(index)!;
+    if (current.preload === "none") current.preload = "metadata";
+    // A neighbor mounted earlier may carry a stale error; reload it now
+    // that its slot is current and no longer inert.
+    if (current.error) current.load();
     const v = videos[index];
     current.muted = muted;
     title.textContent = v.title;

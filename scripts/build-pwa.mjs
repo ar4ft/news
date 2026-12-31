@@ -25,7 +25,9 @@ async function files(dir, prefix = '') {
   return result.sort();
 }
 // Video News media stays network-only: precaching every MP4 would bloat installs.
-const paths = (await files('dist')).filter(path => path !== 'sw.js' && !/^media\/videos\//.test(path));
+// feed.json/videos.json are runtime-cached in FEED_CACHE; precaching them made
+// install atomic on multi-MB files and could trap clients on a stale bundle.
+const paths = (await files('dist')).filter(path => path !== 'sw.js' && path !== 'feed.json' && path !== 'videos.json' && !/^media\/videos\//.test(path));
 const hash = createHash('sha256');
 for (const path of paths) { hash.update(path); hash.update(await readFile(`dist/${path}`)); }
 const version = hash.digest('hex').slice(0, 16);
