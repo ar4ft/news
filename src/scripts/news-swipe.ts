@@ -1,3 +1,4 @@
+import { videoHref, type Video } from "../lib/videos.mjs";
 import { safeUrl } from "../lib/workspace.mjs";
 import type { Item, Column } from "../lib/workspace.mjs";
 import { installSwipeScroller } from "./swipe-scroller";
@@ -8,9 +9,9 @@ type Options = {
   move: (item: Item, column: string) => void;
   details: (id: string) => void;
   cover: (item: Item) => HTMLElement;
+  video: (id: string) => Video | undefined;
   columns: () => Column[];
   base: string;
-  section: string;
 };
 /** Native vertical scroll snapping supports touch gestures without blocking scrolling. */
 export function installNewsSwipe(host: HTMLElement, options: Options) {
@@ -36,218 +37,123 @@ export function installNewsSwipe(host: HTMLElement, options: Options) {
     n.textContent = text;
     return n;
   };
-  const button = (
-    text: string,
-    action: () => void,
-    label: string,
-    cls = "",
-  ) => {
-    const n = el("button", cls, text);
-    n.type = "button";
-    n.setAttribute("aria-label", label);
-    n.addEventListener("click", action);
-    return n;
-  };
-  function paintControls() {
-    scroller.querySelectorAll<HTMLElement>(".news-reel").forEach((reel) => {
-      const item = options.find(reel.dataset.id!);
-      if (!item) return;
-      const favorite = reel.querySelector<HTMLButtonElement>(".reel-favorite")!;
-      favorite.setAttribute("aria-pressed", String(!!item.favorite));
-      favorite.textContent = item.favorite ? "★" : "☆";
-      favorite.setAttribute(
-        "aria-label",
-        `${item.favorite ? "Unfavorite" : "Favorite"} ${item.title}`,
-      );
-      const select = reel.querySelector<HTMLSelectElement>(".reel-column")!;
-      select.value = item.status;
+  const template = host.querySelector<HTMLTemplateElement>("#story-template")!;
+  const teaser = dialog.querySelector<HTMLButtonElement>("#next-headline");
+  teaser?.addEventListener("click", () => next.click());
+
+  function paintControls(index: number) {
+    const item = stories[index];
+    if (teaser) {
+      const following = stories[index + 1];
+      teaser.hidden = !following;
+      teaser.querySelector("strong")!.textContent = following?.title || "";
+    }
+    if (!item) return;
+    // Keep deep links and End-key jumps cheap even on a long reading list.
+    for (
+      let i = Math.max(0, index - 1);
+      i <= Math.min(index + 1, rendered - 1);
+      i++
+    ) {
+      const slot = scroller.children[i] as HTMLElement;
+      if (slot.childElementCount) continue;
+      const cover = options.cover(stories[i]);
+      cover.classList.add("reel-media");
+      cover.querySelector("img")?.classList.add("reel-cover");
+      renderStory(slot, stories[i], cover);
+    }
+    const reel = scroller.children[index];
+    const favorite = reel.querySelector<HTMLButtonElement>(".reel-favorite")!;
+    favorite.setAttribute("aria-pressed", String(!!item.favorite));
+    favorite.setAttribute(
+      "aria-label",
+      `${item.favorite ? "Unfavorite" : "Favorite"} ${item.title}`,
+    );
+
+    favorite.querySelector("span")!.textContent = item.favorite
+      ? "Saved"
+      : "Save";
+    const video = options.video(item.id);
+    const watch = reel.querySelector<HTMLAnchorElement>(".reel-video")!;
+    if (video) {
+      watch.href = videoHref(video.id, options.base);
+      watch.hidden = false;
+      watch.setAttribute("aria-label", `Watch the video about ${item.title}`);
+      if (video.duration > 0)
+        watch.querySelector("span")!.textContent =
+          `Watch ${Math.round(video.duration)}s`;
+    }
+
+    reel.querySelector<HTMLSelectElement>(".reel-column")!.value = item.status;
+  }
+
+  function track(item: Item) {
+    const follow =
+      options.columns().find((c) => c.id === "following") ||
+      options.columns()[0];
+    options.move(item, follow.id);
+  }
+
+  function setupColumns(select: HTMLSelectElement, item: Item) {
+    select.setAttribute("aria-label", `Move ${item.title} to column`);
+    options.columns().forEach((c) => {
+      const option = el("option", "", c.title);
+      option.value = c.id;
+      select.append(option);
     });
+    select.value = item.status;
+    select.addEventListener("change", () => {
+      const current = options.find(item.id);
+      if (current) options.move(current, select.value);
+    });
+  }
+
+  function renderStory(reel: HTMLElement, item: Item, cover: HTMLElement) {
+    reel.append(template.content.cloneNode(true));
+    const get = (selector: string) =>
+      reel.querySelector<HTMLElement>(selector)!;
+    get(".reel-source-clipping").textContent = item.source || "News";
+    if (item.author && item.author !== item.source)
+      get(".story-author").textContent = item.author;
+    const date = reel.querySelector("time")!;
+    date.dateTime = item.createdAt;
+    date.textContent = new Date(item.createdAt).toLocaleDateString(undefined, {
+      month: "short",
+      day: "numeric",
+    });
+    get(".story-copy").prepend(cover);
+    get(".story-topic").textContent = item.topics[0] || "";
+    get(".reel-title").textContent = item.title;
+    get(".reel-description").textContent =
+      item.description || item.content.slice(0, 300);
+    const link = reel.querySelector<HTMLAnchorElement>(".reel-source")!;
+    const source = safeUrl(item.url);
+    if (source) link.href = source;
+    else link.remove();
+    get(".reel-read").addEventListener("click", () => options.details(item.id));
+    get(".reel-share").addEventListener("click", () => void share(item));
+    get(".reel-favorite").addEventListener("click", () =>
+      options.favorite(stories[swipe.getIndex()]),
+    );
+    get(".reel-track").addEventListener("click", () =>
+      track(stories[swipe.getIndex()]),
+    );
+    setupColumns(reel.querySelector("select")!, item);
   }
   function appendBatch(count = 20) {
     const end = Math.min(stories.length, rendered + count);
     for (let i = rendered; i < end; i++) {
-      const snapshot = stories[i],
-        item = options.find(snapshot.id) || snapshot;
+      const item = stories[i];
       const reel = el("article", "news-reel");
       reel.dataset.id = item.id;
       reel.setAttribute("aria-label", `Story ${i + 1}: ${item.title}`);
-      const cover = options.cover(item);
-      cover.classList.add("reel-media");
-      const originalImage = cover.querySelector("img");
-      if (originalImage) {
-        originalImage.classList.add("reel-cover");
-        const backdrop = originalImage.cloneNode(true) as HTMLImageElement;
-        backdrop.className = "reel-backdrop";
-        backdrop.alt = "";
-        backdrop.setAttribute("aria-hidden", "true");
-        cover.prepend(backdrop);
-      }
-      reel.append(cover, el("div", "reel-shade"));
-      const body = el("div", "reel-body");
-      const author = el("div", "reel-author");
-      const name =
-        item.author ||
-        item.source ||
-        (options.section === "ideas" ? "Project idea" : "News");
-      author.append(el("strong", "", name));
-      reel.append(
-        el(
-          "span",
-          "reel-source-clipping",
-          item.source ||
-            (options.section === "ideas" ? "Project idea" : "News"),
-        ),
-      );
-      const stamp = el(
-        "p",
-        "reel-date",
-        `${item.source && item.source !== name ? item.source + " · " : ""}${new Date(item.createdAt).toLocaleDateString(undefined, { month: "short", day: "numeric" })}`,
-      );
-      const topics = el("div", "reel-topics");
-      item.topics.forEach((topic) =>
-        topics.append(el("span", "", `#${topic.replace(/\s+/g, "")}`)),
-      );
-      body.append(
-        topics,
-        author,
-        stamp,
-        el("h2", "reel-title", item.title),
-        el(
-          "p",
-          "reel-description",
-          item.description ||
-            item.content.slice(0, 240) ||
-            "Open the story for more details.",
-        ),
-      );
-      const actions = el("div", "reel-actions");
-      const favorite = button(
-        "☆",
-        () => {
-          const current = options.find(item.id);
-          if (current) {
-            options.favorite(current);
-            sync();
-          }
-        },
-        `Favorite ${item.title}`,
-        "reel-favorite",
-      );
-      const favoriteWrap = el("div", "reel-action");
-      favoriteWrap.append(favorite, el("span", "", "Save"));
-      const followWrap = el("div", "reel-action");
-      followWrap.append(
-        button(
-          "▤",
-          () => {
-            const current = options.find(item.id);
-            if (!current) return;
-            const follow =
-              options
-                .columns()
-                .find(
-                  (c) =>
-                    c.id ===
-                    (options.section === "ideas" ? "build" : "following"),
-                ) || options.columns()[0];
-            options.move(current, follow.id);
-            message.textContent = `Saved to ${follow.title}.`;
-            sync();
-          },
-          `Track ${item.title} on the board`,
-          "reel-track",
-        ),
-        el("span", "", "Track"),
-      );
-      const shareWrap = el("div", "reel-action");
-      const shareButton = button(
-        "",
-        () => void share(item),
-        `Share ${item.title}`,
-        "reel-share",
-      );
-      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-      svg.setAttribute("width", "24");
-      svg.setAttribute("height", "24");
-      svg.setAttribute("viewBox", "0 0 24 24");
-      svg.setAttribute("fill", "none");
-      svg.setAttribute("stroke", "currentColor");
-      svg.setAttribute("stroke-width", "1.7");
-      svg.setAttribute("aria-hidden", "true");
-      const path = document.createElementNS(
-        "http://www.w3.org/2000/svg",
-        "path",
-      );
-      path.setAttribute("d", "M12 16V3m-5 5 5-5 5 5M4 13v7h16v-7");
-      svg.append(path);
-      shareButton.append(svg);
-      shareWrap.append(shareButton, el("span", "", "Share"));
-      const select = el("select", "reel-column");
-      select.setAttribute("aria-label", `Move ${item.title} to column`);
-      options.columns().forEach((c) => {
-        const option = el("option", "", c.title);
-        option.value = c.id;
-        select.append(option);
-      });
-      select.value = item.status;
-      select.addEventListener("change", () => {
-        const current = options.find(item.id);
-        if (current) {
-          options.move(current, select.value);
-          message.textContent = "Board position saved.";
-          sync();
-        }
-      });
-      followWrap.append(select);
-      const readWrap = el("div", "reel-action");
-      readWrap.append(
-        button(
-          "≡",
-          () => options.details(item.id),
-          `Read ${item.title}`,
-          "reel-read",
-        ),
-        el("span", "", "Read"),
-      );
-      actions.append(favoriteWrap, followWrap, readWrap);
-      const source = safeUrl(item.url);
-      if (source) {
-        const sourceWrap = el("div", "reel-action");
-        const link = el("a", "reel-source", "");
-        const sourceIcon = document.createElementNS(
-          "http://www.w3.org/2000/svg",
-          "svg",
-        );
-        sourceIcon.setAttribute("width", "22");
-        sourceIcon.setAttribute("height", "22");
-        sourceIcon.setAttribute("viewBox", "0 0 24 24");
-        sourceIcon.setAttribute("fill", "none");
-        sourceIcon.setAttribute("stroke", "currentColor");
-        sourceIcon.setAttribute("stroke-width", "1.7");
-        sourceIcon.setAttribute("aria-hidden", "true");
-        const sourcePath = document.createElementNS(
-          "http://www.w3.org/2000/svg",
-          "path",
-        );
-        sourcePath.setAttribute("d", "M14 3h7v7M21 3 10 14M10 4H4v16h16v-6");
-        sourceIcon.append(sourcePath);
-        link.append(sourceIcon);
-        link.href = source;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        link.setAttribute("aria-label", `Original source for ${item.title}`);
-        sourceWrap.append(link, el("span", "", "Source"));
-        actions.append(sourceWrap);
-      }
-      actions.append(shareWrap);
-      reel.append(body, actions);
       scroller.append(reel);
     }
     rendered = end;
   }
   async function share(item: Item) {
     const url = new URL(
-      `${options.base}${options.section}/?item=${encodeURIComponent(item.id)}`,
+      `${options.base}news/?item=${encodeURIComponent(item.id)}`,
       location.origin,
     ).href;
     try {
@@ -296,6 +202,7 @@ export function installNewsSwipe(host: HTMLElement, options: Options) {
       nextStories.map(({ favorite, status, ...item }) => item),
     ]);
     if (nextFingerprint === fingerprint) {
+      stories = nextStories;
       sync();
       return;
     }
@@ -311,7 +218,7 @@ export function installNewsSwipe(host: HTMLElement, options: Options) {
     rendered = 0;
     scroller.replaceChildren();
     message.textContent = "";
-    appendBatch(Math.max(20, nextIndex + 1));
+    appendBatch(nextIndex + 20);
     if (!stories.length) {
       const empty = el("div", "reels-empty");
       empty.append(
@@ -328,5 +235,14 @@ export function installNewsSwipe(host: HTMLElement, options: Options) {
   }
   host.querySelector("#detail-dialog")?.addEventListener("close", sync);
   host.querySelector("#edit-dialog")?.addEventListener("close", sync);
-  return { sync, refresh };
+  function showStory(id: string) {
+    const index = stories.findIndex((item) => item.id === id);
+    if (index >= 0 && index !== swipe.getIndex()) {
+      swipe.markInteracted();
+      if (index >= rendered - 2) appendBatch(index - rendered + 20);
+      swipe.scrollToIndex(index);
+      scroller.focus({ preventScroll: true });
+    }
+  }
+  return { sync, refresh, showStory };
 }

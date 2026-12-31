@@ -11,9 +11,7 @@ const fs = require("node:fs");
       ? { proxy: { server: process.env.DASHBOARD_TEST_PROXY } }
       : {}),
   });
-  const root =
-    process.env.DASHBOARD_TEST_URL ||
-    "http://localhost:4322/news/";
+  const root = process.env.DASHBOARD_TEST_URL || "http://localhost:4322/news/";
   const context = await browser.newContext({
     viewport: { width: 390, height: 844 },
     hasTouch: true,
@@ -39,9 +37,9 @@ const fs = require("node:fs");
     document.querySelector("#feed-status").textContent.includes("refreshed"),
   );
   assert.equal(await page.locator(".sidebar").isVisible(), false);
-  assert.equal(await page.locator(".mobile-bottom-nav").isVisible(), true);
+  assert.equal(await page.locator(".section-switch").isVisible(), true);
   assert.equal(
-    await page.locator(".mobile-bottom-nav [aria-current=page]").textContent(),
+    await page.locator(".section-switch [aria-current=page]").textContent(),
     "News",
   );
   assert.ok(
@@ -134,6 +132,31 @@ const fs = require("node:fs");
     "2 / 4",
     "Reading and returning keeps the current swipe story",
   );
+  // In the full article, a sideways swipe should leave vertical scrolling free.
+  await page.locator(".news-reel:not([inert]) .reel-read").click();
+  const heading = await page.locator("#detail-title").boundingBox();
+  const y = heading.y + 10;
+  await client.send("Input.dispatchTouchEvent", {
+    type: "touchStart",
+    touchPoints: [{ x: 270, y }],
+  });
+  for (let x = 250; x >= 90; x -= 20)
+    await client.send("Input.dispatchTouchEvent", {
+      type: "touchMove",
+      touchPoints: [{ x, y }],
+    });
+  await client.send("Input.dispatchTouchEvent", {
+    type: "touchEnd",
+    touchPoints: [],
+  });
+  await page.waitForFunction(
+    () => document.querySelector("#detail-position").textContent === "3 / 4",
+  );
+  await page.locator("[data-close=detail-dialog]").click();
+  await page.waitForFunction(
+    () =>
+      document.querySelector("#news-swipe-position").textContent === "3 / 4",
+  );
   await showView(page, "board");
   assert.ok(
     (await page.locator("[data-column=following] .item-card").count()) > 0,
@@ -143,22 +166,16 @@ const fs = require("node:fs");
   assert.equal(await page.locator("#news-swipe-dialog").isVisible(), true);
   await showView(page, "board");
   await page.locator("[data-column=following] .item-card").waitFor();
-  await page
-    .locator(".mobile-bottom-nav a")
-    .filter({ hasText: "Ideas" })
-    .click();
-  await page.locator("#interactive-workspace").waitFor();
+  assert.deepEqual(await page.locator(".section-switch a").allTextContents(), [
+    "News",
+    "Videos",
+  ]);
+  await page.locator(".section-switch a").last().click();
+  await page.locator("#video-news").waitFor();
   assert.equal(
-    await page.locator(".mobile-bottom-nav [aria-current=page]").textContent(),
-    "Ideas",
+    await page.locator(".section-switch [aria-current]").textContent(),
+    "Videos",
   );
-  await page
-    .locator(".mobile-bottom-nav a")
-    .filter({ hasText: "Plan" })
-    .click();
-  await page.locator("#interactive-workspace").waitFor();
-  await page.locator("[data-view=calendar]").click();
-  assert.equal(await page.locator(".workspace-calendar").isVisible(), true);
   // Narrow phones must retain all navigation and readable forms without overflow.
   await page.setViewportSize({ width: 320, height: 568 });
   await page.goto(root + "news/");
@@ -196,7 +213,7 @@ const fs = require("node:fs");
   assert.deepEqual(errors, []);
   await browser.close();
   console.log(
-    "Phone checks passed: bottom navigation, portrait/narrow/landscape layouts, real vertical touch swipe, keyboard/buttons, favorites and board tracking persistence, read-and-return, calendar, no overflow or JavaScript errors.",
+    "Phone checks passed: bottom navigation, portrait/narrow/landscape layouts, real vertical touch swipe, keyboard/buttons, favorites and board tracking persistence, read-and-return, no overflow or JavaScript errors.",
   );
 })().catch((error) => {
   console.error(error);

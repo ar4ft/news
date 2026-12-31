@@ -1,255 +1,183 @@
-/* Card grid on /videos/; the full-screen reader reuses swipe-reader styles. */
-.video-news-feed { display: grid; gap: 16px; }
-.video-news-top { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
-.video-news-top h1 { font-size: 1.6rem; margin: 0; }
-.video-news-top span { opacity: .75; font-variant-numeric: tabular-nums; }
-.video-news-fullscreen {
-  margin-left: auto;
-  min-height: 44px;
-  min-width: 44px;
-  padding: 10px 18px;
-  font: inherit;
-  font-weight: 700;
-  font-size: 1rem;
-  line-height: 1.3;
-  cursor: pointer;
-  border-radius: 7px;
-  border: 1px solid var(--accent, #126773);
-  background: var(--accent, #126773);
-  color: var(--on-accent, #fbfcf5);
-  box-shadow: 0 4px 10px #234d3c12;
+body:has(#video-news) {
+  --paper: #0b0c0e;
+  --ink: #fafafa;
+  --reading-muted: #b2b6bd;
+  --accent: #f2f6fa;
+  --focus: #c3e4ff;
+  background: var(--paper);
 }
-.video-news-intro { margin: 0; color: var(--text-secondary, #3d5558); max-width: 40rem; }
-.video-news-cards {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: 16px;
+body:has(#video-news) :is(.workspace, .topbar) { background: var(--paper); }
+body:has(#video-news) .section-switch [aria-current] { background: #393c40; }
+body:has(#video-news) .topbar button { background: #24272a; border: 0; color: white; }
+#video-news {
+  color: var(--ink);
+  color-scheme: dark;
+  & button {
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    min-width: 44px;
+    min-height: 44px;
+    background: transparent;
+    font-size: .9375rem;
+    padding: 0;
+  }
+  & button:enabled:hover { background: #ffffff16; }
+  & [hidden] { display: none; }
+  & #news-swipe-dialog {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    width: min(100%, 490px);
+    grid-template-columns: minmax(0, 1fr);
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+  & #news-swipe-dialog[hidden] { display: none; }
+  & #news-swipe-scroller { outline: none; }
+  & video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center bottom;
+    cursor: pointer;
+  }
+  & .video-info { padding: 0 16px; min-width: 0; }
+  & .video-timeline, & .video-meta, & .video-controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-size: .8125rem;
+    color: var(--reading-muted);
+  }
+  & .video-timeline {
+    font-size: .75rem;
+    height: 28px;
+    white-space: nowrap;
+  }
+  & .video-timeline input {
+    appearance: none;
+    background: transparent;
+    cursor: pointer;
+    height: 28px;
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    accent-color: white;
+  }
+  & .video-timeline input::-webkit-slider-runnable-track {
+    height: 3px;
+    background: linear-gradient(to right, white var(--played), #ffffff40 var(--played));
+  }
+  & .video-timeline input::-webkit-slider-thumb {
+    appearance: none;
+    border-radius: 50%;
+    margin-top: -4px;
+    height: 11px;
+    width: 11px;
+    background: white;
+  }
+  & .reel-source {
+    display: flex;
+    align-items: center;
+    gap: 3px;
+    color: inherit;
+    min-height: 28px;
+    min-width: 0;
+    white-space: nowrap;
+  }
+  & .reel-source span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  & .reel-source:not([href]) svg { display: none; }
+  & .video-meta time, & #news-swipe-position { flex: none; }
+  & #news-swipe-position { margin-left: auto; }
+  & .video-info h2 {
+    font: 650 1.0625rem/1.25 var(--font-display);
+    letter-spacing: -.012em;
+    margin: 2px 0 4px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    height: 2.5em;
+    overflow: hidden;
+    overflow-wrap: anywhere;
+  }
+  & a[href]:hover { text-decoration: underline; }
+  & .video-controls { gap: 2px; color: white; margin-inline: -8px; }
+  & #video-news-close { padding: 0 8px; }
+  & .reel-keep { margin-left: auto; padding-inline: 8px; }
+  & .reel-keep:disabled svg, & #video-play svg:first-child { fill: currentColor; }
+  & #video-play[data-playing="true"] svg:first-child,
+  & #video-play[data-playing="false"] svg:last-child,
+  & #video-news-sound[aria-pressed="true"] svg:first-child,
+  & #video-news-sound[aria-pressed="false"] svg:last-child { display: none; }
+  & .reel-cc { font-weight: 700; }
+  & .reel-cc[aria-pressed="true"] { text-decoration: underline 2px; text-underline-offset: 4px; }
+  & .reels-navigation {
+    position: absolute;
+    left: calc(100% + 24px);
+    top: 40%;
+    display: grid;
+    gap: 12px;
+  }
+  & .reels-navigation button { border-radius: 50%; background: #ffffff12; }
+  & #news-swipe-status:not(:empty) {
+    bottom: 170px;
+    left: 12px;
+    background: #101214;
+    padding: 8px;
+  }
 }
-.video-card {
+#video-news-feed {
+  max-width: 760px;
+  margin: auto;
+}
+.video-news-top {
   display: flex;
-  flex-direction: column;
-  margin: 0;
-  padding: 0;
-  overflow: hidden;
-  text-align: left;
-  cursor: pointer;
-  background: var(--surface, #fbfcf5);
-  color: inherit;
-  border: 1px solid var(--border, #d5e0d8);
-  border-radius: 16px;
-  box-shadow: 3px 4px 0 #063f4b22;
-  min-height: 44px;
-}
-.video-card:hover,
-.video-card:focus-visible {
-  outline: 2px solid var(--accent, #126773);
-  outline-offset: 2px;
-}
-.video-card-poster {
-  width: 100%;
-  aspect-ratio: 9 / 16;
-  object-fit: cover;
-  background: #0d1d21;
-  display: block;
-}
-.video-card-fallback { min-height: 200px; }
-.video-card-body { padding: 12px 14px 14px; display: grid; gap: 6px; }
-.video-card-meta { margin: 0; font-size: .75rem; color: var(--text-secondary, #3d5558); }
-.video-card-title {
-  margin: 0;
-  font-size: 1rem;
-  line-height: 1.3;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-#video-news-status:empty { display: none; }
-.news-swipe-open #video-news {
-  height: auto;
-  min-height: 0;
-  display: block;
-}
-#video-news #news-swipe-dialog[hidden],
-#video-news-feed[hidden] { display: none !important; }
-
-/* News swipe reels can still play a story's video under the text overlay. */
-.news-reel .reel-media video,
-.news-reel .reel-inline-video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  object-position: center;
-  background: #0000;
-  z-index: 1;
-  cursor: pointer;
-}
-
-/* Video News reader: the clip is primary; no gray scrim over burned-in captions. */
-#video-news #news-swipe-dialog,
-#video-news #news-swipe-dialog .news-reel,
-#video-news #news-swipe-dialog .reel-media {
-  background: #000;
-}
-#video-news #news-swipe-dialog .reel-media {
-  /* Leave a strip under the video for title/meta so they don't cover the credit. */
-  inset: 0 0 72px 0;
-  width: auto;
-  height: auto;
-  z-index: 0;
-  overflow: hidden;
-}
-#video-news #news-swipe-dialog .reel-media video,
-#video-news #news-swipe-dialog .reel-inline-video {
-  background: #000;
-  object-fit: contain;
-  object-position: center bottom;
-}
-#video-news #news-swipe-dialog .reel-media video.has-ticks {
-  /* Legacy videos ("ticks": true in videos.json, rendered before 2026-11-20) are 720×1280 with
-     Stories-style ticks painted at y=22–28. Crop the top 32px here only. The text reader still shows the full frame. */
-  transform-origin: center bottom;
-  transform: scale(calc(1280 / 1248));
-}
-#video-news #news-swipe-dialog .reel-shade,
-#video-news #news-swipe-dialog .reel-backdrop,
-#video-news #news-swipe-dialog .reel-source-clipping,
-#video-news #news-swipe-dialog .reel-topics,
-#video-news #news-swipe-dialog .video-reel-links {
-  display: none;
-}
-#video-news #news-swipe-dialog .reels-topbar {
-  background: transparent;
-  justify-content: flex-end;
-  pointer-events: none;
-}
-/* Keep the heading and live counter for assistive tech; show the count in the bottom meta. */
-#video-news #news-swipe-dialog .reels-topbar > div:first-of-type {
-  position: absolute !important;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
-  pointer-events: none;
-}
-#video-news #news-swipe-dialog .reader-tools {
-  pointer-events: auto;
-}
-/* Fade only in the reserved bottom strip, not over captions. */
-#video-news #news-swipe-dialog .news-reel::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 72px;
-  background: linear-gradient(transparent, #000a);
-  pointer-events: none;
-  z-index: 2;
-}
-#video-news #news-swipe-dialog .reel-body {
-  left: 14px;
-  right: 58px;
-  bottom: 8px;
-  top: auto;
-  max-height: 62px;
-  overflow: hidden;
-  z-index: 3;
-  text-shadow: none;
-}
-#video-news #news-swipe-dialog .reel-date {
-  font-size: 0.6875rem;
-  line-height: 1.3;
-  margin: 0 0 3px;
-  color: #fbfcf5;
-  text-shadow: 0 1px 2px #000, 0 0 8px #000c;
-}
-#video-news #news-swipe-dialog .reel-title {
-  font-size: 0.9375rem;
-  line-height: 1.25;
-  font-weight: 650;
-  letter-spacing: 0;
-  margin: 0;
-  -webkit-line-clamp: 2;
-  color: #fbfcf5;
-  text-shadow: 0 1px 2px #000, 0 0 8px #000c;
-}
-#video-news #news-swipe-dialog .video-reel-progress {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  z-index: 4;
-  height: 3px;
-  background: #ffffff33;
-  pointer-events: none;
-}
-#video-news #news-swipe-dialog .video-reel-progress span {
-  display: block;
-  height: 100%;
-  width: 0;
-  background: #ffd65c;
-}
-/* Compact rail in the lower-right, beside the title and below the caption band. */
-#video-news #news-swipe-dialog .reel-actions {
-  top: auto;
-  right: 8px;
-  bottom: 10px;
-  gap: 6px;
-  width: 40px;
-  z-index: 3;
-  display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   align-items: center;
+  gap: 12px;
+  padding: 12px 0;
 }
-#video-news #news-swipe-dialog .reel-actions button,
-#video-news #news-swipe-dialog .reel-actions a {
-  width: 40px;
-  height: 40px;
-  min-width: 40px;
-  min-height: 40px;
-  font-size: 1.05rem;
+.video-news-top h1 { font-size: 1.6rem; letter-spacing: -.03em; }
+#video-news-count, .video-card-meta { color: var(--reading-muted); font-size: .875rem; }
+#video-news-fullscreen { margin-left: auto; }
+#video-news .video-card {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 18px;
+  border-radius: 0;
+  border-top: 1px solid #ffffff22;
+  padding-block: 12px;
 }
-#video-news #news-swipe-dialog .reel-action > span {
-  font-size: 0.5rem;
-  line-height: 1;
-  margin-top: 0;
-}
-/* Swipe is enough on phones; keep ↑/↓ for pointer/desktop, under the top bar. */
-#video-news #news-swipe-dialog > .reels-navigation {
-  top: calc(12px + env(safe-area-inset-top, 0px) + 52px);
-  bottom: auto;
-  right: 12px;
-  flex-direction: column;
-  gap: 8px;
-}
-#video-news #news-swipe-dialog > .reels-navigation button {
-  width: 40px;
-  height: 40px;
-}
-@media (pointer: coarse), (max-width: 900px) {
-  #video-news #news-swipe-dialog > .reels-navigation {
-    display: none;
-  }
-  #video-news #news-swipe-dialog .reel-action > span {
-    display: none;
-  }
-}
+.video-card-poster { width: 65px; flex: none; aspect-ratio: 9/16; background: #141619; }
+.video-card-title { font-size: 1.1rem; margin-top: 4px; overflow-wrap: anywhere; }
 .visually-hidden {
-  position: absolute !important;
+  position: absolute;
   width: 1px;
   height: 1px;
   overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
+  clip-path: inset(50%);
 }
 .watch-video { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; }
-
-@media (max-width: 760px) {
-  .video-news-top h1 { font-size: 1.3rem; }
-  .video-news-cards { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
-  .video-news-fullscreen { width: 100%; margin-left: 0; }
+@media (max-width: 680px) {
+  #video-news .reels-navigation { display: none; }
+}
+@media (max-width: 365px) {
+  #video-news .reel-keep span { display: none; }
+}
+@media (max-height: 480px) and (orientation: landscape) {
+  #video-news #news-swipe-dialog {
+    width: auto;
+    max-width: 800px;
+    grid-template: 1fr / minmax(0, 1fr) minmax(270px, 55%);
+    align-items: center;
+    padding-right: 10px;
+    & .reels-navigation { display: none; }
+    & .reel-keep span { display: none; }
+  }
 }

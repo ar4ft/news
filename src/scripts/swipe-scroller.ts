@@ -1,7 +1,6 @@
 /** Shared vertical swipe reader: snap scrolling, gestures, and keyboard. */
 export type SwipeScroller = {
   getIndex: () => number;
-  setIndex: (value: number) => void;
   getInteracted: () => boolean;
   markInteracted: () => void;
   go: (target: number) => void;
@@ -45,10 +44,14 @@ export function installSwipeScroller(options: Options): SwipeScroller {
   const reducedMotion = () =>
     matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // clientHeight rounds fractional pixels. That rounding accumulates over
+  // thousands of items, especially on deep links or after rotating the phone.
+  const pageHeight = () => scroller.getBoundingClientRect().height;
+
   function sync() {
     const n = count();
     scroller.querySelectorAll<HTMLElement>(itemSelector).forEach((reel, i) => {
-      reel.inert = i !== index;
+      if (reel.inert !== (i !== index)) reel.inert = i !== index;
     });
     if (counter) counter.textContent = n ? `${index + 1} / ${n}` : emptyLabel;
     if (previous) previous.disabled = index === 0 || !n;
@@ -62,8 +65,9 @@ export function installSwipeScroller(options: Options): SwipeScroller {
     target = Math.max(0, Math.min(n - 1, target));
     ensureVisible?.(target);
     scroller.scrollTo({
-      top: target * scroller.clientHeight,
-      behavior: reducedMotion() ? "instant" : "smooth",
+      top: target * pageHeight(),
+      behavior:
+        reducedMotion() || Math.abs(index - target) > 1 ? "instant" : "smooth",
     });
   }
 
@@ -76,14 +80,14 @@ export function installSwipeScroller(options: Options): SwipeScroller {
     }
     index = Math.max(0, Math.min(n - 1, target));
     ensureVisible?.(index);
-    scroller.scrollTo({ top: index * scroller.clientHeight, behavior });
+    scroller.scrollTo({ top: index * pageHeight(), behavior });
     sync();
   }
 
   const resize = new ResizeObserver(() => {
     if (!dialog.hidden)
       scroller.scrollTo({
-        top: index * scroller.clientHeight,
+        top: index * pageHeight(),
         behavior: "instant",
       });
   });
@@ -95,13 +99,16 @@ export function installSwipeScroller(options: Options): SwipeScroller {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
         const n = count();
+        if (!pageHeight()) return;
+        const previousIndex = index;
         index = Math.max(
           0,
           Math.min(
             Math.max(n, 1) - 1,
-            Math.round(scroller.scrollTop / scroller.clientHeight),
+            Math.round(scroller.scrollTop / pageHeight()),
           ),
         );
+        if (index === previousIndex) return;
         onNearEnd?.(index);
         sync();
       });
@@ -190,9 +197,6 @@ export function installSwipeScroller(options: Options): SwipeScroller {
 
   return {
     getIndex: () => index,
-    setIndex: (value) => {
-      index = value;
-    },
     getInteracted: () => interacted,
     markInteracted: () => {
       interacted = true;

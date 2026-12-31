@@ -84,11 +84,11 @@ Policy: **one video per new news story**, kept 60 days, pinned videos forever.
 
 ## Full-screen reader
 
-The Video news page lists poster cards with a **Full screen** button. Opening full screen, tapping a card, or following a `videos/#<id>` link (including **▶ Watch video** on News) uses the same swipe reader as News and Ideas: one video per screen, swipe up or down, arrow keys, and Esc to close.
+Videos opens directly in the player. Swipe up or down or use the arrow keys to change clips. Choose **Library** or press Escape to browse titles and durations. **Resume** returns to the current clip. A `videos/#<id>` link opens the matching video directly.
 
-In the reader, the video fills the screen (contained on black) with no gray overlay, so burned-in captions stay readable. A compact title and source sit at the bottom-left; Story, Dashboard, and Keep forever stay on the right. The current video autoplays muted; tap the video or the sound control to unmute. Only the current video and the next one are preloaded. Swiping away pauses playback.
+Tap the video or press Space with the player focused to pause or resume. The sound button and M toggle audio. The controls below the frame include a seek bar, optional subtitles and **Keep**. The headline opens the news item and the source opens the original link. The current video starts muted unless sound was enabled. Reduced motion disables autoplay.
 
-News swipe reels also play the matching video inline when one exists, and still offer **Watch video** to open this reader at that story.
+News displays text and offers **Watch** when a clip is available. Only the active video and nearby players are mounted. Leaving a clip pauses it.
 
 ## Automatic pipeline (GitHub Actions)
 

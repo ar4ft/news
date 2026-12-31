@@ -1,6 +1,6 @@
 # Personal dashboard
 
-An Astro static dashboard for news, project ideas, todos, and calendars. Designed for GitHub Pages: commit content or code to `main` and GitHub Actions builds and deploys the site.
+An Astro reader for news and short videos. GitHub Actions builds and deploys the site to GitHub Pages on pushes to `main`.
 
 ## Run locally
 
@@ -37,27 +37,26 @@ Private repository Pages publishing requires an eligible GitHub plan. Repository
 
 ## Use your workspace
 
-News and Ideas have **Swipe**, **Feed**, **Timeline**, and **Kanban** views. Feeds and timelines use social post cards with author/source attribution, cover images, summaries, text excerpts, source links, and read-more controls. Todos & Calendar has only **Kanban** and **Calendar** views, opening in Kanban by default and remembering your calendar choice. Older planning Feed/Timeline preferences open Kanban. Views share the same items, favorites, notes, and board positions.
+The home page opens **News**. Use the switcher to move between **News** and **Videos**. The search button opens the news filters, appearance settings and the **Swipe**, **Feed**, **Timeline**, and **Kanban** views. The views share favorites, notes and board positions.
 
 - Drag a card or its grab handle with a mouse, or drag the handle on touch screens, to move it between columns and reorder it. Grab handles also support arrow keys. The column menu on each card also works with touch and keyboard.
-- Use **Edit columns** to add, rename, reorder, or remove columns. Removing a column retains its cards in the first remaining column. Planning's Done column is retained for task completion.
+- Use **Edit columns** to add, rename, reorder, or remove columns. Removing a column retains its cards in the first remaining column.
 - Open any item for details, full text or notes, source link, favorite, edit, and delete. Previous/Next and arrow keys browse the current filtered list. Details have shareable `?item=ID` links for repository/feed items. Browser-only items need a backup on the receiving device.
 - News & reading prevents adding or editing a story to a source URL already saved in another news item, across sources and columns. Tracking parameters, fragments and trailing slashes do not create separate stories. Feed imports reject duplicate links within a batch and retain an existing saved story when another source supplies its URL.
-- Use **Add item** and **Edit** to change titles, topics, summaries, content, source links, board status, idea next steps, and task/event dates. Planning's Done lane marks tasks complete; moving out marks them incomplete.
-- Search includes titles, summaries, full text, topics, source, and next steps. Combine search with a topic, source/stage subsection, and Favorites.
+- Use **Add item** or **Manage story → Edit** to change titles, topics, summaries, content, source links and board status.
+- Search includes titles, summaries, full text, topics and sources. Combine it with a topic, source or favorites filter.
 - **Group by Topic** groups feeds, timelines, and boards. Items with multiple topics appear in each group.
 - Feed lists paginate in batches of 30. **Sideways cards** switches to a horizontal snap feed with Previous/Next and keyboard arrow controls. Swipe on touch devices or scroll horizontally.
-- Calendar entries come from the same editable planning items, including tasks with due dates.
 
 Your edits save in this browser's localStorage under `personal-dashboard:workspace:v1`. Separate tabs share updates. This is a static public site: changes are personal to the current browser, do not commit to GitHub, and do not automatically sync across devices. **Feeds & backup → Export workspace** saves all local items, favorites, columns, notes, ordering, feed cache, and source settings. Restore that backup on another device; a recovery backup downloads before replacement. If storage is unavailable, keep the tab open and export before leaving.
 
-The existing v1 task checkmarks are migrated on the first visit to an interactive section.
+The original Ideas data remains in the repository. Ideas and planning pages are no longer built. Existing v1 backups can still be imported.
 
-Starter content remains in `src/data/dashboard.json`. News links and dated events are examples. News and Ideas details render Markdown supplied by a feed or your notes, including links, images, tables, fenced Mermaid diagrams and embedded videos; the dashboard does not scrape linked websites. If no full text is supplied, open the original source.
+Starter content lives in `src/data/dashboard.json`. News details render the Markdown supplied in the feed or your notes. If only a summary is available, follow the original source for the full article.
 
 ## Markdown details
 
-Write Markdown in the **Full text / notes** editor or the feed item's `content` string. The editor includes examples. News and Ideas support headings, emphasis, lists, task lists, quotes, code blocks, tables, clickable links, images, and fenced `mermaid` diagrams. Put a link to an MP4/WebM/OGV/OGG file, YouTube video or Vimeo video in its own paragraph to embed it. YouTube/Vimeo players load on Play; raw HTML, arbitrary iframes and scripts remain visible text. Tasks and calendar notes remain plain text.
+Write Markdown in the **Full text / notes** editor or the feed item's `content` string. The editor includes examples. News supports headings, emphasis, lists, task lists, quotes, code blocks, tables, clickable links, images, and fenced `mermaid` diagrams. Put a link to an MP4/WebM/OGV/OGG file, YouTube video or Vimeo video in its own paragraph to embed it. YouTube/Vimeo players load on Play; raw HTML, arbitrary iframes and scripts remain visible text.
 
 Read [Markdown content examples](docs/markdown-content.md) for syntax, video formats, asset paths, safe rendering and offline behavior. Existing feed/backup format stays at version 1: no new fields are required.
 
@@ -81,7 +80,7 @@ There are no API credentials or remote feed dependencies in this starter. Body t
 
 ## Browser interaction checks
 
-The committed browser test covers all three sections, native drag/drop, reorder persistence, editing, favorites, search/topics, feed updates, backup restore, calendar creation, overview consistency, details, and mobile layout. Run the preview in one terminal, then run the browser suite in another:
+The browser suite covers swipe gestures, media controls, deep links, reading, search, editing, boards, feed updates, backup restore, offline use and mobile layouts. Start a preview in one terminal and run the browser suite in another.
 
 ```sh
 npm exec playwright install chromium
@@ -123,20 +122,20 @@ Videos for every news story are rendered and hosted by GitHub Actions; nothing r
 
 ## Phone experience
 
-News and Ideas open directly in a vertical swipe reader. On phones and tablets, Home, News, Ideas and Plan stay available in the bottom navigation; larger screens use the left sidebar with a centered reader. Swipe up/down or use the arrows to browse. Save, Track, Read, Source and Share sit on the right, along with a board-column selector. The top-right + adds an item; the menu opens search, topics, favorites, subsections, Feed/Timeline/Kanban views, editing, backups and App settings. Closing details returns to the current story. Image-free and failed-image stories keep a plain green-to-dark gradient without repeated text. The reader loads cards in batches and supports landscape, safe-area insets, keyboard controls and reduced-motion preferences.
+Swipe up or down to browse headlines. Tap **Read story** for the available text, then swipe left or right between stories. Closing the reader returns to the last story you viewed. **Original** opens the source. **Watch** opens a matching video when one is available. The plus button adds a story.
 
 The phone browser regression suite exercises real touch scrolling, bottom navigation, swipe tracking and favorites, read-and-return, narrow and landscape layouts. Edits remain browser-local and use the same backups as the desktop app.
 
 ## Install on your phone (PWA)
 
-Open [the dashboard](https://arafkt.github.io/news/) and tap **App** (in the reader menu on News/Ideas). The app shows instructions for your device and its offline status.
+Open [the dashboard](https://arafkt.github.io/news/) and tap **App** (under Search in News). The app shows instructions for your device and its offline status.
 
 - **iPhone/iPad:** open the site in Safari, choose **Share → Add to Home Screen**, enable **Open as Web App** if shown, then tap **Add**. Launch the new **Dashboard** icon.
 - **Android:** open the site in Chrome, tap **Install app** in the App panel when offered, or use **⋮ → Install app / Add to Home screen** and confirm. Launch the **Dashboard** icon. Browser labels vary; if an in-app browser has no install option, open the URL directly in Chrome.
 
 Installation runs the dashboard in its own standalone window. iOS uses the Share menu rather than an automatic install prompt. Android's prompt is controlled by the browser and may appear after interacting with the site; menu installation remains available. Installed apps hide installation guidance. Before relying on offline access, wait for **Ready for offline use** in the App panel.
 
-After the first successful online visit, all dashboard sections, bundled images, and app assets work offline. You can read cached content, edit boards and notes, and save favorites. New feeds, external article links, and remote images require a connection. The repository feed keeps its last successfully fetched response for offline reading; browser-local feed imports remain in your workspace backup.
+After the first successful online visit, all dashboard sections, bundled images, and app assets work offline. You can read cached content, edit boards and notes, and save favorites. New feeds, external article links, and remote images and video playback require a connection. The repository feed keeps its last successfully fetched response for offline reading; browser-local feed imports remain in your workspace backup.
 
 A new deployment offers an **Update** button after its offline files finish downloading. Updating reloads open dashboard tabs and preserves local workspace data. Installation does not add cross-device sync; export a backup before clearing browser/site storage. Phone browsers may keep the installed app's storage separate from an existing browser tab, so import a workspace backup if needed.
 
@@ -147,7 +146,7 @@ If the GitHub owner changes, GitHub Pages uses a different hostname. Browser sto
 
 ## Design and accessibility
 
-The dashboard uses a teal clipping-board design, shared light/dark tokens, bundled display typography, scalable text, and consistent icons. Phone administrative actions are under **Manage** beside **Add item**; desktop actions remain directly available. Phone controls have 44px touch targets, including narrow calendars. Keyboard focus survives favorite/column changes, and empty searches offer a Clear filters action. Reduce Motion, More Contrast, and forced-colors preferences are supported. Large feeds remain batched while search covers all items.
+News uses a centered reading column and supports light and dark appearance. Videos play against a dark background with controls below the frame. Touch gestures have keyboard alternatives. Reduced motion disables video autoplay and animated scrolling.
 
 The requested `swiftui-pro` agent skill is installed in `.agents/skills/swiftui-pro` with its source pinned in `skills-lock.json`. Its relevant design and accessibility principles have been adapted to this Astro PWA. See [design notes and validation](docs/design.md).
 

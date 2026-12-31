@@ -15,9 +15,7 @@ const { showView } = require("./browser-views.cjs");
         }
       : {}),
   });
-  const root =
-    process.env.DASHBOARD_TEST_URL ||
-    "http://localhost:4322/news/";
+  const root = process.env.DASHBOARD_TEST_URL || "http://localhost:4322/news/";
   const context = await browser.newContext({
     viewport: { width: 1440, height: 1000 },
     serviceWorkers: "block",
@@ -83,12 +81,12 @@ const { showView } = require("./browser-views.cjs");
   );
   assert.equal(await active().locator(".reel-media").innerText(), "");
   assert.equal(await page.locator(".media-title, .media-caption").count(), 0);
-  assert.equal(await page.locator(".sidebar").isVisible(), true);
-  assert.equal(await page.locator(".mobile-bottom-nav").isVisible(), false);
+  assert.equal(await page.locator(".section-switch").isVisible(), true);
+
   const pane = await page.locator("#news-swipe-dialog").boundingBox();
   assert.ok(
-    pane.x > 244 && pane.width <= 640,
-    "Desktop centers the reader beside left navigation",
+    Math.abs(pane.x * 2 + pane.width - 1440) < 2 && pane.width <= 640,
+    "Desktop centers the reader",
   );
   assert.ok(
     await active()
@@ -117,11 +115,12 @@ const { showView } = require("./browser-views.cjs");
       .evaluate((img) => img.complete && img.naturalWidth > 0),
   );
   await page.locator("#news-swipe-next").click();
-  await active().locator(".media-fallback").waitFor();
+  await active().locator(".media-fallback").waitFor({ state: "attached" });
+  assert.ok(await active().locator(".media-fallback").isHidden());
   assert.equal(
     await active().locator(".reel-media").innerText(),
     "",
-    "Failed images also keep a blank gradient",
+    "Failed images also leave no placeholder text",
   );
   await page
     .locator("#news-swipe-scroller")
@@ -151,7 +150,7 @@ const { showView } = require("./browser-views.cjs");
   await page.locator("#workspace-search").fill("nothing matches");
   await page.getByRole("button", { name: "Close reader controls" }).click();
   assert.equal(await page.locator(".reels-empty").isVisible(), true);
-  assert.equal(await page.locator(".sidebar").isVisible(), true);
+  assert.equal(await page.locator(".section-switch").isVisible(), true);
   await page.locator("#reader-controls-open").click();
   await page.locator("#workspace-search").fill("");
   await page.locator("#topic-filter").selectOption("Testing");
@@ -163,25 +162,22 @@ const { showView } = require("./browser-views.cjs");
   await showView(page, "board");
   assert.equal(await page.locator(".item-card").count(), 50);
   await showView(page, "swipe");
-  await page.locator(".sidebar a").filter({ hasText: "Project ideas" }).click();
-  await page.locator("#news-swipe-dialog").waitFor();
-  assert.equal(
-    await page.locator("#news-swipe-title").innerText(),
-    "Your ideas",
-  );
   await active().locator(".reel-track").click();
-  assert.equal(await active().locator(".reel-column").inputValue(), "build");
+  assert.equal(
+    await active().locator(".reel-column").inputValue(),
+    "following",
+  );
   await active().locator(".reel-share").click();
   assert.ok(
     (await page.evaluate(() => window.__sharedStory.url)).includes(
-      "ideas/?item=",
+      "news/?item=",
     ),
   );
   await showView(page, "board");
-  assert.ok(await page.locator("[data-column=build] .item-card").count());
+  assert.ok(await page.locator("[data-column=following] .item-card").count());
   await showView(page, "swipe");
   fs.mkdirSync("test-output", { recursive: true });
-  await page.screenshot({ path: "test-output/swipe-ideas-desktop.png" });
+  await page.screenshot({ path: "test-output/swipe-news-desktop.png" });
   for (const size of [
     { width: 1024, height: 768 },
     { width: 768, height: 1024 },
@@ -197,24 +193,22 @@ const { showView } = require("./browser-views.cjs");
       ),
       "No horizontal overflow",
     );
-    if (size.width <= 900) {
-      assert.equal(await page.locator(".mobile-bottom-nav").isVisible(), true);
-      const nav = await page.locator(".mobile-bottom-nav").boundingBox(),
+    if (size.width <= 900 && size.height > 480) {
+      assert.equal(await page.locator(".section-switch").isVisible(), true);
+      const nav = await page.locator(".section-switch").boundingBox(),
         reader = await page.locator("#news-swipe-dialog").boundingBox();
       assert.ok(
         reader.y + reader.height <= nav.y,
         "Reader leaves space for section navigation",
       );
       await page.screenshot({
-        path: `test-output/swipe-ideas-${size.width}.png`,
+        path: `test-output/swipe-news-${size.width}.png`,
       });
-    } else assert.equal(await page.locator(".sidebar").isVisible(), true);
+    } else
+      assert.equal(await page.locator(".section-switch").isVisible(), true);
   }
   // Live navigation remains clickable without dismissing a modal reader.
-  await page
-    .locator(".mobile-bottom-nav a")
-    .filter({ hasText: "News" })
-    .click();
+  await page.locator(".section-switch a").filter({ hasText: "News" }).click();
   await page.locator("#news-swipe-title").waitFor();
   assert.equal(
     await page.locator("#news-swipe-title").innerText(),
@@ -223,7 +217,7 @@ const { showView } = require("./browser-views.cjs");
   assert.deepEqual(errors, []);
   await browser.close();
   console.log(
-    "Embedded reader checks passed: News/Ideas defaults, blank and failed-image covers, images, persistent navigation, stable focus/position, filters, batching, details, boards, sharing and desktop/tablet/phone layouts.",
+    "Embedded reader checks passed: News default, blank and failed-image covers, images, persistent navigation, stable focus/position, filters, batching, details, boards, sharing and desktop/tablet/phone layouts.",
   );
 })().catch((error) => {
   console.error(error);

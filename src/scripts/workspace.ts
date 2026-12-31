@@ -20,7 +20,11 @@ import {
   safeImageUrl,
 } from "../lib/workspace.mjs";
 import type { Item, State, Section } from "../lib/workspace.mjs";
-import { parseVideoManifest, videoHref, VIDEO_MANIFEST_MAX_BYTES } from "../lib/videos.mjs";
+import {
+  parseVideoManifest,
+  videoHref,
+  VIDEO_MANIFEST_MAX_BYTES,
+} from "../lib/videos.mjs";
 import type { Video } from "../lib/videos.mjs";
 const host = document.querySelector<HTMLElement>("#interactive-workspace");
 if (host) initialize(host);
@@ -33,13 +37,12 @@ function initialize(host: HTMLElement) {
     host.querySelector<T>(selector)!;
   // "Watch video" links come from videos.json by feed ID; feed.json stays v1.
   let videosByFeedId = new Map<string, Video>();
-  let reelMuted = true;
   const watchLink = (item: Item, cls: string) => {
     const video = videosByFeedId.get(item.id);
     if (!video) return null;
     const a = document.createElement("a");
     a.className = cls + " watch-video";
-    a.textContent = "▶ Watch video";
+    a.textContent = "Watch video";
     a.href = videoHref(video.id, base);
     a.setAttribute("aria-label", `Watch the video about ${item.title}`);
     return a;
@@ -104,21 +107,6 @@ function initialize(host: HTMLElement) {
         version: 1,
         state: JSON.parse(raw),
       });
-    else {
-      const tasks = JSON.parse(
-        localStorage.getItem("personal-dashboard:tasks:v1") || "{}",
-      );
-      seed
-        .filter((i) => i.type === "task")
-        .forEach((i) => {
-          const id = i.id.split(":").slice(2).join(":");
-          if (typeof tasks?.[id] === "boolean")
-            state.edits[i.id] = {
-              done: tasks[id],
-              status: tasks[id] ? "done" : "todo",
-            };
-        });
-    }
   } catch {
     storageProblem = true;
     $("#save-status").textContent =
@@ -130,26 +118,11 @@ function initialize(host: HTMLElement) {
     group = "none",
     swipe = false,
     limit = 30;
-  let view =
-    subsection === "Calendar"
-      ? "calendar"
-      : section !== "planning"
-        ? "swipe"
-        : state.views[section] || "board";
-  // Older workspaces may remember a planning feed or timeline; keep their data
-  // and open Kanban now that planning has only board and calendar views.
-  if (section === "planning" && view !== "board" && view !== "calendar")
-    view = "board";
+  let view = "swipe";
   let currentDetail = "",
     editingId = "",
     detailOrder: string[] = [],
     busy = false;
-  let calendarMonth = new Date(
-      new Date().getFullYear(),
-      new Date().getMonth(),
-      1,
-    ),
-    calendarDay = "";
   const announce = (message: string) => {
     $("#action-status").textContent = message;
   };
@@ -205,10 +178,9 @@ function initialize(host: HTMLElement) {
       `Moved to ${state.columns[section].find((c) => c.id === column)?.title}.`,
     );
     if (currentDetail === item.id) renderDetail();
-    if (section !== "planning")
-      showClipFeedback(
-        `Clipped to ${state.columns[section].find((c) => c.id === column)?.title || "your board"}.`,
-      );
+    showClipFeedback(
+      `Clipped to ${state.columns[section].find((c) => c.id === column)?.title || "your board"}.`,
+    );
   }
   const boardDrag = installBoardDrag(
     content,
@@ -237,9 +209,7 @@ function initialize(host: HTMLElement) {
     return n;
   }
   function dateLabel(item: Item) {
-    return new Date(
-      `${item.date || item.createdAt.slice(0, 10)}T12:00:00`,
-    ).toLocaleDateString(undefined, {
+    return new Date(item.createdAt).toLocaleDateString(undefined, {
       year: "numeric",
       month: "short",
       day: "numeric",
@@ -425,9 +395,9 @@ function initialize(host: HTMLElement) {
     move: setColumn,
     details: openDetail,
     cover: coverImage,
+    video: (id) => videosByFeedId.get(id),
     columns: () => state.columns[section],
     base,
-    section,
   });
   const controls = $("#workspace-controls");
   const controlsHome = document.createComment("workspace controls");
@@ -546,123 +516,6 @@ function initialize(host: HTMLElement) {
     });
     target.append(n);
   }
-  function renderCalendar(list: Item[]) {
-    const events = list.filter((i) => i.date),
-      today = new Date();
-    const key = (d: Date) =>
-      `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-    const panel = el("section", "panel workspace-calendar"),
-      controls = el("div", "calendar-controls"),
-      nav = el("div");
-    controls.append(
-      el(
-        "h2",
-        "",
-        calendarMonth.toLocaleDateString(undefined, {
-          month: "long",
-          year: "numeric",
-        }),
-      ),
-    );
-    nav.append(
-      btn(
-        "←",
-        () => {
-          calendarMonth.setMonth(calendarMonth.getMonth() - 1);
-          calendarDay = "";
-          render();
-        },
-        "",
-        "Previous month",
-      ),
-      btn("Today", () => {
-        calendarMonth = new Date(today.getFullYear(), today.getMonth(), 1);
-        calendarDay = key(today);
-        render();
-      }),
-      btn(
-        "→",
-        () => {
-          calendarMonth.setMonth(calendarMonth.getMonth() + 1);
-          calendarDay = "";
-          render();
-        },
-        "",
-        "Next month",
-      ),
-    );
-    controls.append(nav);
-    panel.append(controls);
-    const week = el("div", "calendar-week");
-    ["M", "T", "W", "T", "F", "S", "S"].forEach((d) =>
-      week.append(el("span", "", d)),
-    );
-    panel.append(week);
-    const grid = el("div", "calendar-grid"),
-      offset = (calendarMonth.getDay() + 6) % 7;
-    for (let i = 0; i < offset; i++) grid.append(el("span"));
-    const days = new Date(
-      calendarMonth.getFullYear(),
-      calendarMonth.getMonth() + 1,
-      0,
-    ).getDate();
-    for (let day = 1; day <= days; day++) {
-      const date = new Date(
-          calendarMonth.getFullYear(),
-          calendarMonth.getMonth(),
-          day,
-        ),
-        value = key(date),
-        hasEvents = events.some((i) => i.date === value);
-      const b = btn(
-        String(day),
-        () => {
-          calendarDay = calendarDay === value ? "" : value;
-          render();
-        },
-        `${hasEvents ? "has-event " : ""}${value === key(today) ? "today" : ""}`,
-        date.toLocaleDateString(undefined, { dateStyle: "full" }) +
-          (hasEvents ? ", has events" : ""),
-      );
-      b.setAttribute("aria-pressed", String(calendarDay === value));
-      if (value === key(today)) b.setAttribute("aria-current", "date");
-      grid.append(b);
-    }
-    panel.append(
-      grid,
-      el("p", "hint", "Select a date to see events and tasks with due dates."),
-    );
-    const entries = events
-      .filter((i) =>
-        calendarDay
-          ? i.date === calendarDay
-          : i.date!.slice(0, 7) === key(calendarMonth).slice(0, 7),
-      )
-      .sort((a, b) => `${a.date}${a.time}`.localeCompare(`${b.date}${b.time}`));
-    panel.append(
-      el(
-        "h3",
-        "agenda-heading",
-        calendarDay
-          ? new Date(`${calendarDay}T12:00:00`).toLocaleDateString(undefined, {
-              dateStyle: "long",
-            })
-          : "This month",
-      ),
-    );
-    const agenda = el("div", "calendar-events-list");
-    entries.forEach((i) => agenda.append(card(i)));
-    if (!entries.length)
-      agenda.append(
-        el(
-          "p",
-          "hint",
-          "No matching events or dated tasks. Add an event to make room for it.",
-        ),
-      );
-    panel.append(agenda);
-    content.append(panel);
-  }
   function render() {
     if (boardDrag.isDragging()) return;
     const restoreFocus = retainFocus(content);
@@ -682,7 +535,7 @@ function initialize(host: HTMLElement) {
     $("#swipe-toggle").hidden = view !== "feed";
     $("#swipe-toggle").setAttribute("aria-pressed", String(swipe));
     $("#group-filter").closest("label")!.hidden =
-      view === "swipe" || view === "calendar" || (view === "feed" && swipe);
+      view === "swipe" || (view === "feed" && swipe);
     $("#favorites-filter").setAttribute("aria-pressed", String(favorites));
     const select = $<HTMLSelectElement>("#topic-filter");
     select.replaceChildren();
@@ -711,11 +564,6 @@ function initialize(host: HTMLElement) {
     arrangeReader();
     if (view === "swipe") return;
     content.replaceChildren();
-    if (view === "calendar") {
-      renderCalendar(list);
-      restoreFocus();
-      return;
-    }
     if (!list.length) {
       const empty = el("div", "empty-workspace");
       const hasFilters = Boolean(query || topic || favorites);
@@ -811,78 +659,50 @@ function initialize(host: HTMLElement) {
   }
   function renderDetail() {
     const item = find(currentDetail);
-    if (!item) {
+    if (!item || item.section !== "news") {
       $<HTMLDialogElement>("#detail-dialog").close();
       return;
     }
     const body = $("#detail-body");
     const restoreFocus = retainFocus(body);
+    const keepManageOpen =
+      body.dataset.id === item.id &&
+      !!body.querySelector(".detail-manage[open]");
     body.dataset.id = item.id;
     body.replaceChildren();
-    body.append(
-      el(
-        "p",
-        "detail-source",
-        `${item.source || item.type} · ${dateLabel(item)}${item.time ? " · " + item.time : ""}`,
-      ),
-    );
+    const byline = [
+      item.source,
+      item.author !== item.source && item.author,
+      dateLabel(item),
+    ]
+      .filter(Boolean)
+      .join(" · ");
     const title = el("h2", "detail-heading", item.title);
     title.id = "detail-title";
-    body.append(title, chips(item));
-    if (item.author) body.append(el("p", "detail-source", `By ${item.author}`));
-    body.append(coverImage(item));
-    if (item.description)
+    body.append(el("p", "detail-source", byline), title);
+    if (item.topics.length)
+      body.append(el("p", "detail-topics", item.topics.join(", ")));
+    if (item.image) body.append(coverImage(item));
+    const repeatedLead =
+      item.description &&
+      item.content.split(/\n\s*\n/, 1)[0].trim() === item.description.trim();
+    if (item.description && !repeatedLead)
       body.append(el("p", "detail-summary", item.description));
-    if (item.content)
+    if (item.content) body.append(renderMarkdown(item.content, base));
+    else if (!item.description)
       body.append(
-        item.section === "news" || item.section === "ideas"
-          ? renderMarkdown(item.content, base)
-          : el("div", "detail-text", item.content),
+        el("p", "detail-note", "This story has no full article text."),
       );
-    else
-      body.append(
-        el(
-          "p",
-          "detail-note",
-          item.type === "news"
-            ? "This feed item has no full article text yet. Open the original source to read it, or use Edit to add reading notes."
-            : "Add your notes and details with Edit.",
-        ),
-      );
-    if (item.nextStep)
-      body.append(el("p", "detail-note", `Next step: ${item.nextStep}`));
-    const actions = el("div", "detail-actions"),
-      favorite = btn(
-        item.favorite ? "★ Favorited" : "☆ Favorite",
-        () => toggleFavorite(item),
-        "favorite-button",
-      );
-    favorite.setAttribute("aria-pressed", String(!!item.favorite));
-    actions.append(
-      favorite,
-      columnSelect(item),
-      btn("Edit", () => {
-        $<HTMLDialogElement>("#detail-dialog").close();
-        openEditor(item);
-      }),
+    const actions = el("div", "detail-actions");
+    const favorite = btn(
+      item.favorite ? "Saved" : "Save",
+      () => toggleFavorite(item),
+      "favorite-button",
     );
-    if (item.type === "task")
-      actions.append(
-        btn(item.done ? "Mark incomplete" : "Mark complete", () => {
-          let destination = "done";
-          if (item.done) {
-            let lane = state.columns.planning.find((c) => c.id !== "done");
-            if (!lane) {
-              lane = { id: "todo", title: "To do" };
-              state.columns.planning.unshift(lane);
-            }
-            destination = lane.id;
-          }
-          setColumn(item, destination);
-        }),
-      );
+    favorite.setAttribute("aria-pressed", String(!!item.favorite));
+    actions.append(favorite);
     const url = safeUrl(item.url);
-    if (url) {
+    if (url && ![...body.querySelectorAll("a")].some((a) => a.href === url)) {
       const link = el("a", "source-link", "Open original");
       link.href = url;
       link.target = "_blank";
@@ -891,7 +711,14 @@ function initialize(host: HTMLElement) {
     }
     const watch = watchLink(item, "source-link");
     if (watch) actions.append(watch);
-    actions.append(
+    const more = el("details", "detail-manage");
+    more.append(
+      el("summary", "", "Manage story"),
+      columnSelect(item),
+      btn("Edit", () => {
+        $<HTMLDialogElement>("#detail-dialog").close();
+        openEditor(item);
+      }),
       btn("Delete", () => {
         if (confirm(`Delete “${item.title}” from this workspace?`)) {
           $<HTMLDialogElement>("#detail-dialog").close();
@@ -901,7 +728,8 @@ function initialize(host: HTMLElement) {
         }
       }),
     );
-    body.append(actions);
+    more.open = keepManageOpen;
+    body.append(actions, more);
     const index = detailOrder.indexOf(item.id);
     $("#detail-position").textContent = `${index + 1} / ${detailOrder.length}`;
     $<HTMLButtonElement>("#detail-previous").disabled = index <= 0;
@@ -919,6 +747,40 @@ function initialize(host: HTMLElement) {
     history.replaceState(null, "", url);
     $<HTMLDialogElement>("#detail-dialog").scrollTop = 0;
   }
+  // A vertical drag scrolls the article. Horizontal swipes move between
+  // articles, except inside interactive media and horizontally scrolling blocks.
+  const detail = $("#detail-dialog");
+  let start: Touch | undefined;
+  detail.addEventListener(
+    "touchstart",
+    (event) => {
+      start =
+        event.touches.length === 1 &&
+        !(event.target as Element).closest(
+          "a, button, select, input, textarea, video, pre, table, .markdown-diagram",
+        )
+          ? event.touches[0]
+          : undefined;
+    },
+    { passive: true },
+  );
+  detail.addEventListener("touchcancel", () => {
+    start = undefined;
+  });
+  detail.addEventListener(
+    "touchend",
+    (event) => {
+      const end = event.changedTouches[0];
+      const origin = start;
+      start = undefined;
+      if (!origin || !end || !window.getSelection()?.isCollapsed) return;
+      const dx = end.clientX - origin.clientX;
+      const dy = end.clientY - origin.clientY;
+      if (Math.abs(dx) > 64 && Math.abs(dx) > 2 * Math.abs(dy))
+        advanceDetail(dx < 0 ? 1 : -1);
+    },
+    { passive: true },
+  );
   $("#detail-previous").addEventListener("click", () => advanceDetail(-1));
   $("#detail-next").addEventListener("click", () => advanceDetail(1));
   $<HTMLDialogElement>("#detail-dialog").addEventListener(
@@ -931,6 +793,8 @@ function initialize(host: HTMLElement) {
     },
   );
   $<HTMLDialogElement>("#detail-dialog").addEventListener("close", () => {
+    if (section === "news" && view === "swipe")
+      reader?.showStory(currentDetail);
     currentDetail = "";
     const url = new URL(location.href);
     url.searchParams.delete("item");
@@ -940,40 +804,11 @@ function initialize(host: HTMLElement) {
   const field = (name: string) =>
     form.elements.namedItem(name) as
       HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement;
-  function editorFields() {
-    const type = field("type").value;
-    $("#markdown-help").hidden = type !== "news" && type !== "idea";
-    $("#event-fields").hidden = type !== "task" && type !== "event";
-    $("#next-step-field").hidden = type !== "idea";
-    $("#task-group-field").hidden = type !== "task";
-    field("date").required = type === "event";
-  }
   function openEditor(item?: Item) {
     editingId = item?.id || "";
     form.reset();
     $("#form-error").textContent = "";
     $("#edit-title").textContent = item ? "Edit item" : "Add an item";
-    const types =
-      section === "news"
-        ? ["news"]
-        : section === "ideas"
-          ? ["idea"]
-          : ["task", "event"];
-    const typeSelect = field("type") as HTMLSelectElement;
-    typeSelect.replaceChildren();
-    types.forEach((type) => {
-      const option = el(
-        "option",
-        "",
-        type === "event"
-          ? "Calendar event"
-          : type[0].toUpperCase() + type.slice(1),
-      );
-      option.value = type;
-      typeSelect.append(option);
-    });
-    typeSelect.value = item?.type || types[0];
-    typeSelect.disabled = !!item;
     const statusSelect = field("status") as HTMLSelectElement;
     statusSelect.replaceChildren();
     state.columns[section].forEach((c) => {
@@ -990,19 +825,13 @@ function initialize(host: HTMLElement) {
       "image",
       "imageAlt",
       "url",
-      "date",
-      "time",
-      "nextStep",
-      "group",
     ])
       field(name).value = item ? String(item[name as keyof Item] || "") : "";
     field("topics").value = item?.topics.join(", ") || "";
     statusSelect.value = item?.status || state.columns[section][0].id;
-    editorFields();
     $<HTMLDialogElement>("#edit-dialog").showModal();
     field("title").focus();
   }
-  field("type").addEventListener("change", editorFields);
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const previous = editingId ? find(editingId) : undefined;
@@ -1012,7 +841,7 @@ function initialize(host: HTMLElement) {
       section,
       createdAt: previous?.createdAt || new Date().toISOString(),
       updatedAt: new Date().toISOString(),
-      type: field("type").value,
+      type: "news",
       topics: field("topics")
         .value.split(",")
         .map((t) => t.trim())
@@ -1028,13 +857,9 @@ function initialize(host: HTMLElement) {
       "imageAlt",
       "url",
       "status",
-      "date",
-      "time",
-      "nextStep",
-      "group",
     ])
       raw[name] = field(name).value;
-    raw.done = raw.type === "task" && raw.status === "done";
+    raw.done = false;
     try {
       const item = validateItem(raw);
       const duplicate = duplicateNewsSource(item, items());
@@ -1390,146 +1215,31 @@ function initialize(host: HTMLElement) {
     }
   });
   render();
-  if (section !== "planning")
-    void fetch(base + "videos.json", { credentials: "omit", cache: "no-cache" })
-      .then((r) => (r.ok ? r.text() : ""))
-      .then((text) => {
-        if (!text || text.length > VIDEO_MANIFEST_MAX_BYTES) return;
-        const list = parseVideoManifest(JSON.parse(text), base);
-        videosByFeedId = new Map();
-        for (const video of list)
-          if (video.feedId && !videosByFeedId.has(video.feedId))
-            videosByFeedId.set(video.feedId, video);
-        if (videosByFeedId.size) {
-          render();
-          if (currentDetail) renderDetail();
-          decorateReels();
-          const scroller = host.querySelector("#news-swipe-scroller");
-          if (scroller) {
-            new MutationObserver(decorateReels).observe(scroller, { childList: true });
-            watchReelVideos(scroller);
-          }
-        }
-      })
-      .catch(() => {});
-  // Swipe reels play the story's video inline and keep a "Watch video" action.
-  function decorateReels() {
-    host.querySelectorAll<HTMLElement>(".news-reel[data-id]").forEach((reel) => {
-      const actions = reel.querySelector(".reel-actions");
-      const item = find(reel.dataset.id!);
-      const video = item ? videosByFeedId.get(item.id) : undefined;
-      if (!item || !video) return;
-      if (actions && !actions.querySelector(".reel-video")) {
-        const link = watchLink(item, "reel-source reel-video");
-        if (link) {
-          link.textContent = "▶";
-          const wrap = document.createElement("div");
-          wrap.className = "reel-action";
-          const label = document.createElement("span");
-          label.textContent = "Video";
-          wrap.append(link, label);
-          actions.prepend(wrap);
-        }
+  void fetch(base + "videos.json", { credentials: "omit", cache: "no-cache" })
+    .then((r) => (r.ok ? r.text() : ""))
+    .then((text) => {
+      if (!text || text.length > VIDEO_MANIFEST_MAX_BYTES) return;
+      const list = parseVideoManifest(JSON.parse(text), base);
+      videosByFeedId = new Map();
+      for (const video of list)
+        if (video.feedId && !videosByFeedId.has(video.feedId))
+          videosByFeedId.set(video.feedId, video);
+      if (videosByFeedId.size) {
+        render();
+        if (currentDetail) renderDetail();
       }
-      if (actions && video.captions && !actions.querySelector(".reel-cc")) {
-        const wrap = document.createElement("div");
-        wrap.className = "reel-action";
-        const cc = document.createElement("button");
-        cc.type = "button";
-        cc.className = "reel-cc";
-        cc.textContent = "CC";
-        cc.setAttribute("aria-pressed", "false");
-        cc.title = "Show subtitles";
-        cc.addEventListener("click", () => {
-          const player = reel.querySelector<HTMLVideoElement>("video.reel-inline-video");
-          const t = player?.textTracks[0];
-          if (!t) return;
-          const show = t.mode !== "showing";
-          t.mode = show ? "showing" : "hidden";
-          cc.setAttribute("aria-pressed", String(show));
-          cc.title = show ? "Hide subtitles" : "Show subtitles";
-        });
-        const label = document.createElement("span");
-        label.textContent = "Subtitles";
-        wrap.append(cc, label);
-        actions.append(wrap);
-      }
-      if (reel.querySelector("video.reel-inline-video")) return;
-      const media = reel.querySelector(".reel-media");
-      if (!media) return;
-      const player = document.createElement("video");
-      player.className = "reel-cover reel-inline-video";
-      player.src = video.src;
-      if (video.poster) player.poster = video.poster;
-      player.muted = true;
-      player.loop = true;
-      player.playsInline = true;
-      player.preload = "none";
-      player.setAttribute("playsinline", "");
-      player.setAttribute("aria-label", `Video: ${item.title}`);
-      if (video.captions) {
-        const track = document.createElement("track");
-        track.kind = "captions";
-        track.srclang = "en";
-        track.label = "English";
-        track.src = video.captions;
-        // The burned-in kinetic captions already show the narration; keep the
-        // plain subtitle track hidden until the viewer asks for it.
-        const hideCaptions = () => {
-          if (track.track) track.track.mode = "hidden";
-        };
-        track.addEventListener("load", hideCaptions);
-        player.append(track);
-        hideCaptions();
-      }
-      player.addEventListener("click", (event) => {
-        event.preventDefault();
-        reelMuted = !reelMuted;
-        host.querySelectorAll<HTMLVideoElement>("video.reel-inline-video").forEach((el) => {
-          el.muted = reelMuted;
-        });
-        if (!reelMuted) player.play().catch(() => {});
-      });
-      media.append(player);
-    });
-  }
-  function watchReelVideos(scroller: Element) {
-    if (!(scroller instanceof HTMLElement) || scroller.dataset.videoIo) return;
-    scroller.dataset.videoIo = "1";
-    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const sync = () => {
-      const reels = [...scroller.querySelectorAll<HTMLElement>(".news-reel")];
-      const active = reels.findIndex((reel) => !reel.inert);
-      reels.forEach((reel, i) => {
-        const player = reel.querySelector<HTMLVideoElement>("video.reel-inline-video");
-        if (!player) return;
-        if (i === active || i === active + 1) {
-          if (player.preload === "none") player.preload = "metadata";
-        }
-        if (i === active && !reduced) {
-          player.muted = reelMuted;
-          player.play().catch(() => {
-            player.muted = true;
-            reelMuted = true;
-            player.play().catch(() => {});
-          });
-        } else player.pause();
-      });
-    };
-    new MutationObserver(sync).observe(scroller, {
-      childList: true,
-      subtree: true,
-      attributes: true,
-      attributeFilter: ["inert"],
-    });
-    scroller.addEventListener("scroll", () => requestAnimationFrame(sync), { passive: true });
-    sync();
-  }
+    })
+    .catch(() => {});
   const deepLink = new URL(location.href).searchParams.get("item");
-  const openedInitially = !!(deepLink && find(deepLink));
+  const openedInitially = !!(deepLink && find(deepLink)?.section === "news");
   if (openedInitially) openDetail(deepLink!);
   void refreshFeeds().then(() => {
-    if (deepLink && !openedInitially && !currentDetail && find(deepLink))
+    if (
+      deepLink &&
+      !openedInitially &&
+      !currentDetail &&
+      find(deepLink)?.section === "news"
+    )
       openDetail(deepLink);
   });
   const interval = window.setInterval(

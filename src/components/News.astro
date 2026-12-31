@@ -1,7 +1,12 @@
 ---
-import data from '../data/dashboard.json';
-import { select, route } from '../lib/model.mjs';
-const { filter = 'All', limit = Infinity } = Astro.props;
-const items = select(data.news, 'source', filter).slice(0, limit);
+import Layout from '../layouts/Layout.astro';
+import Workspace from './Workspace.astro';
+import { sections, slug, route } from '../lib/model.mjs';
+const { filter = "All" } = Astro.props;
+const config = sections.news;
+const href = (label: string) => route(import.meta.env.BASE_URL, `news/${label==='All'?'':`${slug(label)}/`}`);
 ---
-<div class="news-list">{items.map((item, index) => <a class="news-item" href={route(import.meta.env.BASE_URL, `news/?item=${encodeURIComponent(`news:news:${item.id}`)}`)}><span class="story-number">{String(index+1).padStart(2,'0')}</span><div><div class="meta"><span>{item.source}</span><span>{item.category}</span></div><h3>{item.title}</h3><p>{item.description}</p><small>{item.label} · view details</small></div><span class="arrow" aria-hidden="true"><svg class="arrow-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 18 18 6M6 6h12v12" /></svg></span></a>)}</div>
+<Layout title={config.title} active="news"><div class="page-heading"><div><p class="eyebrow">{config.eyebrow}</p><h1>{config.title}</h1><p class="intro">{config.description}</p></div></div>
+<nav class="tabs" aria-label={`${config.title} subsections`}>{config.filters.map((label: string) => <a href={href(label)} aria-current={filter===label?'page':undefined} class:list={{active:filter===label}}>{label}</a>)}</nav>
+<Workspace filter={filter} />
+</Layout>
