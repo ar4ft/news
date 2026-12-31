@@ -39,7 +39,7 @@ const CACHE = PREFIX + ${JSON.stringify(version)};
 const FEED_CACHE = PREFIX + 'feeds';
 const ASSETS = ${JSON.stringify(urls)};
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async () => {
