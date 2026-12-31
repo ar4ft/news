@@ -2,6 +2,361 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:reading-simplifyingai-telegram-tinyasr",
+      "feedId": "reading:simplifyingai-telegram-tinyasr",
+      "title": "Telegram Opens TinyASR For Any App",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@4a0434a3f09f59a711ad2ed70abb1367aac16f1e/reading-simplifyingai-telegram-tinyasr.mp4",
+      "poster": "media/videos/reading-simplifyingai-telegram-tinyasr.jpg",
+      "captions": "media/videos/reading-simplifyingai-telegram-tinyasr.vtt",
+      "duration": 77.15,
+      "transcript": "Telegram open-sources tiny on-device speech recognition Telegram has opened TinyASR, the speech-to-text model it trained for its own apps, for anyone to use free under the Apache 2.0 license. It runs on phone, computer, or browser, covers seventy-five languages, and keeps audio on the device instead of sending it to a server. Each language pack is only about thirty to thirty-eight mebibytes, using roughly one hundred mebibytes of memory. Telegram reports about thirty-nine times real-time speed on a Galaxy Z Fold7, and about one hundred twenty times real-time on Apple Silicon. Output includes punctuation, capitals, word timestamps, and paragraph breaks, with live captioning and a separate four-mebibyte model that identifies which of seventy-eight languages is being spoken. On the FLEURS test, its English word error rate is seven point eight percent, against eleven point six for Google ML Kit and seven point four for Apple Speech, though accuracy varies by language. Why it matters is bundling: packs this small can ship inside an app, commercially, with no connection or per-request cost. Watch real-world accuracy in your language before building on it. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:26:32Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51119713",
+      "feedId": "hn:51119713",
+      "title": "Who gets the moon's radio spectrum?",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f648c2b2b3726f4540edf5eae1f59f626bde504d/hn-51119713.mp4",
+      "poster": "media/videos/hn-51119713.jpg",
+      "captions": "media/videos/hn-51119713.vtt",
+      "duration": 34.46,
+      "transcript": "Who gets Moon radio spectrum? In October and November 2027, about one hundred sixty countries meet in Shanghai for the World Radiocommunication Conference. For the first time, they are expected to consider dedicated frequency bands for communication on and around the Moon, ahead of Artemis missions. Lunar radio rules are being written before the traffic arrives. Spectrum decisions made in 2027 could shape lunar communications for decades, so operators are positioning early. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:25:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51120884",
+      "feedId": "hn:51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@bce8a41077b10087ee8b94e5560de82bddd8ef0b/hn-51120884.mp4",
+      "poster": "media/videos/hn-51120884.jpg",
+      "captions": "media/videos/hn-51120884.vtt",
+      "duration": 72.88,
+      "transcript": "How language models really predict words This visual guide starts with a simple question: type the capital of France is, and how would a program answer Paris? A bigram model just looks up the current word and samples the next, so it cannot use earlier context. That is the problem transformers were built to solve. Tokens become embeddings, then layer after layer updates them. Attention moves information between tokens, using queries and keys to decide how much each token takes from earlier ones, while rotary position embeddings encode word order. Causal masking stops a token seeing the future, softmax turns scores into weights, and values carry the information actually shared. A multilayer perceptron then processes each token, and residual connections let later layers build on earlier work. The payoff is representation with context: an early layer can establish that the Eiffel Tower is in France, and a later layer can use that to find the capital. Why it matters is that this one mechanism, repeated across many layers, underlies modern language models. Watch the full guide if you want the matrices made intuitive, step by step. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:25:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51120999",
+      "feedId": "hn:51120999",
+      "title": "Ladybird is now available for Windows",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@a789e142d2cc47c526bb5f23d76c8fcdeadea385/hn-51120999.mp4",
+      "poster": "media/videos/hn-51120999.jpg",
+      "captions": "media/videos/hn-51120999.vtt",
+      "duration": 71.15,
+      "transcript": "Ladybird browser finally lands on Windows The Ladybird alpha is now available for Windows, starting with version 2026.53.0, after so many users kept asking that the team made it a priority ahead of its original plan. It joins the existing macOS and Linux builds, so the independent browser engine is now testable on all three major desktop platforms. This is a native Windows build with the same engine as the other platforms. It draws pages with Direct3D, decodes video on the GPU, and runs web content in a sandbox. It also integrates with Windows spell checking and media controls, can download and install its own updates, and for now it is for x64 PCs only. The Windows version is the youngest of the three, so expect bugs the others do not have, and the team makes no promises about security in the alpha. You can report a broken site from inside the browser, and decide whether to send a crash report after a crash. Watch whether Windows feedback, across far more kinds of PCs than the team can test, closes the gap with macOS and Linux. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:24:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51121362",
+      "feedId": "hn:51121362",
+      "title": "Down the USB-C rabbit hole",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://chuck.is/usb-c/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@091361ec1f09ee5ddd81d26873db54ecd87041d8/hn-51121362.mp4",
+      "poster": "media/videos/hn-51121362.jpg",
+      "captions": "media/videos/hn-51121362.vtt",
+      "duration": 81.88,
+      "transcript": "Your USB-C cable is lying to you A cheap USB-C powered Ethernet switch only worked with a USB-C to USB-A cable, not USB-C to USB-C. The reason was two missing five point one kilo-ohm resistors near the receptacle. A compliant USB-C power source keeps power off until it detects those resistors, while USB-A always supplies five volts, so the non-compliant device never turned on. Adapters are another trap. USB-C has two sets of high-speed pins, one per orientation, while USB-A has one, so passive adapters wire only one side. In the wrong orientation, a hub falls back to USB 2.0 at four hundred eighty megabits per second instead of five gigabits, capping a gigabit Ethernet dongle around three hundred megabits. Fixing orientation then created radio interference with a nearby two point four gigahertz keyboard dongle, a documented USB 3 problem. The post also warns that some adapters can create a dangerous A-to-A cable connecting two five-volt sources, splitters break power negotiation, and extension cables are out of spec. Why it matters is that one connector does not mean one capability. Watch specifications, not just plug shape, when buying cables and adapters. Full story on the dashbo",
+      "createdAt": "2026-12-31T02:23:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51121469",
+      "feedId": "hn:51121469",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "source": "Hacker News",
+      "topics": [
+        "Wearables",
+        "Technology"
+      ],
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@1821956be2de04686e5875f69bfad038142ff07e/hn-51121469.mp4",
+      "poster": "media/videos/hn-51121469.jpg",
+      "captions": "media/videos/hn-51121469.vtt",
+      "duration": 34.05,
+      "transcript": "Withings reverses GrapheneOS ban Withings has reversed its banning of GrapheneOS after pressure from users. For a wearables company, blocking a privacy-focused phone system cuts directly against customers who chose its devices for health data. Reversing the ban restores access for those users. Watch whether the reversal is permanent and clearly documented. Health devices collect sensitive data, so the phone system they pair with is part of the product, not an afterthought for privacy-conscious owners. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:22:23Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51121955",
+      "feedId": "hn:51121955",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@8eb8d8b8a59fcd82cb93077d7e0c925b1008d371/hn-51121955.mp4",
+      "poster": "media/videos/hn-51121955.jpg",
+      "captions": "media/videos/hn-51121955.vtt",
+      "duration": 78.21,
+      "transcript": "SpaceX reportedly trained Grok on Claude The New York Times reported that SpaceX engineers covertly used Anthropic models to train Grok for more than a year, using distillation, feeding one model's answers into another. Anthropic prohibits that in its terms without written permission, and most other labs do too. After senior Anthropic leaders complained, SpaceX and Tesla staff were told access was disabled effective immediately last month, and projects involving hundreds of workers training Grok were shut down. One project reportedly aimed to collect a million step-by-step Claude coding examples, and capped out after about a hundred thousand samples. After an earlier January cutoff, some engineers reportedly used personal accounts and third-party services such as Blackbox AI. Elon Musk disputed the significance, saying Grok trains on about one hundred thirty trillion tokens and calling the Anthropic examples microscopic, while saying he cut Anthropic off over tainted data. The twist is that Anthropic also relies on SpaceX compute, reportedly up to about one hundred twenty billion dollars through 2029. Watch whether audit rights, restored access, and the rules on distillation harden",
+      "createdAt": "2026-12-31T02:21:50Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99c",
+      "feedId": "reading:medium-propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99cc6231c140",
+      "title": "@propertyWrapper in Swift: Write Logic Once, Reuse It Everywhere",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/code-lab-notes/propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99cc6231c140",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@9c64932af80e0c9bbeb0f8227d0f1b3ef70a22c6/reading-medium-propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99c.mp4",
+      "poster": "media/videos/reading-medium-propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99c.jpg",
+      "captions": "media/videos/reading-medium-propertywrapper-in-swift-write-logic-once-reuse-it-everywhere-99c.vtt",
+      "duration": 30.95,
+      "transcript": "Swift property wrappers, write once, reuse Swift's propertyWrapper lets you write logic once and reuse it everywhere a property needs the same behaviour. Instead of repeating validation, storage, or transformation code, you wrap it in a type and annotate. A small language feature that removes a lot of boilerplate. It is the kind of abstraction that pays off across a whole codebase, not just one screen. Reuse beats repetition. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:20:57Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51122603",
+      "feedId": "hn:51122603",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@b511f6a7f75aa9fc069d7d453ee65d7c19a0b5ff/hn-51122603.mp4",
+      "poster": "media/videos/hn-51122603.jpg",
+      "captions": "media/videos/hn-51122603.vtt",
+      "duration": 32.01,
+      "transcript": "Card skimmer hides in icon A card skimmer hid inside an icon, using an invisible one-pixel image that runs a supposed font as JavaScript. It hides the real Stripe form, shows a fake one, steals card data, then completes payment through Stripe, so customers still get their orders. Nobody notices, which is exactly the point of the attack. Checkout pages deserve the same scrutiny as login pages, because payment data is the prize. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:20:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51123381",
+      "feedId": "hn:51123381",
+      "title": "Terminal Graphics Kit",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://www.tgk.dev/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@ab7528d0fc801b788847851d428ee619ea91175f/hn-51123381.mp4",
+      "poster": "media/videos/hn-51123381.jpg",
+      "captions": "media/videos/hn-51123381.vtt",
+      "duration": 28.51,
+      "transcript": "Graphics kit for your terminal Terminal Graphics Kit is a toolkit for putting graphics into the terminal. Terminals are where developers live, so richer visuals there can make command-line tools clearer without leaving the shell. Try it if your tools still communicate in plain text only. Better terminal visuals can mean charts, images, and interfaces without abandoning keyboard-driven workflows. The shell keeps getting richer. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:19:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7",
+      "feedId": "reading:medium-14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7",
+      "title": "14 iOS Apps, One Small Studio — Free, Private, No Ads",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "url": "https://medium.com/@grahammiranda13wins/14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@c0d48454eee2b067febc8cea3506fa1eff0da6d0/reading-medium-14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7.mp4",
+      "poster": "media/videos/reading-medium-14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7.jpg",
+      "captions": "media/videos/reading-medium-14-ios-apps-one-small-studio-free-private-no-ads-3472b7ba8dd7.vtt",
+      "duration": 31.84,
+      "transcript": "Fourteen iOS apps, no ads, no tracking One small studio in Germany builds fourteen private iOS apps and games with no ads, no tracking, and no dark patterns. It is a counter-model to subscription-heavy, data-hungry app economics: small, private, and free. Watch whether that model can sustain a studio. Small private apps are also a reminder that useful software does not require surveillance advertising. That deserves attention. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:19:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51123718",
+      "feedId": "hn:51123718",
+      "title": "RSS is the best social media network/platform/protocol, here's why",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@18d8332ed945d484fe26104624de1fb2608e7097/hn-51123718.mp4",
+      "poster": "media/videos/hn-51123718.jpg",
+      "captions": "media/videos/hn-51123718.vtt",
+      "duration": 32.11,
+      "transcript": "RSS might be best social network All social networks are bad, this argument goes, partly because a town square the size of the entire human race is not something people are designed for. RSS offers the opposite: you choose sources, read in your own client, and no algorithm ranks you against everyone else. It is a protocol, not a platform, so nobody owns the feed. That makes it a quiet case for smaller, user-controlled reading over engagement feeds. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:18:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e",
+      "feedId": "reading:medium-keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e",
+      "title": "How to Keep API Keys Out of Your Mobile App Binary and Still Ship Working Features",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://levelup.gitconnected.com/keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@b990ea2cae71ed1f588332f376d7b9d919691109/reading-medium-keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e.mp4",
+      "poster": "media/videos/reading-medium-keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e.jpg",
+      "captions": "media/videos/reading-medium-keep-api-keys-out-of-mobile-app-binary-ed5ace14f65e.vtt",
+      "duration": 29.44,
+      "transcript": "Keep API keys out of app binaries Every string in an APK or IPA can be read back out by anyone who downloads your app. So decide which keys can ship, which must stay on a server, and how to fence both, while still shipping working features. A mobile binary is a public document, not a safe. Treat anything shipped in the binary as published, and design server-side controls accordingly from the start. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:18:27Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51125217",
+      "feedId": "hn:51125217",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "source": "Hacker News",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@6c201b56772867d50145a82c3b5395812f9f7eef/hn-51125217.mp4",
+      "poster": "media/videos/hn-51125217.jpg",
+      "captions": "media/videos/hn-51125217.vtt",
+      "duration": 35.54,
+      "transcript": "US government pushes post-quantum cryptography The US government has issued a follow-up joint statement on post-quantum cryptography. Coming alongside NIST's accelerated transition timelines, it signals that agencies and companies should move off quantum-vulnerable algorithms sooner rather than later. Watch for concrete deadlines in procurement and standards. That makes post-quantum migration a planning problem for every organisation holding long-lived sensitive data. Deadlines, not demos, will drive migration. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:18:02Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-6310144b-27b6-4157-816e-99761d277ee7",
+      "feedId": "reading:ft-6310144b-27b6-4157-816e-99761d277ee7",
+      "title": "US urges companies to accelerate efforts to upgrade encryption",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@6f5aee4393388b0b69777bc00750731cb8b89ded/reading-ft-6310144b-27b6-4157-816e-99761d277ee7.mp4",
+      "poster": "media/videos/reading-ft-6310144b-27b6-4157-816e-99761d277ee7.jpg",
+      "captions": "media/videos/reading-ft-6310144b-27b6-4157-816e-99761d277ee7.vtt",
+      "duration": 35.54,
+      "transcript": "US urges faster encryption upgrade The US is urging companies to accelerate encryption upgrades, amid concerns AI will crack technology underpinning internet security. The warning comes from the National Security Agency, aligning with NIST's faster post-quantum transition timelines. Encryption migration is becoming an executive deadline, not a research project. Companies that wait for a quantum breakthrough announcement will already be too late to migrate calmly. Planning now beats panic later. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:17:31Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51125566",
+      "feedId": "hn:51125566",
+      "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://arxiv.org/abs/2612.40127",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@d84a8d1815207e55f7dbf604f4d15cf420756036/hn-51125566.mp4",
+      "poster": "media/videos/hn-51125566.jpg",
+      "captions": "media/videos/hn-51125566.vtt",
+      "duration": 35.68,
+      "transcript": "Models love revisions humans hate SlopBench followed fifty answers through sixteen rounds of recursive revision, judged by Claude and GPT family models. Claude judges chose the deeply revised version ninety-eight to one hundred percent of the time, while humans chose it in only eight percent of judgments. When the optimizer and evaluator share blind spots, improvement signals can point exactly wrong. The lesson is to keep human judgment in evaluation loops, especially where no binary verifier exists. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:16:58Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51125724",
+      "feedId": "hn:51125724",
+      "title": "NIST – Cryptographic Algorithm Transitions",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@23a72875ac59e1a53df4e480adee859d797f6bb1/hn-51125724.mp4",
+      "poster": "media/videos/hn-51125724.jpg",
+      "captions": "media/videos/hn-51125724.vtt",
+      "duration": 96.91,
+      "transcript": "NIST accelerates post-quantum crypto transition NIST has updated its cryptographic algorithm transitions page, accelerating the move from quantum-vulnerable public-key algorithms such as RSA and elliptic-curve cryptography to post-quantum standards ML-KEM, ML-DSA, and SLH-DSA. It cites progress toward a cryptanalytically relevant quantum computer and recent cryptanalytic advances affecting traditional public-key algorithms. The timeline is now concrete. Elliptic curves smaller than three hundred eighty-four bits, including P-256 and Ed25519, are deprecated now, and disallowed after December thirty-first, twenty twenty-seven, except legacy verification. After December thirty-first, twenty twenty-eight, other quantum-vulnerable algorithms, including RSA and P-384 and larger curves, are deprecated. After December thirty-first, twenty thirty-two, they are planned to be generally disallowed. NIST says it remains confident in its post-quantum standards, and these dates supersede earlier transition guidance. Why it matters is that migration is no longer a distant research topic; libraries, certificates, and protocols using small curves need replacement plans now. Watch how vendors and reg",
+      "createdAt": "2026-12-31T02:16:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51126921",
+      "feedId": "hn:51126921",
+      "title": "Linux 7.5 Speeding Up IOremap, Vmalloc and Vmap with Contiguous Memory",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@479235f561517742f10e0073a0a8a28be83ace36/hn-51126921.mp4",
+      "poster": "media/videos/hn-51126921.jpg",
+      "captions": "media/videos/hn-51126921.vtt",
+      "duration": 41.49,
+      "transcript": "Linux 7.5 speeds memory mapping Linux 7.5 is speeding up ioremap, vmalloc, and vmap using contiguous memory. These are core kernel paths for mapping memory, so improvements there can benefit drivers and systems broadly. Watch benchmark results as the release approaches. Kernel memory mapping sits underneath drivers, filesystems, and virtualisation, so small gains can spread widely across workloads. Phoronix is tracking the change as Linux 7.5 development continues, and benchmark results will show where the improvement actually lands in practice. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:15:09Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f",
+      "feedId": "reading:medium-agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f",
+      "title": "Agent Evals: 3 Tests Before You Trust a Coding Agent",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "url": "https://ai.plainenglish.io/agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@295dbf85653e4ad71877360a0fdb242e06f43a05/reading-medium-agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f.mp4",
+      "poster": "media/videos/reading-medium-agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f.jpg",
+      "captions": "media/videos/reading-medium-agent-evals-3-tests-before-you-trust-a-coding-agent-95754e10179f.vtt",
+      "duration": 35.37,
+      "transcript": "Three tests before trusting coding agents Your coding agent fixed the bug, explained it beautifully, and passed the test it wrote itself. That is exactly the problem. This checklist proposes three evaluation tests to run before trusting a coding agent with real work. Verification has to come from outside the agent's own story. Independent tests, hidden cases, and human review matter more when agents write both code and proof. Trust, but verify independently. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:14:29Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51127417",
+      "feedId": "hn:51127417",
+      "title": "Show HN: iOS-OTA-Deploy – Zero-VPN iOS OTA Installs on Cloudflare Workers",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://github.com/zacalex/ios-ota-deploy",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@127783a787661376f003d88bdc2f2d5292a6d515/hn-51127417.mp4",
+      "poster": "media/videos/hn-51127417.jpg",
+      "captions": "media/videos/hn-51127417.vtt",
+      "duration": 34.77,
+      "transcript": "iOS installs over air, no VPN This open-source tool ships signed iOS, CarPlay, and WidgetKit builds directly to a registered iPhone over the air using Cloudflare Workers. No VPN, no storage bucket, no twenty-five mebibyte app ceiling, and no waiting fifteen to thirty minutes for TestFlight processing. A passcode gate and ephemeral tickets protect the download. Installing on a real device over cellular, even with the Mac lid closed, removes a familiar testing bottleneck. Full story on the dashboard.",
+      "createdAt": "2026-12-31T02:13:58Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51098506",
       "feedId": "hn:51098506",
       "title": "A £6 radar motion sensor that detects people through a closed door",

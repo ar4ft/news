@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:00.347 --> 00:00:02.304
+Linux 7.5 speeds
+
+00:00:02.116 --> 00:00:03.142
+memory mapping
+
+00:00:04.155 --> 00:00:05.853
+Linux 7.5 is
+
+00:00:05.665 --> 00:00:06.902
+speeding up ioremap
+
+00:00:06.879 --> 00:00:08.223
+vmalloc and vmap
+
+00:00:08.035 --> 00:00:09.615
+using contiguous memory
+
+00:00:10.606 --> 00:00:11.502
+These are core
+
+00:00:11.314 --> 00:00:12.422
+kernel paths for
+
+00:00:12.233 --> 00:00:13.188
+mapping memory
+
+00:00:13.377 --> 00:00:14.497
+so improvements there
+
+00:00:14.309 --> 00:00:15.535
+can benefit drivers
+
+00:00:15.347 --> 00:00:16.714
+and systems broadly
+
+00:00:17.243 --> 00:00:18.764
+Watch benchmark results
+
+00:00:18.576 --> 00:00:19.342
+as the release
+
+00:00:19.154 --> 00:00:20.026
+approaches
+
+00:00:20.637 --> 00:00:21.898
+Kernel memory mapping
+
+00:00:21.710 --> 00:00:23.160
+sits underneath drivers
+
+00:00:23.184 --> 00:00:25.412
+filesystems and virtualisation
+
+00:00:25.495 --> 00:00:26.568
+so small gains
+
+00:00:26.380 --> 00:00:27.464
+can spread widely
+
+00:00:27.276 --> 00:00:28.549
+across workloads
+
+00:00:29.163 --> 00:00:30.436
+Phoronix is tracking
+
+00:00:30.247 --> 00:00:31.061
+the change as
+
+00:00:30.872 --> 00:00:32.841
+Linux 7.5 development
+
+00:00:32.653 --> 00:00:33.478
+continues
+
+00:00:33.585 --> 00:00:34.940
+and benchmark results
+
+00:00:34.752 --> 00:00:35.518
+will show where
+
+00:00:35.330 --> 00:00:36.603
+the improvement actually
+
+00:00:36.415 --> 00:00:37.747
+lands in practice
+
+00:00:38.742 --> 00:00:39.756
+Full story on
+
+00:00:39.567 --> 00:00:40.463
+the dashboard

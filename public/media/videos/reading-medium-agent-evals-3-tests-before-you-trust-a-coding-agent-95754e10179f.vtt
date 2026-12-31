@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.647
+Three tests before
+
+00:00:01.458 --> 00:00:02.979
+trusting coding agents
+
+00:00:03.507 --> 00:00:04.639
+Your coding agent
+
+00:00:04.451 --> 00:00:05.382
+fixed the bug
+
+00:00:05.382 --> 00:00:06.691
+explained it beautifully
+
+00:00:06.644 --> 00:00:07.457
+and passed the
+
+00:00:07.269 --> 00:00:08.070
+test it wrote
+
+00:00:07.882 --> 00:00:08.613
+itself
+
+00:00:09.224 --> 00:00:10.308
+That is exactly
+
+00:00:10.120 --> 00:00:10.933
+the problem
+
+00:00:11.947 --> 00:00:13.491
+This checklist proposes
+
+00:00:13.303 --> 00:00:14.859
+three evaluation tests
+
+00:00:14.671 --> 00:00:15.591
+to run before
+
+00:00:15.402 --> 00:00:16.487
+trusting a coding
+
+00:00:16.299 --> 00:00:17.253
+agent with real
+
+00:00:17.065 --> 00:00:17.666
+work
+
+00:00:18.659 --> 00:00:20.038
+Verification has to
+
+00:00:19.850 --> 00:00:20.935
+come from outside
+
+00:00:20.746 --> 00:00:21.666
+the agent's own
+
+00:00:21.478 --> 00:00:22.149
+story
+
+00:00:22.760 --> 00:00:24.045
+Independent tests
+
+00:00:24.093 --> 00:00:25.330
+hidden cases and
+
+00:00:25.142 --> 00:00:26.286
+human review matter
+
+00:00:26.097 --> 00:00:27.194
+more when agents
+
+00:00:27.005 --> 00:00:28.007
+write both code
+
+00:00:27.819 --> 00:00:28.597
+and proof
+
+00:00:29.211 --> 00:00:30.743
+Trust but verify
+
+00:00:30.555 --> 00:00:31.604
+independently
+
+00:00:32.622 --> 00:00:33.636
+Full story on
+
+00:00:33.447 --> 00:00:34.343
+the dashboard

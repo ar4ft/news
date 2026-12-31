@@ -1,0 +1,214 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.965
+Telegram open-sources
+
+00:00:01.777 --> 00:00:03.392
+tiny on-device speech
+
+00:00:03.204 --> 00:00:04.135
+recognition
+
+00:00:04.662 --> 00:00:06.029
+Telegram has opened
+
+00:00:05.841 --> 00:00:06.902
+TinyASR
+
+00:00:06.997 --> 00:00:08.105
+the speech-to-text
+
+00:00:07.917 --> 00:00:08.930
+model it trained
+
+00:00:08.742 --> 00:00:09.390
+for its own
+
+00:00:09.202 --> 00:00:09.756
+apps
+
+00:00:09.839 --> 00:00:10.758
+for anyone to
+
+00:00:10.570 --> 00:00:11.607
+use free under
+
+00:00:11.419 --> 00:00:13.105
+the Apache 2.0
+
+00:00:12.917 --> 00:00:13.753
+license
+
+00:00:13.893 --> 00:00:14.694
+It runs on
+
+00:00:14.506 --> 00:00:16.145
+phone computer or
+
+00:00:15.956 --> 00:00:17.737
+browser covers seventy-five
+
+00:00:17.548 --> 00:00:18.350
+languages
+
+00:00:18.386 --> 00:00:19.659
+and keeps audio
+
+00:00:19.471 --> 00:00:20.319
+on the device
+
+00:00:20.131 --> 00:00:21.156
+instead of sending
+
+00:00:20.968 --> 00:00:21.451
+it to a
+
+00:00:21.263 --> 00:00:21.923
+server
+
+00:00:22.459 --> 00:00:23.709
+Each language pack
+
+00:00:23.521 --> 00:00:24.416
+is only about
+
+00:00:24.228 --> 00:00:25.348
+thirty to thirty-eight
+
+00:00:25.160 --> 00:00:25.973
+mebibytes
+
+00:00:26.079 --> 00:00:27.176
+using roughly one
+
+00:00:26.987 --> 00:00:28.084
+hundred mebibytes of
+
+00:00:27.896 --> 00:00:28.591
+memory
+
+00:00:29.202 --> 00:00:30.675
+Telegram reports about
+
+00:00:30.487 --> 00:00:32.126
+thirty-nine times real-time
+
+00:00:31.937 --> 00:00:32.727
+speed on a
+
+00:00:32.539 --> 00:00:34.083
+Galaxy Z Fold7
+
+00:00:34.249 --> 00:00:35.015
+and about one
+
+00:00:34.827 --> 00:00:36.029
+hundred twenty times
+
+00:00:35.841 --> 00:00:36.996
+real-time on Apple
+
+00:00:36.808 --> 00:00:37.562
+Silicon
+
+00:00:38.176 --> 00:00:40.038
+Output includes punctuation
+
+00:00:39.992 --> 00:00:41.925
+capitals word timestamps
+
+00:00:41.902 --> 00:00:43.329
+and paragraph breaks
+
+00:00:43.329 --> 00:00:44.637
+with live captioning
+
+00:00:44.449 --> 00:00:45.227
+and a separate
+
+00:00:45.039 --> 00:00:46.182
+four-mebibyte model
+
+00:00:45.994 --> 00:00:47.208
+that identifies which
+
+00:00:47.020 --> 00:00:48.423
+of seventy-eight languages
+
+00:00:48.235 --> 00:00:49.331
+is being spoken
+
+00:00:50.339 --> 00:00:51.176
+On the FLEURS
+
+00:00:50.988 --> 00:00:52.332
+test its English
+
+00:00:52.143 --> 00:00:53.122
+word error rate
+
+00:00:52.934 --> 00:00:53.853
+is seven point
+
+00:00:53.665 --> 00:00:54.466
+eight percent
+
+00:00:54.561 --> 00:00:55.740
+against eleven point
+
+00:00:55.551 --> 00:00:56.671
+six for Google
+
+00:00:56.483 --> 00:00:57.391
+ML Kit and
+
+00:00:57.202 --> 00:00:58.346
+seven point four
+
+00:00:58.158 --> 00:00:59.277
+for Apple Speech
+
+00:00:59.337 --> 00:01:00.669
+though accuracy varies
+
+00:01:00.481 --> 00:01:01.471
+by language
+
+00:01:02.082 --> 00:01:03.084
+Why it matters
+
+00:01:02.895 --> 00:01:03.720
+is bundling
+
+00:01:03.780 --> 00:01:04.817
+packs this small
+
+00:01:04.629 --> 00:01:05.642
+can ship inside
+
+00:01:05.454 --> 00:01:06.798
+an app commercially
+
+00:01:06.881 --> 00:01:08.013
+with no connection
+
+00:01:07.825 --> 00:01:09.227
+or per-request cost
+
+00:01:09.841 --> 00:01:11.539
+Watch real-world accuracy
+
+00:01:11.351 --> 00:01:12.258
+in your language
+
+00:01:12.070 --> 00:01:13.095
+before building on
+
+00:01:12.907 --> 00:01:13.378
+it
+
+00:01:14.406 --> 00:01:15.420
+Full story on
+
+00:01:15.231 --> 00:01:16.127
+the dashboard

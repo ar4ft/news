@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.154
+SpaceX reportedly trained
+
+00:00:01.966 --> 00:00:03.062
+Grok on Claude
+
+00:00:03.582 --> 00:00:04.324
+The New York
+
+00:00:04.136 --> 00:00:05.315
+Times reported that
+
+00:00:05.127 --> 00:00:07.013
+SpaceX engineers covertly
+
+00:00:06.825 --> 00:00:08.287
+used Anthropic models
+
+00:00:08.122 --> 00:00:09.077
+to train Grok
+
+00:00:08.889 --> 00:00:09.596
+for more than
+
+00:00:09.407 --> 00:00:10.008
+a year
+
+00:00:10.280 --> 00:00:11.435
+using distillation
+
+00:00:11.624 --> 00:00:12.685
+feeding one model's
+
+00:00:12.497 --> 00:00:13.841
+answers into another
+
+00:00:13.980 --> 00:00:15.454
+Anthropic prohibits
+
+00:00:15.265 --> 00:00:15.855
+that in its
+
+00:00:15.666 --> 00:00:16.822
+terms without written
+
+00:00:16.633 --> 00:00:17.388
+permission
+
+00:00:17.494 --> 00:00:18.402
+and most other
+
+00:00:18.214 --> 00:00:19.333
+labs do too
+
+00:00:19.870 --> 00:00:21.473
+After senior Anthropic
+
+00:00:21.285 --> 00:00:22.464
+leaders complained
+
+00:00:22.618 --> 00:00:24.020
+SpaceX and Tesla
+
+00:00:23.832 --> 00:00:25.082
+staff were told
+
+00:00:24.894 --> 00:00:26.414
+access was disabled
+
+00:00:26.226 --> 00:00:27.546
+effective immediately
+
+00:00:27.358 --> 00:00:28.207
+last month
+
+00:00:28.361 --> 00:00:29.822
+and projects involving
+
+00:00:29.634 --> 00:00:30.813
+hundreds of workers
+
+00:00:30.625 --> 00:00:31.615
+training Grok were
+
+00:00:31.427 --> 00:00:32.346
+shut down
+
+00:00:32.485 --> 00:00:33.994
+One project reportedly
+
+00:00:33.806 --> 00:00:34.690
+aimed to collect
+
+00:00:34.572 --> 00:00:35.987
+a million step-by-step
+
+00:00:35.799 --> 00:00:37.166
+Claude coding examples
+
+00:00:37.273 --> 00:00:38.098
+and capped out
+
+00:00:37.910 --> 00:00:38.640
+after about a
+
+00:00:38.452 --> 00:00:39.985
+hundred thousand samples
+
+00:00:40.127 --> 00:00:41.270
+After an earlier
+
+00:00:41.082 --> 00:00:42.308
+January cutoff
+
+00:00:42.426 --> 00:00:44.053
+some engineers reportedly
+
+00:00:43.865 --> 00:00:45.221
+used personal accounts
+
+00:00:45.032 --> 00:00:46.706
+and third-party services
+
+00:00:46.801 --> 00:00:47.874
+such as Blackbox
+
+00:00:47.686 --> 00:00:48.204
+AI
+
+00:00:48.734 --> 00:00:50.290
+Elon Musk disputed
+
+00:00:50.102 --> 00:00:51.057
+the significance
+
+00:00:51.187 --> 00:00:52.330
+saying Grok trains
+
+00:00:52.142 --> 00:00:53.026
+on about one
+
+00:00:52.838 --> 00:00:54.241
+hundred thirty trillion
+
+00:00:54.052 --> 00:00:55.432
+tokens and calling
+
+00:00:55.243 --> 00:00:56.587
+the Anthropic examples
+
+00:00:56.399 --> 00:00:57.401
+microscopic
+
+00:00:57.590 --> 00:00:58.403
+while saying he
+
+00:00:58.215 --> 00:00:59.630
+cut Anthropic off
+
+00:00:59.477 --> 00:01:00.691
+over tainted data
+
+00:01:00.830 --> 00:01:01.785
+The twist is
+
+00:01:01.597 --> 00:01:03.082
+that Anthropic also
+
+00:01:02.894 --> 00:01:04.226
+relies on SpaceX
+
+00:01:04.038 --> 00:01:04.674
+compute
+
+00:01:04.863 --> 00:01:05.912
+reportedly up to
+
+00:01:05.724 --> 00:01:06.856
+about one hundred
+
+00:01:06.668 --> 00:01:07.893
+twenty billion dollars
+
+00:01:07.717 --> 00:01:09.096
+through 2029
+
+00:01:09.238 --> 00:01:10.287
+Watch whether audit
+
+00:01:10.099 --> 00:01:11.785
+rights restored access
+
+00:01:11.644 --> 00:01:12.528
+and the rules
+
+00:01:12.340 --> 00:01:13.731
+on distillation harden
+
+00:01:13.543 --> 00:01:14.922
+across rival labs
+
+00:01:15.462 --> 00:01:16.476
+Full story on
+
+00:01:16.287 --> 00:01:17.183
+the dashboard

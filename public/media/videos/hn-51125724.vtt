@@ -1,0 +1,238 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.449
+NIST accelerates post-quantum
+
+00:00:02.260 --> 00:00:03.534
+crypto transition
+
+00:00:04.062 --> 00:00:05.253
+NIST has updated
+
+00:00:05.064 --> 00:00:06.691
+its cryptographic algorithm
+
+00:00:06.503 --> 00:00:07.646
+transitions page
+
+00:00:07.788 --> 00:00:08.979
+accelerating the move
+
+00:00:08.791 --> 00:00:10.146
+from quantum-vulnerable
+
+00:00:09.958 --> 00:00:11.278
+public-key algorithms
+
+00:00:11.350 --> 00:00:12.493
+such as RSA
+
+00:00:12.387 --> 00:00:13.543
+and elliptic-curve
+
+00:00:13.354 --> 00:00:15.170
+cryptography to post-quantum
+
+00:00:14.982 --> 00:00:16.597
+standards ML-KEM
+
+00:00:16.739 --> 00:00:17.776
+ML-DSA
+
+00:00:18.080 --> 00:00:19.743
+and SLH-DSA
+
+00:00:19.885 --> 00:00:21.134
+It cites progress
+
+00:00:20.946 --> 00:00:22.325
+toward a cryptanalytically
+
+00:00:22.137 --> 00:00:23.658
+relevant quantum computer
+
+00:00:23.623 --> 00:00:25.108
+and recent cryptanalytic
+
+00:00:24.920 --> 00:00:26.134
+advances affecting
+
+00:00:25.946 --> 00:00:27.231
+traditional public-key
+
+00:00:27.043 --> 00:00:27.974
+algorithms
+
+00:00:28.510 --> 00:00:29.594
+The timeline is
+
+00:00:29.406 --> 00:00:30.502
+now concrete
+
+00:00:30.642 --> 00:00:32.115
+Elliptic curves smaller
+
+00:00:31.927 --> 00:00:32.988
+than three hundred
+
+00:00:32.823 --> 00:00:34.379
+eighty-four bits including
+
+00:00:34.191 --> 00:00:37.398
+P-256 and Ed25519
+
+00:00:37.576 --> 00:00:38.919
+are deprecated now
+
+00:00:39.002 --> 00:00:40.488
+and disallowed after
+
+00:00:40.300 --> 00:00:41.655
+December thirty-first
+
+00:00:41.738 --> 00:00:42.882
+twenty twenty-seven
+
+00:00:42.988 --> 00:00:44.816
+except legacy verification
+
+00:00:44.958 --> 00:00:46.714
+After December thirty-first
+
+00:00:46.620 --> 00:00:47.693
+twenty twenty-eight
+
+00:00:47.870 --> 00:00:49.179
+other quantum-vulnerable
+
+00:00:48.991 --> 00:00:49.827
+algorithms
+
+00:00:49.946 --> 00:00:51.467
+including RSA and
+
+00:00:51.326 --> 00:00:53.318
+P-384 and larger
+
+00:00:53.130 --> 00:00:53.731
+curves
+
+00:00:53.802 --> 00:00:54.910
+are deprecated
+
+00:00:55.052 --> 00:00:56.785
+After December thirty-first
+
+00:00:56.691 --> 00:00:57.882
+twenty thirty-two
+
+00:00:58.083 --> 00:00:58.849
+they are planned
+
+00:00:58.696 --> 00:00:59.651
+to be generally
+
+00:00:59.462 --> 00:01:00.311
+disallowed
+
+00:01:00.830 --> 00:01:01.702
+NIST says it
+
+00:01:01.514 --> 00:01:02.811
+remains confident in
+
+00:01:02.622 --> 00:01:04.190
+its post-quantum standards
+
+00:01:04.238 --> 00:01:05.157
+and these dates
+
+00:01:04.969 --> 00:01:06.808
+supersede earlier transition
+
+00:01:06.620 --> 00:01:07.410
+guidance
+
+00:01:07.549 --> 00:01:08.515
+Why it matters
+
+00:01:08.398 --> 00:01:09.494
+is that migration
+
+00:01:09.341 --> 00:01:10.402
+is no longer
+
+00:01:10.214 --> 00:01:11.287
+a distant research
+
+00:01:11.098 --> 00:01:11.758
+topic
+
+00:01:11.794 --> 00:01:12.713
+libraries
+
+00:01:12.785 --> 00:01:14.647
+certificates and protocols
+
+00:01:14.459 --> 00:01:15.685
+using small curves
+
+00:01:15.497 --> 00:01:16.794
+need replacement plans
+
+00:01:16.605 --> 00:01:17.147
+now
+
+00:01:17.289 --> 00:01:18.445
+Watch how vendors
+
+00:01:18.256 --> 00:01:19.530
+and regulators align
+
+00:01:19.341 --> 00:01:20.343
+their deadlines with
+
+00:01:20.155 --> 00:01:20.732
+NIST
+
+00:01:20.815 --> 00:01:21.640
+and whether the
+
+00:01:21.452 --> 00:01:22.643
+twenty twenty-seven
+
+00:01:22.455 --> 00:01:23.551
+cutoff holds
+
+00:01:23.693 --> 00:01:25.072
+For engineering teams
+
+00:01:25.190 --> 00:01:26.287
+the practical step
+
+00:01:26.110 --> 00:01:27.336
+is inventorying where
+
+00:01:27.160 --> 00:01:28.586
+RSA and elliptic
+
+00:01:28.398 --> 00:01:29.282
+curves are used
+
+00:01:29.094 --> 00:01:29.624
+today
+
+00:01:29.860 --> 00:01:31.298
+then planning replacements
+
+00:01:31.122 --> 00:01:32.277
+before the first
+
+00:01:32.089 --> 00:01:33.633
+disallowance date arrives
+
+00:01:34.158 --> 00:01:35.172
+Full story on
+
+00:01:34.983 --> 00:01:35.879
+the dashboard

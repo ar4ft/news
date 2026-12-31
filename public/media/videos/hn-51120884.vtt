@@ -1,0 +1,220 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.729
+How language models
+
+00:00:01.553 --> 00:00:03.062
+really predict words
+
+00:00:03.582 --> 00:00:04.749
+This visual guide
+
+00:00:04.561 --> 00:00:05.386
+starts with a
+
+00:00:05.198 --> 00:00:06.294
+simple question
+
+00:00:06.471 --> 00:00:07.390
+type the capital
+
+00:00:07.202 --> 00:00:08.263
+of France is
+
+00:00:08.323 --> 00:00:09.030
+and how would
+
+00:00:08.841 --> 00:00:09.902
+a program answer
+
+00:00:09.714 --> 00:00:10.480
+Paris
+
+00:00:10.619 --> 00:00:11.798
+A bigram model
+
+00:00:11.610 --> 00:00:12.411
+just looks up
+
+00:00:12.223 --> 00:00:13.095
+the current word
+
+00:00:12.907 --> 00:00:13.779
+and samples the
+
+00:00:13.591 --> 00:00:14.168
+next
+
+00:00:14.275 --> 00:00:15.171
+so it cannot
+
+00:00:14.982 --> 00:00:16.362
+use earlier context
+
+00:00:16.504 --> 00:00:17.305
+That is the
+
+00:00:17.117 --> 00:00:18.484
+problem transformers
+
+00:00:18.296 --> 00:00:19.015
+were built to
+
+00:00:18.827 --> 00:00:19.487
+solve
+
+00:00:20.014 --> 00:00:21.547
+Tokens become embeddings
+
+00:00:21.641 --> 00:00:22.761
+then layer after
+
+00:00:22.573 --> 00:00:23.787
+layer updates them
+
+00:00:23.926 --> 00:00:25.553
+Attention moves information
+
+00:00:25.365 --> 00:00:26.379
+between tokens
+
+00:00:26.580 --> 00:00:27.664
+using queries and
+
+00:00:27.476 --> 00:00:28.607
+keys to decide
+
+00:00:28.419 --> 00:00:29.209
+how much each
+
+00:00:29.021 --> 00:00:30.022
+token takes from
+
+00:00:29.905 --> 00:00:30.789
+earlier ones
+
+00:00:30.955 --> 00:00:32.216
+while rotary position
+
+00:00:32.028 --> 00:00:33.430
+embeddings encode word
+
+00:00:33.254 --> 00:00:33.820
+order
+
+00:00:33.962 --> 00:00:35.471
+Causal masking stops
+
+00:00:35.282 --> 00:00:36.249
+a token seeing
+
+00:00:36.061 --> 00:00:36.886
+the future
+
+00:00:37.016 --> 00:00:38.572
+softmax turns scores
+
+00:00:38.384 --> 00:00:39.398
+into weights and
+
+00:00:39.209 --> 00:00:40.353
+values carry the
+
+00:00:40.164 --> 00:00:41.591
+information actually
+
+00:00:41.403 --> 00:00:42.074
+shared
+
+00:00:42.216 --> 00:00:43.820
+A multilayer perceptron
+
+00:00:43.667 --> 00:00:44.869
+then processes each
+
+00:00:44.681 --> 00:00:46.060
+token and residual
+
+00:00:45.872 --> 00:00:47.216
+connections let later
+
+00:00:47.028 --> 00:00:48.171
+layers build on
+
+00:00:47.983 --> 00:00:48.985
+earlier work
+
+00:00:49.502 --> 00:00:50.492
+The payoff is
+
+00:00:50.304 --> 00:00:51.435
+representation with
+
+00:00:51.247 --> 00:00:52.084
+context
+
+00:00:52.285 --> 00:00:53.263
+an early layer
+
+00:00:53.075 --> 00:00:54.277
+can establish that
+
+00:00:54.089 --> 00:00:55.186
+the Eiffel Tower
+
+00:00:54.997 --> 00:00:55.881
+is in France
+
+00:00:55.988 --> 00:00:56.789
+and a later
+
+00:00:56.601 --> 00:00:57.532
+layer can use
+
+00:00:57.344 --> 00:00:58.086
+that to find
+
+00:00:57.898 --> 00:00:58.700
+the capital
+
+00:00:58.839 --> 00:00:59.864
+Why it matters
+
+00:00:59.747 --> 00:01:00.466
+is that this
+
+00:01:00.277 --> 00:01:01.209
+one mechanism
+
+00:01:01.244 --> 00:01:02.612
+repeated across many
+
+00:01:02.424 --> 00:01:03.154
+layers
+
+00:01:03.273 --> 00:01:04.782
+underlies modern language
+
+00:01:04.594 --> 00:01:05.312
+models
+
+00:01:05.454 --> 00:01:06.338
+Watch the full
+
+00:01:06.150 --> 00:01:06.916
+guide if you
+
+00:01:06.728 --> 00:01:07.730
+want the matrices
+
+00:01:07.542 --> 00:01:08.485
+made intuitive
+
+00:01:08.568 --> 00:01:09.605
+step by step
+
+00:01:10.134 --> 00:01:11.148
+Full story on
+
+00:01:10.959 --> 00:01:11.855
+the dashboard

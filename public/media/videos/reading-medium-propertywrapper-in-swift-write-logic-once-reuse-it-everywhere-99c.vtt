@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.918
+Swift property wrappers
+
+00:00:01.765 --> 00:00:03.215
+write once reuse
+
+00:00:03.750 --> 00:00:05.188
+Swift's propertyWrapper
+
+00:00:05.059 --> 00:00:05.790
+lets you write
+
+00:00:05.601 --> 00:00:06.733
+logic once and
+
+00:00:06.545 --> 00:00:07.653
+reuse it everywhere
+
+00:00:07.465 --> 00:00:08.667
+a property needs
+
+00:00:08.479 --> 00:00:09.705
+the same behaviour
+
+00:00:10.219 --> 00:00:11.386
+Instead of repeating
+
+00:00:11.198 --> 00:00:12.778
+validation storage
+
+00:00:12.743 --> 00:00:14.169
+or transformation code
+
+00:00:14.240 --> 00:00:14.947
+you wrap it
+
+00:00:14.759 --> 00:00:15.431
+in a type
+
+00:00:15.243 --> 00:00:16.233
+and annotate
+
+00:00:17.246 --> 00:00:18.307
+A small language
+
+00:00:18.119 --> 00:00:19.463
+feature that removes
+
+00:00:19.274 --> 00:00:19.993
+a lot of
+
+00:00:19.805 --> 00:00:20.712
+boilerplate
+
+00:00:20.852 --> 00:00:21.405
+It is the
+
+00:00:21.217 --> 00:00:22.384
+kind of abstraction
+
+00:00:22.196 --> 00:00:23.056
+that pays off
+
+00:00:22.868 --> 00:00:23.729
+across a whole
+
+00:00:23.540 --> 00:00:24.247
+codebase
+
+00:00:24.342 --> 00:00:25.214
+not just one
+
+00:00:25.026 --> 00:00:25.663
+screen
+
+00:00:25.805 --> 00:00:27.679
+Reuse beats repetition
+
+00:00:28.206 --> 00:00:29.220
+Full story on
+
+00:00:29.031 --> 00:00:29.927
+the dashboard

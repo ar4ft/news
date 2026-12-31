@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.776
+iOS installs over
+
+00:00:01.588 --> 00:00:02.979
+air no VPN
+
+00:00:03.510 --> 00:00:04.795
+This open-source tool
+
+00:00:04.607 --> 00:00:06.010
+ships signed iOS
+
+00:00:06.057 --> 00:00:07.590
+CarPlay and WidgetKit
+
+00:00:07.402 --> 00:00:08.545
+builds directly to
+
+00:00:08.357 --> 00:00:09.677
+a registered iPhone
+
+00:00:09.489 --> 00:00:10.302
+over the air
+
+00:00:10.114 --> 00:00:11.670
+using Cloudflare Workers
+
+00:00:12.190 --> 00:00:13.298
+No VPN
+
+00:00:13.369 --> 00:00:14.560
+no storage bucket
+
+00:00:14.525 --> 00:00:15.928
+no twenty-five mebibyte
+
+00:00:15.740 --> 00:00:16.553
+app ceiling
+
+00:00:16.648 --> 00:00:17.638
+and no waiting
+
+00:00:17.449 --> 00:00:18.522
+fifteen to thirty
+
+00:00:18.334 --> 00:00:19.583
+minutes for TestFlight
+
+00:00:19.395 --> 00:00:20.267
+processing
+
+00:00:20.798 --> 00:00:22.024
+A passcode gate
+
+00:00:21.883 --> 00:00:23.097
+and ephemeral tickets
+
+00:00:22.909 --> 00:00:24.123
+protect the download
+
+00:00:24.262 --> 00:00:25.299
+Installing on a
+
+00:00:25.111 --> 00:00:26.361
+real device over
+
+00:00:26.173 --> 00:00:26.974
+cellular
+
+00:00:27.151 --> 00:00:27.776
+even with the
+
+00:00:27.588 --> 00:00:28.837
+Mac lid closed
+
+00:00:29.085 --> 00:00:30.429
+removes a familiar
+
+00:00:30.241 --> 00:00:31.490
+testing bottleneck
+
+00:00:32.022 --> 00:00:33.036
+Full story on
+
+00:00:32.847 --> 00:00:33.743
+the dashboard

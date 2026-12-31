@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.906
+Models love revisions
+
+00:00:01.718 --> 00:00:02.755
+humans hate
+
+00:00:03.294 --> 00:00:04.555
+SlopBench followed
+
+00:00:04.367 --> 00:00:05.605
+fifty answers through
+
+00:00:05.417 --> 00:00:06.643
+sixteen rounds of
+
+00:00:06.454 --> 00:00:07.598
+recursive revision
+
+00:00:07.775 --> 00:00:08.966
+judged by Claude
+
+00:00:08.777 --> 00:00:10.145
+and GPT family
+
+00:00:09.957 --> 00:00:10.711
+models
+
+00:00:11.230 --> 00:00:12.645
+Claude judges chose
+
+00:00:12.456 --> 00:00:13.553
+the deeply revised
+
+00:00:13.364 --> 00:00:14.461
+version ninety-eight
+
+00:00:14.379 --> 00:00:15.310
+to one hundred
+
+00:00:15.121 --> 00:00:15.876
+percent of the
+
+00:00:15.688 --> 00:00:16.241
+time
+
+00:00:16.466 --> 00:00:17.645
+while humans chose
+
+00:00:17.456 --> 00:00:18.329
+it in only
+
+00:00:18.152 --> 00:00:19.001
+eight percent of
+
+00:00:18.813 --> 00:00:19.649
+judgments
+
+00:00:20.174 --> 00:00:21.388
+When the optimizer
+
+00:00:21.200 --> 00:00:22.615
+and evaluator share
+
+00:00:22.426 --> 00:00:24.053
+blind spots improvement
+
+00:00:23.865 --> 00:00:25.067
+signals can point
+
+00:00:24.879 --> 00:00:25.999
+exactly wrong
+
+00:00:26.138 --> 00:00:27.140
+The lesson is
+
+00:00:26.952 --> 00:00:27.812
+to keep human
+
+00:00:27.624 --> 00:00:29.145
+judgment in evaluation
+
+00:00:28.957 --> 00:00:29.463
+loops
+
+00:00:29.593 --> 00:00:30.772
+especially where no
+
+00:00:30.584 --> 00:00:32.411
+binary verifier exists
+
+00:00:32.934 --> 00:00:33.948
+Full story on
+
+00:00:33.759 --> 00:00:34.655
+the dashboard
