@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.930
+The SwiftUI crash
+
+00:00:01.753 --> 00:00:02.979
+that only happens
+
+00:00:02.791 --> 00:00:03.699
+in production
+
+00:00:04.230 --> 00:00:05.161
+Of course it
+
+00:00:04.985 --> 00:00:05.904
+only happens in
+
+00:00:05.716 --> 00:00:06.435
+production
+
+00:00:06.600 --> 00:00:08.345
+a SwiftUI exclusivity
+
+00:00:08.157 --> 00:00:09.406
+conflict crashing an
+
+00:00:09.218 --> 00:00:10.421
+app on iPhone
+
+00:00:10.232 --> 00:00:11.494
+OS twenty seven
+
+00:00:11.305 --> 00:00:12.284
+point two point
+
+00:00:12.096 --> 00:00:12.590
+one
+
+00:00:13.126 --> 00:00:14.199
+The crash log
+
+00:00:14.010 --> 00:00:15.449
+shows Swift's runtime
+
+00:00:15.260 --> 00:00:16.805
+reporting an exclusivity
+
+00:00:16.617 --> 00:00:18.668
+conflict inside SwiftUI
+
+00:00:18.527 --> 00:00:19.446
+updating the root
+
+00:00:19.258 --> 00:00:19.753
+view
+
+00:00:19.989 --> 00:00:21.003
+deep in framework
+
+00:00:20.815 --> 00:00:21.887
+code with no
+
+00:00:21.699 --> 00:00:22.607
+app frames to
+
+00:00:22.418 --> 00:00:23.102
+blame
+
+00:00:23.630 --> 00:00:24.667
+The article works
+
+00:00:24.479 --> 00:00:25.835
+through debugging and
+
+00:00:25.658 --> 00:00:26.955
+replicating it anyway
+
+00:00:27.121 --> 00:00:28.063
+because a crash
+
+00:00:27.875 --> 00:00:29.101
+you cannot reproduce
+
+00:00:28.972 --> 00:00:29.809
+is a crash
+
+00:00:29.621 --> 00:00:30.740
+you cannot fix
+
+00:00:30.880 --> 00:00:32.459
+Exclusivity violations
+
+00:00:32.271 --> 00:00:33.674
+are Swift's memory
+
+00:00:33.486 --> 00:00:34.747
+safety net firing
+
+00:00:35.286 --> 00:00:36.300
+Full story on
+
+00:00:36.111 --> 00:00:37.007
+the dashboard

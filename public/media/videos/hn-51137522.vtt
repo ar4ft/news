@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.269
+Anchorsort
+
+00:00:01.317 --> 00:00:02.649
+stable in place
+
+00:00:02.532 --> 00:00:03.451
+n log n
+
+00:00:03.990 --> 00:00:05.228
+Anchorsort is a
+
+00:00:05.040 --> 00:00:06.195
+simple stable in
+
+00:00:06.006 --> 00:00:07.421
+place sorting algorithm
+
+00:00:07.233 --> 00:00:07.999
+running in n
+
+00:00:07.811 --> 00:00:08.813
+log n time
+
+00:00:08.952 --> 00:00:10.296
+Stable means equal
+
+00:00:10.107 --> 00:00:11.121
+elements keep their
+
+00:00:10.933 --> 00:00:11.970
+original order
+
+00:00:12.112 --> 00:00:13.279
+useful when sorting
+
+00:00:13.091 --> 00:00:14.175
+songs by author
+
+00:00:14.710 --> 00:00:15.677
+The trick uses
+
+00:00:15.488 --> 00:00:16.184
+anchors
+
+00:00:16.361 --> 00:00:17.528
+the first element
+
+00:00:17.340 --> 00:00:18.259
+of each block
+
+00:00:18.071 --> 00:00:19.191
+stays put while
+
+00:00:19.002 --> 00:00:20.547
+permutations rearrange
+
+00:00:20.359 --> 00:00:21.030
+the rest
+
+00:00:21.208 --> 00:00:22.268
+so blocks end
+
+00:00:22.080 --> 00:00:22.587
+up in the
+
+00:00:22.399 --> 00:00:23.672
+correct place without
+
+00:00:23.613 --> 00:00:24.745
+extra storage
+
+00:00:25.262 --> 00:00:26.217
+Full code is
+
+00:00:26.028 --> 00:00:27.160
+available for both
+
+00:00:26.972 --> 00:00:28.611
+logarithmic space and
+
+00:00:28.422 --> 00:00:30.061
+constant space variants
+
+00:00:30.200 --> 00:00:31.049
+Sorting is a
+
+00:00:30.861 --> 00:00:32.275
+solved problem until
+
+00:00:32.087 --> 00:00:32.900
+someone finds a
+
+00:00:32.712 --> 00:00:33.502
+cleaner way to
+
+00:00:33.313 --> 00:00:33.903
+do it
+
+00:00:34.422 --> 00:00:35.436
+Full story on
+
+00:00:35.247 --> 00:00:36.143
+the dashboard

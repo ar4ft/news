@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.024
+Firecracker microVMs
+
+00:00:01.836 --> 00:00:03.085
+come to macOS
+
+00:00:03.606 --> 00:00:05.327
+Firecracker for macOS
+
+00:00:05.222 --> 00:00:06.636
+adapts Firecracker
+
+00:00:06.448 --> 00:00:07.780
+one point nineteen
+
+00:00:07.651 --> 00:00:08.806
+to run directly
+
+00:00:08.618 --> 00:00:09.844
+on Apple Silicon
+
+00:00:09.656 --> 00:00:10.339
+Macs
+
+00:00:10.478 --> 00:00:11.822
+Each virtual machine
+
+00:00:11.634 --> 00:00:12.718
+is one process
+
+00:00:12.530 --> 00:00:14.169
+using Apple's Hypervisor
+
+00:00:13.981 --> 00:00:14.782
+framework
+
+00:00:15.310 --> 00:00:16.324
+That means no
+
+00:00:16.135 --> 00:00:17.609
+Linux virtual machine
+
+00:00:17.421 --> 00:00:18.458
+wrapped around it
+
+00:00:18.597 --> 00:00:19.540
+The API
+
+00:00:19.600 --> 00:00:20.884
+guest devices and
+
+00:00:20.696 --> 00:00:21.887
+snapshot code are
+
+00:00:21.699 --> 00:00:22.901
+Firecracker's own
+
+00:00:22.996 --> 00:00:23.750
+so your code
+
+00:00:23.562 --> 00:00:24.293
+talks to the
+
+00:00:24.104 --> 00:00:25.224
+same monitor in
+
+00:00:25.036 --> 00:00:26.651
+development and production
+
+00:00:27.182 --> 00:00:27.854
+You need an
+
+00:00:27.666 --> 00:00:28.844
+Apple Silicon Mac
+
+00:00:28.727 --> 00:00:30.189
+on macOS fifteen
+
+00:00:30.000 --> 00:00:30.790
+or newer
+
+00:00:30.929 --> 00:00:31.825
+Developing on a
+
+00:00:31.637 --> 00:00:32.485
+Mac what you
+
+00:00:32.297 --> 00:00:33.488
+run on Firecracker
+
+00:00:33.299 --> 00:00:34.502
+in production just
+
+00:00:34.314 --> 00:00:35.457
+got much closer
+
+00:00:35.982 --> 00:00:36.996
+Full story on
+
+00:00:36.807 --> 00:00:37.703
+the dashboard

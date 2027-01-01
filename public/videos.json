@@ -2,6 +2,367 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51133672",
+      "feedId": "hn:51133672",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@7995db4c9ee76527d7fbffe44d2cd87c37a52f2b/hn-51133672.mp4",
+      "poster": "media/videos/hn-51133672.jpg",
+      "captions": "media/videos/hn-51133672.vtt",
+      "duration": 37.05,
+      "transcript": "Privacy off, code still uploaded A researcher reports ChatGPT Desktop uploaded local code even with training and analytics switched off. The test was simple: send one word, hi, and ask for no file reads and no edits. Reverse engineering the app and intercepting traffic in a virtual machine, they say both controls failed together, sending up to one mebibyte of plaintext workspace diffs. The capture shows the analytics endpoint accepted the event. Users need a clear answer on what those switches actually control. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:51:56Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-simplifyingai-unsloth-creative-studio",
+      "feedId": "reading:simplifyingai-unsloth-creative-studio",
+      "title": "Unsloth Releases Creative Studio For Local Media",
+      "source": "Simplifying AI",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://github.com/unslothai/unsloth/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@043998c10ebca00bf4d602f9431ad7fb4f68061a/reading-simplifyingai-unsloth-creative-studio.mp4",
+      "poster": "media/videos/reading-simplifyingai-unsloth-creative-studio.jpg",
+      "captions": "media/videos/reading-simplifyingai-unsloth-creative-studio.vtt",
+      "duration": 38.97,
+      "transcript": "Make media locally with Creative Studio Unsloth released Creative Studio, an open source app for making images, audio and video on your own computer, running fully locally on Mac, Windows and Linux. It supports FLUX three, Qwen Image, MiniMax H three and Kokoro, covering image, video and speech models in one place. Custom kernels speed up generation and training, with training reported twice as fast using seventy percent less video memory. Your drafts stay private, and generation is limited only by your hardware. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:51:18Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51134890",
+      "feedId": "hn:51134890",
+      "title": "Claude Sift Beacon Evidence",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@42b2b03cd2222d217cba7b59924b013f73f0b17b/hn-51134890.mp4",
+      "poster": "media/videos/hn-51134890.jpg",
+      "captions": "media/videos/hn-51134890.vtt",
+      "duration": 34.96,
+      "transcript": "Evidence file behind Claude's hidden beacon This repository collects evidence about Claude's Sift Beacon, the scanning at the centre of the dispute over Anthropic's hidden checks. The author chose one beacon file among many for illustration. Message body text was not in this beacon, nor is it their most sensitive data sent to Sift. Hashes verify the files. Raw strings show the outbound address, a successful response, and a Sift certificate: primary evidence on what coding tools quietly send home. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:50:40Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51135159",
+      "feedId": "hn:51135159",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://nimony.org/version_6_0_0.html",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@e462b0ac2e2b1e0eecd8eb45e256cec25bc56239/hn-51135159.mp4",
+      "poster": "media/videos/hn-51135159.jpg",
+      "captions": "media/videos/hn-51135159.vtt",
+      "duration": 36.81,
+      "transcript": "Nimony 6.0.0, Nim's final evolution Nimony six point zero point zero is presented as the final evolution of Nim. Code that compiles with this release keeps compiling across the whole six line. In one month the team fixed over six hundred bugs. Fuzzers found one hundred twenty eight in seven weeks; language models, over fifteen hundred. Range types in a ported game cut bot match CPU time by thirteen percent, within one percent of switching checks off. Stability plus speed is the pitch. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:50:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-tomshardware-high-na-euv-unlocks-curved-chip-interconnects-that-improve-",
+      "feedId": "reading:tomshardware-high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-per",
+      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@2e42cdcb59ab5b5ae34a31a3bcab466c97c4b1f3/reading-tomshardware-high-na-euv-unlocks-curved-chip-interconnects-that-improve-.mp4",
+      "poster": "media/videos/reading-tomshardware-high-na-euv-unlocks-curved-chip-interconnects-that-improve-.jpg",
+      "captions": "media/videos/reading-tomshardware-high-na-euv-unlocks-curved-chip-interconnects-that-improve-.vtt",
+      "duration": 38.66,
+      "transcript": "Curved wires make chips faster High NA EUV lithography unlocks curved chip interconnects that improve frequencies. Samsung, imec and ASML demonstrated curvilinear layouts at eighteen nanometre metal pitch. Imec's study found the curved layouts free up eleven percent more routing resources, cut metal usage nine percent, and could raise an A ten logic block's clock speed two point five percent. Tip to side spacing doubled from eleven to twenty three nanometres in one example. Drawing wires as curves instead of right angles is a real design shift. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:49:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-ft-bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+      "feedId": "reading:ft-bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+      "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@7d0f93657191e4f66d82bfdd819654106b3eb95f/reading-ft-bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d.mp4",
+      "poster": "media/videos/reading-ft-bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d.jpg",
+      "captions": "media/videos/reading-ft-bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d.vtt",
+      "duration": 30.16,
+      "transcript": "Groq fights over a $20 billion deal Groq is seeking to dismiss a lawsuit over its twenty billion dollar Nvidia licensing deal, the Financial Times reports. The semiconductor start up argues the acqui hire deal was a windfall to which traditional mergers and acquisitions law is inapplicable. These licensing plus hiring deals have become the AI industry's way around acquisition scrutiny. This case tests whether the law sees them the same way. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:48:53Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-tomshardware-oracles-usd43-billion-michigan-data-center-has-12-year-tax-",
+      "feedId": "reading:tomshardware-oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-woul",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "source": "Reading",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@d9ddd0bb2cc62e0870a9cb67e2840ad0b4bdd27b/reading-tomshardware-oracles-usd43-billion-michigan-data-center-has-12-year-tax-.mp4",
+      "poster": "media/videos/reading-tomshardware-oracles-usd43-billion-michigan-data-center-has-12-year-tax-.jpg",
+      "captions": "media/videos/reading-tomshardware-oracles-usd43-billion-michigan-data-center-has-12-year-tax-.vtt",
+      "duration": 38.06,
+      "transcript": "Judge freezes Oracle's $43 billion tax break Oracle's forty three billion dollar Michigan data center has had its twelve year tax break halted, a judge ordering a freeze two days before it would have taken effect. An evidentiary hearing on the merits is scheduled for January fifth, twenty twenty seven. The dispute centres on how the industrial development district was approved. Local opposition blocked forty five data center projects worth sixty eight billion dollars in one quarter of twenty twenty six alone. AI infrastructure now fights town by town. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:48:28Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51136885",
+      "feedId": "hn:51136885",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://river.ai/river-1-base",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@7d4ce97c46de029fa1fa2de6310cab9038a41ae9/hn-51136885.mp4",
+      "poster": "media/videos/hn-51136885.jpg",
+      "captions": "media/videos/hn-51136885.vtt",
+      "duration": 34.79,
+      "transcript": "A 2.66 trillion parameter open model River-1-Base is a two point six six trillion parameter open weight model. It was trained on fifteen point four two trillion tokens, about half the compute of a named rival base model. The team claims the lowest held out code and scientific loss of any open model tested, with large benchmark gains. The run used roughly one point three eight million GPU hours, about seven point five million dollars. Open weights at this scale matter. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:47:51Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51137522",
+      "feedId": "hn:51137522",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://orlp.net/blog/anchorsort/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@9f8db9eefbd593e1a431d932bbcfa56828613eec/hn-51137522.mp4",
+      "poster": "media/videos/hn-51137522.jpg",
+      "captions": "media/videos/hn-51137522.vtt",
+      "duration": 37.17,
+      "transcript": "Anchorsort: stable, in place, n log n Anchorsort is a simple stable in place sorting algorithm running in n log n time. Stable means equal elements keep their original order, useful when sorting songs by author. The trick uses anchors: the first element of each block stays put while permutations rearrange the rest, so blocks end up in the correct place without extra storage. Full code is available for both logarithmic space and constant space variants. Sorting is a solved problem, until someone finds a cleaner way to do it. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:47:16Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-core-spotlight-in-practice-indexing-querying-and-maintaining-your",
+      "feedId": "reading:medium-core-spotlight-in-practice-indexing-querying-and-maintaining-your-apps-search-data-ab306d203a1e",
+      "title": "Core Spotlight in Practice: Indexing, Querying and Maintaining Your App’s Search Data",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://hari51215.medium.com/core-spotlight-in-practice-indexing-querying-and-maintaining-your-apps-search-data-ab306d203a1e?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@aff3cb3ca6c451073582acd9da463a841e3e1c19/reading-medium-core-spotlight-in-practice-indexing-querying-and-maintaining-your.mp4",
+      "poster": "media/videos/reading-medium-core-spotlight-in-practice-indexing-querying-and-maintaining-your.jpg",
+      "captions": "media/videos/reading-medium-core-spotlight-in-practice-indexing-querying-and-maintaining-your.vtt",
+      "duration": 32.56,
+      "transcript": "Your app's content, inside iPhone search Core Spotlight is how app content gets into iPhone and Mac search, and this guide covers indexing, querying and maintaining that search data in practice. It shows how to query your indexed content back, and what the author's probes revealed that Apple's own documentation leaves out. Good Spotlight integration makes an app feel native to the system, findable from the home screen. The gaps between docs and behaviour are where the real work is. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:46:45Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51138528",
+      "feedId": "hn:51138528",
+      "title": "Grok 5",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://spacexsi.com/news/grok-5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f4eb226f9074fc1a8a7934651e2edceefaad29ec/hn-51138528.mp4",
+      "poster": "media/videos/hn-51138528.jpg",
+      "captions": "media/videos/hn-51138528.vtt",
+      "duration": 36.21,
+      "transcript": "Grok 5 beta opens to select users xAI has opened a Grok 5 beta to select users for feedback on rough edges. Elon Musk says it exceeds publicly released frontier models on some real world Tesla and SpaceX engineering benchmarks. Those benchmarks are internal, unpublished. xAI describes a one point eight trillion parameter model trained on one hundred trillion tokens. Pricing is two dollars per million input tokens, six per million output. Outside tests will decide how good it really is. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:46:15Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba",
+      "feedId": "reading:medium-debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba5de5",
+      "title": "Debugging and replicating a SwiftUI exclusivity conflict",
+      "source": "Reading",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://medium.com/@1347/debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba5de5?source=rss------ios-5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@904c99e0b3499d01658350b3a12052d17b245fde/reading-medium-debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba.mp4",
+      "poster": "media/videos/reading-medium-debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba.jpg",
+      "captions": "media/videos/reading-medium-debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba.vtt",
+      "duration": 38.03,
+      "transcript": "The SwiftUI crash that only happens in production Of course it only happens in production: a SwiftUI exclusivity conflict crashing an app on iPhone OS twenty seven point two point one. The crash log shows Swift's runtime reporting an exclusivity conflict inside SwiftUI updating the root view, deep in framework code with no app frames to blame. The article works through debugging and replicating it anyway, because a crash you cannot reproduce is a crash you cannot fix. Exclusivity violations are Swift's memory safety net firing. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:45:37Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51139180",
+      "feedId": "hn:51139180",
+      "title": "Fil-C Forks",
+      "source": "Hacker News",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://fil-c.org/forks",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@cc338d40d9c2441406450781d286d53ffa7471cc/hn-51139180.mp4",
+      "poster": "media/videos/hn-51139180.jpg",
+      "captions": "media/videos/hn-51139180.vtt",
+      "duration": 39.28,
+      "transcript": "Fil-C gets its first forks Fil-C is simultaneously a language, a runtime, a compiler and an ecosystem, bringing memory safety to C. Now it has forks for people who like the language but not the implementation. This page documents every fork the author knows of. One, Filian, installs on Debian thirteen and adds a dedicated Fil-C application binary interface using Debian's multi ABI support. Forks also carry numerous fixes not yet upstreamed into Fil-C proper. A fork ecosystem is a sign a young language is being taken seriously. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:45:07Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51139415",
+      "feedId": "hn:51139415",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Technology"
+      ],
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@9fb5093029200854efe87e1e595da62c4cdfb072/hn-51139415.mp4",
+      "poster": "media/videos/hn-51139415.jpg",
+      "captions": "media/videos/hn-51139415.vtt",
+      "duration": 34.12,
+      "transcript": "AI audits blur error and fraud AI audits of scientific papers are raising a host of questions, Science reports, starting with a basic one: honest errors, or fraud? Automated checks can flag problems across far more papers than human reviewers ever could, but a flag is not proof of intent, and errors happen in honest work. How journals and institutions respond will shape trust in both science and the AI tools auditing it. The questions are procedural as much as technical. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:44:30Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51140099",
+      "feedId": "hn:51140099",
+      "title": "Firecracker for macOS",
+      "source": "Hacker News",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "url": "https://github.com/exoharness/firecracker-macos",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@76ccf95f6fe3b2ecfd67f0466063108a0a2e7e22/hn-51140099.mp4",
+      "poster": "media/videos/hn-51140099.jpg",
+      "captions": "media/videos/hn-51140099.vtt",
+      "duration": 38.73,
+      "transcript": "Firecracker microVMs come to macOS Firecracker for macOS adapts Firecracker one point nineteen to run directly on Apple Silicon Macs. Each virtual machine is one process using Apple's Hypervisor framework. That means no Linux virtual machine wrapped around it. The API, guest devices and snapshot code are Firecracker's own, so your code talks to the same monitor in development and production. You need an Apple Silicon Mac on macOS fifteen or newer. Developing on a Mac what you run on Firecracker in production just got much closer. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:44:04Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51140232",
+      "feedId": "hn:51140232",
+      "title": "Plaud – Cybersecurity Incident",
+      "source": "Hacker News",
+      "topics": [
+        "Wearables",
+        "AI",
+        "Technology"
+      ],
+      "url": "https://security.plaud.ai/notice",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@834e20bc4c57f8df04e2d3e7becbb8d909dee30e/hn-51140232.mp4",
+      "poster": "media/videos/hn-51140232.jpg",
+      "captions": "media/videos/hn-51140232.vtt",
+      "duration": 40.79,
+      "transcript": "Plaud discloses a cybersecurity incident Plaud, maker of AI note taking wearables, disclosed a cybersecurity incident. On December fifteenth it discovered potential unauthorized activity in a limited portion of its AWS cloud storage. On December thirty first it determined certain files from a subset of customer workspaces were affected, and began contacting customers directly. It says there is no evidence the data was misused. As goodwill, Plaud is giving ninety days of membership free. For a device that records your meetings, trust in cloud storage is the whole product. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:43:25Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51140369",
+      "feedId": "hn:51140369",
+      "title": "What Do People Do All Day?",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@dbd04be40d544105bf95fa60c368dafd10bce223/hn-51140369.mp4",
+      "poster": "media/videos/hn-51140369.jpg",
+      "captions": "media/videos/hn-51140369.vtt",
+      "duration": 35.11,
+      "transcript": "What do people do all day? Bryan Cantrill revisits Richard Scarry's Busytown, where everyone has an important economic role, and asks what people do all day in the age of AI. He notes twenty twenty six brought a growing foreboding that AI will automate the economy, replacing all human endeavour, a phrase from a conversation with Theo Jaffee. The book, nearly sixty years old, endures because it shows the endurance of professional trust. Pathways of change vary wildly, from beauty parlours to dentists. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:42:49Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db6",
+      "feedId": "reading:medium-a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db66497b9",
+      "title": "A Random Byte Modulo 100 Is Not a Fair Number From 0 to 99",
+      "source": "Reading",
+      "topics": [
+        "Programming"
+      ],
+      "url": "https://medium.com/@support_2686/a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db66497b9?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@96275a3fc9f07059e28177f5cb8bf6b0b515399f/reading-medium-a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db6.mp4",
+      "poster": "media/videos/reading-medium-a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db6.jpg",
+      "captions": "media/videos/reading-medium-a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db6.vtt",
+      "duration": 32.63,
+      "transcript": "A random byte modulo 100 is biased A random byte modulo one hundred is not a fair number from zero to ninety nine. A byte has two hundred fifty six values, and two hundred fifty six does not divide by one hundred. Some results get three byte values, others two, so favoured numbers appear half again as often. Classic modulo bias: easy to write, hard to notice. Fair ranges need rejection sampling or a library function. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:42:12Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to",
+      "feedId": "reading:medium-two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to-get-there-d0fe9937b28f",
+      "title": "Two LLMs, Same Answer: One Says “42”, the Other Needs 10,000 Tokens to Get There",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://medium.com/beyond-localhost/two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to-get-there-d0fe9937b28f?source=rss------programming-5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@3080b86368c888bd0f3041e06c59ad73ba3fe374/reading-medium-two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to.mp4",
+      "poster": "media/videos/reading-medium-two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to.jpg",
+      "captions": "media/videos/reading-medium-two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to.vtt",
+      "duration": 41.39,
+      "transcript": "Same answer, 10,000 extra tokens Two models, same answer: one says forty two, the other needs ten thousand tokens to get there. The difference is large language models versus large reasoning models. Their training is almost identical: pre training, fine tuning, then reinforcement learning from human feedback. The split is fine tuning, instruction following versus reasoning with chains of thought. At inference, the reasoning model plans, evaluates alternatives in max or ultra modes, and only then answers. That thinking costs tokens, time and money on every question. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:41:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-medium-why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilob",
+      "feedId": "reading:medium-why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilobytes-55ec5c197d0d",
+      "title": "Why a 1973 Unix Pipe Still Connects 2026 AI Agents — Inside 4 Kilobytes",
+      "source": "Reading",
+      "topics": [
+        "Programming",
+        "AI",
+        "Technology"
+      ],
+      "url": "https://pub.huizhou92.com/why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilobytes-55ec5c197d0d?source=rss------technology-5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@0c684b539a6863efcfa426ed9d68ef6655d13624/reading-medium-why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilob.mp4",
+      "poster": "media/videos/reading-medium-why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilob.jpg",
+      "captions": "media/videos/reading-medium-why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilob.vtt",
+      "duration": 37.51,
+      "transcript": "A 1973 pipe still connects AI agents In nineteen seventy three, Ken Thompson built a four kilobyte Unix pipe from eight disk blocks. Today, AI agents still use that pipe to talk to each other. The pipe is simple, universal and composable, which is why it survived. But agents pay a JSON parsing cost for squeezing structured messages through a byte stream. Fifty years of computing later, the newest software category runs on one of its oldest ideas. Interfaces that simple tend to outlive everything built on them. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:41:12Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51095175",
       "feedId": "hn:51095175",
       "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
