@@ -1,0 +1,25 @@
+{
+ "hook": "Plaud discloses a cybersecurity incident",
+ "hookText": "Plaud discloses a cybersecurity incident",
+ "beats": [
+  {
+   "say": "Plaud, maker of AI note taking wearables, disclosed a cybersecurity incident. On December fifteenth it discovered potential unauthorized activity in a limited portion of its AWS cloud storage.",
+   "visual": 0,
+   "stat": "Dec 15",
+   "statLabel": "activity discovered"
+  },
+  {
+   "say": "On December thirty first it determined certain files from a subset of customer workspaces were affected, and began contacting customers directly. It says there is no evidence the data was misused.",
+   "visual": 0,
+   "stat": "Dec 31",
+   "statLabel": "affected files identified"
+  },
+  {
+   "say": "As goodwill, Plaud is giving ninety days of membership free. For a device that records your meetings, trust in cloud storage is the whole product.",
+   "visual": 0,
+   "stat": "90 days",
+   "statLabel": "free membership"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

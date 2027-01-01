@@ -1,0 +1,23 @@
+{
+ "hook": "A random byte modulo 100 is biased",
+ "hookText": "A random byte modulo 100 is biased",
+ "beats": [
+  {
+   "say": "A random byte modulo one hundred is not a fair number from zero to ninety nine. A byte has two hundred fifty six values, and two hundred fifty six does not divide by one hundred.",
+   "visual": 0,
+   "stat": "256",
+   "statLabel": "byte values"
+  },
+  {
+   "say": "Some results get three byte values, others two, so favoured numbers appear half again as often.",
+   "visual": 0,
+   "stat": "3 vs 2",
+   "statLabel": "mappings per result"
+  },
+  {
+   "say": "Classic modulo bias: easy to write, hard to notice. Fair ranges need rejection sampling or a library function.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

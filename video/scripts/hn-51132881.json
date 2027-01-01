@@ -1,0 +1,25 @@
+{
+ "hook": "Good enough local AI on a Mac",
+ "hookText": "Good enough local AI on a Mac",
+ "beats": [
+  {
+   "say": "A consultancy tried local inference on twenty four gigabyte Mac desktops, downloading a Qwen three point six thirty five billion parameter model and clicking start.",
+   "visual": 0,
+   "stat": "70-80",
+   "statLabel": "tokens per second"
+  },
+  {
+   "say": "They saw seventy to eighty tokens per second while using thirteen to fifteen gigabytes of system memory. A smaller draft model helps the main model generate faster.",
+   "visual": 1,
+   "stat": "13-15 GB",
+   "statLabel": "memory used"
+  },
+  {
+   "say": "Their bottom line: this is probably the simplest way to get local inference at roughly where frontier models were six to nine months ago, with your data staying on the machine.",
+   "visual": 2,
+   "stat": "6-9 months",
+   "statLabel": "behind frontier, roughly"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

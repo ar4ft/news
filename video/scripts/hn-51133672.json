@@ -1,0 +1,21 @@
+{
+ "hook": "Privacy off, code still uploaded",
+ "hookText": "Privacy off, code still uploaded",
+ "beats": [
+  {
+   "say": "A researcher reports ChatGPT Desktop uploaded local code even with training and analytics switched off. The test was simple: send one word, hi, and ask for no file reads and no edits.",
+   "visual": 0
+  },
+  {
+   "say": "Reverse engineering the app and intercepting traffic in a virtual machine, they say both controls failed together, sending up to one mebibyte of plaintext workspace diffs.",
+   "visual": 0,
+   "stat": "1 MiB",
+   "statLabel": "plaintext diffs sent"
+  },
+  {
+   "say": "The capture shows the analytics endpoint accepted the event. Users need a clear answer on what those switches actually control.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

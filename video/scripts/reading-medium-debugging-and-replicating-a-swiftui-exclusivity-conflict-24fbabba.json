@@ -1,0 +1,21 @@
+{
+ "hook": "The SwiftUI crash that only happens in production",
+ "hookText": "The SwiftUI crash that only happens in production",
+ "beats": [
+  {
+   "say": "Of course it only happens in production: a SwiftUI exclusivity conflict crashing an app on iPhone OS twenty seven point two point one.",
+   "visual": 0,
+   "stat": "iOS 27.2.1",
+   "statLabel": "crash version"
+  },
+  {
+   "say": "The crash log shows Swift's runtime reporting an exclusivity conflict inside SwiftUI updating the root view, deep in framework code with no app frames to blame.",
+   "visual": 0
+  },
+  {
+   "say": "The article works through debugging and replicating it anyway, because a crash you cannot reproduce is a crash you cannot fix. Exclusivity violations are Swift's memory safety net firing.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

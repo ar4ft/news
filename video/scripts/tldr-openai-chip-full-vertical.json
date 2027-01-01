@@ -1,0 +1,23 @@
+{
+ "hook": "OpenAI considers going full vertical",
+ "hookText": "OpenAI considers going full vertical",
+ "beats": [
+  {
+   "say": "OpenAI's chip guru is considering going full vertical. Its Jalapeno chips could cut inference costs and raise margins, but only if they can be powered and networked efficiently.",
+   "visual": 0,
+   "stat": "8 GW",
+   "statLabel": "planned Ohio capacity"
+  },
+  {
+   "say": "A planned Ohio data center for twenty twenty eight reportedly has eight gigawatts, housing Jalapeno accelerators designed with OpenAI's own models.",
+   "visual": 1,
+   "stat": "2028",
+   "statLabel": "Ohio opening"
+  },
+  {
+   "say": "It may soon be impossible to be just a frontier lab, a chip company, or a hyperscaler. The giants of the future might have to be all three, even building fabs.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

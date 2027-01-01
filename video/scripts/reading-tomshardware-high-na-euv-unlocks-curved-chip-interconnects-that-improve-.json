@@ -1,0 +1,25 @@
+{
+ "hook": "Curved wires make chips faster",
+ "hookText": "Curved wires make chips faster",
+ "beats": [
+  {
+   "say": "High NA EUV lithography unlocks curved chip interconnects that improve frequencies. Samsung, imec and ASML demonstrated curvilinear layouts at eighteen nanometre metal pitch.",
+   "visual": 0,
+   "stat": "18 nm",
+   "statLabel": "metal pitch"
+  },
+  {
+   "say": "Imec's study found the curved layouts free up eleven percent more routing resources, cut metal usage nine percent, and could raise an A ten logic block's clock speed two point five percent.",
+   "visual": 1,
+   "stat": "+2.5%",
+   "statLabel": "clock speed gain"
+  },
+  {
+   "say": "Tip to side spacing doubled from eleven to twenty three nanometres in one example. Drawing wires as curves instead of right angles is a real design shift.",
+   "visual": 2,
+   "stat": "11 to 23 nm",
+   "statLabel": "tip-to-side spacing"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

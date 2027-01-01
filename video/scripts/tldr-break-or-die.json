@@ -1,0 +1,25 @@
+{
+ "hook": "Break or die, programming languages",
+ "hookText": "Break or die, programming languages",
+ "beats": [
+  {
+   "say": "Backwards compatibility is no longer a prized virtue in programming languages, argues this essay: break, or die. Python three took from two thousand eight to twenty twenty to retire Python two.",
+   "visual": 0,
+   "stat": "2008-2020",
+   "statLabel": "Python 2 retirement span"
+  },
+  {
+   "say": "Language ecosystems follow the one percent rule, built by an incredibly small group of dedicated contributors. AI now makes contributing far easier for far more people.",
+   "visual": 0,
+   "stat": "1%",
+   "statLabel": "rule for ecosystems"
+  },
+  {
+   "say": "Eight days after the Blood language launched, it had over twenty seven thousand stars. Users will be expected to adapt continuously, leveraging AI to keep up.",
+   "visual": 0,
+   "stat": "27,677",
+   "statLabel": "stars in eight days"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

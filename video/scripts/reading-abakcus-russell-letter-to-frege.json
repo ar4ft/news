@@ -1,0 +1,25 @@
+{
+ "hook": "One paragraph broke arithmetic's foundations",
+ "hookText": "One paragraph broke arithmetic's foundations",
+ "beats": [
+  {
+   "say": "In June nineteen zero two, thirty year old Bertrand Russell wrote four polite pages to Gottlob Frege. One paragraph in the middle undid twenty years of work.",
+   "visual": 0,
+   "stat": "1902",
+   "statLabel": "the letter"
+  },
+  {
+   "say": "Russell asked about a predicate that cannot be predicated of itself. Either answer gives the opposite, and Frege's fifth law guaranteed it existed.",
+   "visual": 1,
+   "stat": "6 lines",
+   "statLabel": "holding the contradiction"
+  },
+  {
+   "say": "Frege replied in six days, conceding his law was false. From a contradiction every statement follows, so the most secure derivation of arithmetic ever built proved everything, and therefore nothing.",
+   "visual": 2,
+   "stat": "6 days",
+   "statLabel": "until Frege answered"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

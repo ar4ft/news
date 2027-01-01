@@ -1,0 +1,19 @@
+{
+ "hook": "Your app's content, inside iPhone search",
+ "hookText": "Your app's content, inside iPhone search",
+ "beats": [
+  {
+   "say": "Core Spotlight is how app content gets into iPhone and Mac search, and this guide covers indexing, querying and maintaining that search data in practice.",
+   "visual": 0
+  },
+  {
+   "say": "It shows how to query your indexed content back, and what the author's probes revealed that Apple's own documentation leaves out.",
+   "visual": 0
+  },
+  {
+   "say": "Good Spotlight integration makes an app feel native to the system, findable from the home screen. The gaps between docs and behaviour are where the real work is.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

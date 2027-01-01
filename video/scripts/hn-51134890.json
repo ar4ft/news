@@ -1,0 +1,21 @@
+{
+ "hook": "Evidence file behind Claude's hidden beacon",
+ "hookText": "Evidence file behind Claude's hidden beacon",
+ "beats": [
+  {
+   "say": "This repository collects evidence about Claude's Sift Beacon, the scanning at the centre of the dispute over Anthropic's hidden checks. The author chose one beacon file among many for illustration.",
+   "visual": 0
+  },
+  {
+   "say": "Message body text was not in this beacon, nor is it their most sensitive data sent to Sift. Hashes verify the files.",
+   "visual": 0
+  },
+  {
+   "say": "Raw strings show the outbound address, a successful response, and a Sift certificate: primary evidence on what coding tools quietly send home.",
+   "visual": 0,
+   "stat": "HTTP 200",
+   "statLabel": "beacon response"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

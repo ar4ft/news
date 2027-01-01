@@ -1,0 +1,19 @@
+{
+ "hook": "An iPhone camera hears a vinyl record",
+ "hookText": "An iPhone camera hears a vinyl record",
+ "beats": [
+  {
+   "say": "A researcher used an iPhone camera and AI to reconstruct sound from a vinyl record. The grooves in a record are a physical picture of the audio waveform.",
+   "visual": 0
+  },
+  {
+   "say": "Photographing that surface closely enough lets software read the groove shape back into sound, turning a phone camera into an optical turntable stylus.",
+   "visual": 0
+  },
+  {
+   "say": "It is a neat crossover of imaging, machine learning and audio history, and a reminder that analogue media still hides data digital tools can recover.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,23 @@
+{
+ "hook": "Firecracker microVMs come to macOS",
+ "hookText": "Firecracker microVMs come to macOS",
+ "beats": [
+  {
+   "say": "Firecracker for macOS adapts Firecracker one point nineteen to run directly on Apple Silicon Macs. Each virtual machine is one process using Apple's Hypervisor framework.",
+   "visual": 0,
+   "stat": "1.19.0",
+   "statLabel": "Firecracker version"
+  },
+  {
+   "say": "That means no Linux virtual machine wrapped around it. The API, guest devices and snapshot code are Firecracker's own, so your code talks to the same monitor in development and production.",
+   "visual": 0
+  },
+  {
+   "say": "You need an Apple Silicon Mac on macOS fifteen or newer. Developing on a Mac what you run on Firecracker in production just got much closer.",
+   "visual": 0,
+   "stat": "macOS 15+",
+   "statLabel": "required"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

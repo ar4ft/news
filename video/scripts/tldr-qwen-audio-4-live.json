@@ -1,0 +1,19 @@
+{
+ "hook": "A voice model that listens while speaking",
+ "hookText": "A voice model that listens while speaking",
+ "beats": [
+  {
+   "say": "Alibaba's Qwen Audio four Live listens while it speaks. Users can interrupt a reply to change a request or add instructions mid sentence.",
+   "visual": 0
+  },
+  {
+   "say": "It uses pauses, intonation and conversational context to distinguish a real interruption from a hesitation or a quick acknowledgment.",
+   "visual": 0
+  },
+  {
+   "say": "The update also improves speech naturalness, stability and emotional expressiveness, including dialects and singing. Voice assistants that can be interrupted feel far more human.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

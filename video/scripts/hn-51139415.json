@@ -1,0 +1,19 @@
+{
+ "hook": "AI audits blur error and fraud",
+ "hookText": "AI audits blur error and fraud",
+ "beats": [
+  {
+   "say": "AI audits of scientific papers are raising a host of questions, Science reports, starting with a basic one: honest errors, or fraud?",
+   "visual": 0
+  },
+  {
+   "say": "Automated checks can flag problems across far more papers than human reviewers ever could, but a flag is not proof of intent, and errors happen in honest work.",
+   "visual": 0
+  },
+  {
+   "say": "How journals and institutions respond will shape trust in both science and the AI tools auditing it. The questions are procedural as much as technical.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

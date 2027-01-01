@@ -1,0 +1,23 @@
+{
+ "hook": "Make media locally with Creative Studio",
+ "hookText": "Make media locally with Creative Studio",
+ "beats": [
+  {
+   "say": "Unsloth released Creative Studio, an open source app for making images, audio and video on your own computer, running fully locally on Mac, Windows and Linux.",
+   "visual": 0,
+   "stat": "2x",
+   "statLabel": "faster training"
+  },
+  {
+   "say": "It supports FLUX three, Qwen Image, MiniMax H three and Kokoro, covering image, video and speech models in one place.",
+   "visual": 0,
+   "stat": "70%",
+   "statLabel": "less VRAM"
+  },
+  {
+   "say": "Custom kernels speed up generation and training, with training reported twice as fast using seventy percent less video memory. Your drafts stay private, and generation is limited only by your hardware.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

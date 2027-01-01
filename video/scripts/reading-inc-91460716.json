@@ -1,0 +1,19 @@
+{
+ "hook": "Basecamp's breach email got it right",
+ "hookText": "Basecamp's breach email got it right",
+ "beats": [
+  {
+   "say": "Basecamp just had a data breach, and this Inc column wishes more companies would respond the same way: it emailed customers sharing the bad news directly.",
+   "visual": 0
+  },
+  {
+   "say": "The company got the hard part right, telling people plainly instead of burying the disclosure or waiting for the story to break elsewhere.",
+   "visual": 0
+  },
+  {
+   "say": "Breaches are now routine; honesty about them is not. How a company communicates in the first email shapes whether customers stay or leave.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

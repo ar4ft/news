@@ -1,0 +1,25 @@
+{
+ "hook": "Nimony 6.0.0, Nim's final evolution",
+ "hookText": "Nimony 6.0.0, Nim's final evolution",
+ "beats": [
+  {
+   "say": "Nimony six point zero point zero is presented as the final evolution of Nim. Code that compiles with this release keeps compiling across the whole six line.",
+   "visual": 0,
+   "stat": "6.0.0",
+   "statLabel": "release"
+  },
+  {
+   "say": "In one month the team fixed over six hundred bugs. Fuzzers found one hundred twenty eight in seven weeks; language models, over fifteen hundred.",
+   "visual": 0,
+   "stat": "600+",
+   "statLabel": "bugs fixed in a month"
+  },
+  {
+   "say": "Range types in a ported game cut bot match CPU time by thirteen percent, within one percent of switching checks off. Stability plus speed is the pitch.",
+   "visual": 0,
+   "stat": "13%",
+   "statLabel": "less CPU in bot matches"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

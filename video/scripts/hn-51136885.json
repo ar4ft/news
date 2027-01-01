@@ -1,0 +1,25 @@
+{
+ "hook": "A 2.66 trillion parameter open model",
+ "hookText": "A 2.66 trillion parameter open model",
+ "beats": [
+  {
+   "say": "River-1-Base is a two point six six trillion parameter open weight model. It was trained on fifteen point four two trillion tokens, about half the compute of a named rival base model.",
+   "visual": 0,
+   "stat": "2.66T",
+   "statLabel": "parameters"
+  },
+  {
+   "say": "The team claims the lowest held out code and scientific loss of any open model tested, with large benchmark gains.",
+   "visual": 0,
+   "stat": "15.42T",
+   "statLabel": "training tokens"
+  },
+  {
+   "say": "The run used roughly one point three eight million GPU hours, about seven point five million dollars. Open weights at this scale matter.",
+   "visual": 0,
+   "stat": "~$7.5M",
+   "statLabel": "estimated training cost"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

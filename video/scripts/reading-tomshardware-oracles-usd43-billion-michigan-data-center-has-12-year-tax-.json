@@ -1,0 +1,25 @@
+{
+ "hook": "Judge freezes Oracle's $43 billion tax break",
+ "hookText": "Judge freezes Oracle's $43 billion tax break",
+ "beats": [
+  {
+   "say": "Oracle's forty three billion dollar Michigan data center has had its twelve year tax break halted, a judge ordering a freeze two days before it would have taken effect.",
+   "visual": 0,
+   "stat": "$43bn",
+   "statLabel": "data center"
+  },
+  {
+   "say": "An evidentiary hearing on the merits is scheduled for January fifth, twenty twenty seven. The dispute centres on how the industrial development district was approved.",
+   "visual": 1,
+   "stat": "Jan 5",
+   "statLabel": "hearing date"
+  },
+  {
+   "say": "Local opposition blocked forty five data center projects worth sixty eight billion dollars in one quarter of twenty twenty six alone. AI infrastructure now fights town by town.",
+   "visual": 2,
+   "stat": "$68bn",
+   "statLabel": "projects blocked in a quarter"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

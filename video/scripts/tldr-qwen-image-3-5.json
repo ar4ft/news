@@ -1,0 +1,23 @@
+{
+ "hook": "Qwen-Image-3.5 holds 100 edits",
+ "hookText": "Qwen-Image-3.5 holds 100 edits",
+ "beats": [
+  {
+   "say": "Alibaba's Qwen Image three point five combines people, products, backgrounds and styles from up to ten reference images in a single request.",
+   "visual": 0,
+   "stat": "10",
+   "statLabel": "reference images"
+  },
+  {
+   "say": "It is a unified model for image generation and editing, with significantly faster inference and improved visual consistency compared with its predecessor.",
+   "visual": 0
+  },
+  {
+   "say": "Alibaba says users can edit an image more than one hundred times while keeping untouched areas consistent. That stability is what makes iterative design work practical.",
+   "visual": 0,
+   "stat": "100+",
+   "statLabel": "consistent edits"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

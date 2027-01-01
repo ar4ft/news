@@ -1,0 +1,21 @@
+{
+ "hook": "Same answer, 10,000 extra tokens",
+ "hookText": "Same answer, 10,000 extra tokens",
+ "beats": [
+  {
+   "say": "Two models, same answer: one says forty two, the other needs ten thousand tokens to get there. The difference is large language models versus large reasoning models.",
+   "visual": 0,
+   "stat": "10,000",
+   "statLabel": "tokens for one answer"
+  },
+  {
+   "say": "Their training is almost identical: pre training, fine tuning, then reinforcement learning from human feedback. The split is fine tuning, instruction following versus reasoning with chains of thought.",
+   "visual": 0
+  },
+  {
+   "say": "At inference, the reasoning model plans, evaluates alternatives in max or ultra modes, and only then answers. That thinking costs tokens, time and money on every question.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

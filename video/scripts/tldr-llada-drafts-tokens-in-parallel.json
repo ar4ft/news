@@ -1,0 +1,25 @@
+{
+ "hook": "Drafting tokens in parallel, 3.27x faster",
+ "hookText": "Drafting tokens in parallel, 3.27x faster",
+ "beats": [
+  {
+   "say": "Ant Group's LLaDA three point zero Air Preview drafts several tokens at once and checks them in a single pass, without a separate draft model.",
+   "visual": 0,
+   "stat": "3.27x",
+   "statLabel": "general task speedup"
+  },
+  {
+   "say": "The open vision language model has over one hundred billion parameters, built on a one hundred twenty four billion parameter mixture of experts base.",
+   "visual": 1,
+   "stat": "100B+",
+   "statLabel": "parameters"
+  },
+  {
+   "say": "Self speculative decoding delivered three point two seven times end to end speedup on general tasks, and up to four point zero five times on a maths benchmark.",
+   "visual": 2,
+   "stat": "4.05x",
+   "statLabel": "maths benchmark speedup"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

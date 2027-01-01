@@ -1,0 +1,23 @@
+{
+ "hook": "What do people do all day?",
+ "hookText": "What do people do all day?",
+ "beats": [
+  {
+   "say": "Bryan Cantrill revisits Richard Scarry's Busytown, where everyone has an important economic role, and asks what people do all day in the age of AI.",
+   "visual": 0,
+   "stat": "1968",
+   "statLabel": "Busytown published"
+  },
+  {
+   "say": "He notes twenty twenty six brought a growing foreboding that AI will automate the economy, replacing all human endeavour, a phrase from a conversation with Theo Jaffee.",
+   "visual": 0
+  },
+  {
+   "say": "The book, nearly sixty years old, endures because it shows the endurance of professional trust. Pathways of change vary wildly, from beauty parlours to dentists.",
+   "visual": 0,
+   "stat": "~60 years",
+   "statLabel": "old, still current"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

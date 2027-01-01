@@ -1,0 +1,23 @@
+{
+ "hook": "A 1973 pipe still connects AI agents",
+ "hookText": "A 1973 pipe still connects AI agents",
+ "beats": [
+  {
+   "say": "In nineteen seventy three, Ken Thompson built a four kilobyte Unix pipe from eight disk blocks. Today, AI agents still use that pipe to talk to each other.",
+   "visual": 0,
+   "stat": "4 KB",
+   "statLabel": "the original pipe"
+  },
+  {
+   "say": "The pipe is simple, universal and composable, which is why it survived. But agents pay a JSON parsing cost for squeezing structured messages through a byte stream.",
+   "visual": 0,
+   "stat": "1973",
+   "statLabel": "pipe invented"
+  },
+  {
+   "say": "Fifty years of computing later, the newest software category runs on one of its oldest ideas. Interfaces that simple tend to outlive everything built on them.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

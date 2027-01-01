@@ -1,0 +1,25 @@
+{
+ "hook": "An AI scribe joins your doctor visit",
+ "hookText": "An AI scribe joins your doctor visit",
+ "beats": [
+  {
+   "say": "A nurse explains what patients should know about AI medical scribes: software that listens to your appointment and drafts notes for your medical record.",
+   "visual": 0,
+   "stat": "21 min",
+   "statLabel": "saved per 12-hour shift"
+  },
+  {
+   "say": "Researchers on five hospital nursing units estimated nurses using the tool for at least sixty percent of charting could recover about twenty one minutes per twelve hour shift.",
+   "visual": 1,
+   "stat": "60%",
+   "statLabel": "of charting, for the saving"
+  },
+  {
+   "say": "In a study of about one hundred patients, all but two said knowing who could access the recording mattered to their decision. Consent and access are the real questions.",
+   "visual": 0,
+   "stat": "~100",
+   "statLabel": "patients studied"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

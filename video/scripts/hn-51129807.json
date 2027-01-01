@@ -1,0 +1,25 @@
+{
+ "hook": "Chromium arrives in F-Droid",
+ "hookText": "Chromium arrives in F-Droid",
+ "beats": [
+  {
+   "say": "Chromium, the open source browser Google Chrome is built from, is now in F-Droid. This is an unofficial Android build, not made or endorsed by Google or the Chromium project.",
+   "visual": 0,
+   "stat": "353 MiB",
+   "statLabel": "APK download"
+  },
+  {
+   "say": "F-Droid builds each stable release from source, usually a day or two after Google, signed to match the source tarball.",
+   "visual": 1,
+   "stat": "1-2 days",
+   "statLabel": "after upstream release"
+  },
+  {
+   "say": "It needs Android ten or newer, and the download is about three hundred fifty three mebibytes. For users who avoid Google services, a current Chromium through F-Droid is a real option.",
+   "visual": 2,
+   "stat": "Android 10+",
+   "statLabel": "required"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

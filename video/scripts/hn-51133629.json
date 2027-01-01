@@ -1,0 +1,21 @@
+{
+ "hook": "Niri 26.12 brings remote access",
+ "hookText": "Niri 26.12 brings remote access",
+ "beats": [
+  {
+   "say": "Niri twenty six point twelve is out, a new release of the scrollable tiling Wayland compositor. Windows scroll sideways in a strip instead of shrinking to fit a fixed grid.",
+   "visual": 0,
+   "stat": "26.12",
+   "statLabel": "new version"
+  },
+  {
+   "say": "Notable changes include new keybinding features for creating shortcuts, remote access features, and enhancements for ultra wide monitors, among many other improvements.",
+   "visual": 0
+  },
+  {
+   "say": "For Linux desktop tinkerers, niri keeps its distinct model while filling in practical gaps. Ultra wide support matters as those monitors spread across home offices.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

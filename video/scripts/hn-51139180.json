@@ -1,0 +1,21 @@
+{
+ "hook": "Fil-C gets its first forks",
+ "hookText": "Fil-C gets its first forks",
+ "beats": [
+  {
+   "say": "Fil-C is simultaneously a language, a runtime, a compiler and an ecosystem, bringing memory safety to C. Now it has forks for people who like the language but not the implementation.",
+   "visual": 0
+  },
+  {
+   "say": "This page documents every fork the author knows of. One, Filian, installs on Debian thirteen and adds a dedicated Fil-C application binary interface using Debian's multi ABI support.",
+   "visual": 0,
+   "stat": "Debian 13",
+   "statLabel": "Filian target"
+  },
+  {
+   "say": "Forks also carry numerous fixes not yet upstreamed into Fil-C proper. A fork ecosystem is a sign a young language is being taken seriously.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

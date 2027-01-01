@@ -1,0 +1,25 @@
+{
+ "hook": "Grok 5 beta opens to select users",
+ "hookText": "Grok 5 beta opens to select users",
+ "beats": [
+  {
+   "say": "xAI has opened a Grok 5 beta to select users for feedback on rough edges. Elon Musk says it exceeds publicly released frontier models on some real world Tesla and SpaceX engineering benchmarks.",
+   "visual": 0,
+   "stat": "1.8T",
+   "statLabel": "parameters, per xAI"
+  },
+  {
+   "say": "Those benchmarks are internal, unpublished. xAI describes a one point eight trillion parameter model trained on one hundred trillion tokens.",
+   "visual": 0,
+   "stat": "100T",
+   "statLabel": "training tokens"
+  },
+  {
+   "say": "Pricing is two dollars per million input tokens, six per million output. Outside tests will decide how good it really is.",
+   "visual": 0,
+   "stat": "$2 / $6",
+   "statLabel": "per million tokens in / out"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

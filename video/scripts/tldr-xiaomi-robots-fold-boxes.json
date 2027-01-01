@@ -1,0 +1,25 @@
+{
+ "hook": "Xiaomi robots fold 3,294 boxes",
+ "hookText": "Xiaomi robots fold 3,294 boxes",
+ "beats": [
+  {
+   "say": "Xiaomi reports two robots running its XR two model folded three thousand two hundred ninety four boxes autonomously in a twenty hour factory run.",
+   "visual": 0,
+   "stat": "3,294",
+   "statLabel": "boxes in 20 hours"
+  },
+  {
+   "say": "With a single set of weights and no fine tuning, XR two follows open ended language instructions for more than two hundred tasks in novel environments, including tools and deformable objects.",
+   "visual": 0,
+   "stat": "200+",
+   "statLabel": "tasks, no fine-tuning"
+  },
+  {
+   "say": "At home, it loaded and stored laundry over more than twenty five minutes without human intervention. Generalist robot models are leaving the lab bench.",
+   "visual": 0,
+   "stat": "25+ min",
+   "statLabel": "laundry task"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

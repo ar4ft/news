@@ -1,0 +1,23 @@
+{
+ "hook": "Anchorsort: stable, in place, n log n",
+ "hookText": "Anchorsort: stable, in place, n log n",
+ "beats": [
+  {
+   "say": "Anchorsort is a simple stable in place sorting algorithm running in n log n time. Stable means equal elements keep their original order, useful when sorting songs by author.",
+   "visual": 0,
+   "stat": "O(n log n)",
+   "statLabel": "running time"
+  },
+  {
+   "say": "The trick uses anchors: the first element of each block stays put while permutations rearrange the rest, so blocks end up in the correct place without extra storage.",
+   "visual": 0
+  },
+  {
+   "say": "Full code is available for both logarithmic space and constant space variants. Sorting is a solved problem, until someone finds a cleaner way to do it.",
+   "visual": 0,
+   "stat": "O(1)",
+   "statLabel": "space variant available"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

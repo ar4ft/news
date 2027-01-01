@@ -1,0 +1,23 @@
+{
+ "hook": "Judge models by programs they write",
+ "hookText": "Judge models by programs they write",
+ "beats": [
+  {
+   "say": "Heuristic learning is a loop where a model writes a program, runs it, reads the result and revises it. This post turns that loop into an evaluation.",
+   "visual": 0,
+   "stat": "75.0%",
+   "statLabel": "Go wins, newer model"
+  },
+  {
+   "say": "Fix tasks, loop and budget; change only the model. In Go, one model's program won seventy five percent of five hundred twelve games, against fifteen point six before.",
+   "visual": 0,
+   "stat": "512",
+   "statLabel": "held-out games"
+  },
+  {
+   "say": "Benchmarks of answers are saturating; benchmarks of building things may last longer. The program a model leaves behind is evidence you can inspect.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

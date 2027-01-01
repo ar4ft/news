@@ -1,0 +1,23 @@
+{
+ "hook": "Performance engineering enters its prompt era",
+ "hookText": "Performance engineering enters its prompt era",
+ "beats": [
+  {
+   "say": "Brendan Gregg says performance engineering has entered a third era, focused on AI prompts, skills and agents, after performance maths and then performance tools.",
+   "visual": 0,
+   "stat": "3rd",
+   "statLabel": "performance era"
+  },
+  {
+   "say": "His prompts produce numbered lists of fixes, so he can say fix two, three and seven the usual way, and the agent spins up canary and statistical tests before opening pull requests.",
+   "visual": 1
+  },
+  {
+   "say": "Colleagues have built a fully automated system running twenty four seven to find regressions and propose fixes. The craft is shifting from running tools to directing agents well.",
+   "visual": 2,
+   "stat": "24x7",
+   "statLabel": "automated regression hunting"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

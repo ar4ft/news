@@ -1,0 +1,25 @@
+{
+ "hook": "850 napkins, folded by robot",
+ "hookText": "850 napkins, folded by robot",
+ "beats": [
+  {
+   "say": "What is left for robot learning, as general AI models get better at spatial reasoning? One robot folded eight hundred fifty napkins in twenty four hours.",
+   "visual": 0,
+   "stat": "850",
+   "statLabel": "napkins in 24 hours"
+  },
+  {
+   "say": "It succeeded ninety nine point four percent of the time at about sixty percent of human speed, with zero human interventions. Real deployment data is becoming the edge.",
+   "visual": 1,
+   "stat": "99.4%",
+   "statLabel": "success rate"
+  },
+  {
+   "say": "Robot models are also growing fast, with thirty five and thirty six billion parameter entries. The bottleneck is shifting from model size to real world experience.",
+   "visual": 2,
+   "stat": "~60%",
+   "statLabel": "of human speed"
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}

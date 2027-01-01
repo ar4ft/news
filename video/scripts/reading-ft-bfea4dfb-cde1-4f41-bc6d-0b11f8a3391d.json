@@ -1,0 +1,21 @@
+{
+ "hook": "Groq fights over a $20 billion deal",
+ "hookText": "Groq fights over a $20 billion deal",
+ "beats": [
+  {
+   "say": "Groq is seeking to dismiss a lawsuit over its twenty billion dollar Nvidia licensing deal, the Financial Times reports.",
+   "visual": 0,
+   "stat": "$20bn",
+   "statLabel": "licensing deal"
+  },
+  {
+   "say": "The semiconductor start up argues the acqui hire deal was a windfall to which traditional mergers and acquisitions law is inapplicable.",
+   "visual": 0
+  },
+  {
+   "say": "These licensing plus hiring deals have become the AI industry's way around acquisition scrutiny. This case tests whether the law sees them the same way.",
+   "visual": 0
+  }
+ ],
+ "outro": "Full story on the dashboard."
+}
