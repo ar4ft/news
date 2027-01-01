@@ -78655,6 +78655,646 @@
       "url": "https://abakcus.com/articles/origin-of-math-symbols",
       "createdAt": "2026-12-30T12:00:00Z",
       "updatedAt": "2026-12-30T12:00:00Z"
+    },
+    {
+      "id": "hn:51133672",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "description": "A report says ChatGPT Desktop uploads local code even when training and analytics are switched off, raising questions about what the privacy toggles actually control.",
+      "content": "A report says ChatGPT Desktop uploads local code even when training and analytics are switched off, raising questions about what the privacy toggles actually control.\n\n[Read the article](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass)\n\n[HN discussion](https://news.ycombinator.com/item?id=51133672)",
+      "topics": [
+        "AI",
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "ff00rr",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "createdAt": "2026-12-31T15:01:25Z",
+      "updatedAt": "2026-12-31T15:01:25Z"
+    },
+    {
+      "id": "hn:51138528",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Grok 5",
+      "description": "xAI has opened a Grok 5 beta to select users, with Musk claiming it beats publicly released frontier models on some internal Tesla and SpaceX engineering benchmarks.",
+      "content": "xAI has opened a Grok 5 beta to select users, with Musk claiming it beats publicly released frontier models on some internal Tesla and SpaceX engineering benchmarks.\n\n[Read the article](https://spacexsi.com/news/grok-5)\n\n[HN discussion](https://news.ycombinator.com/item?id=51138528)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "jdoliner",
+      "url": "https://spacexsi.com/news/grok-5",
+      "createdAt": "2026-12-31T20:43:39Z",
+      "updatedAt": "2026-12-31T20:43:39Z"
+    },
+    {
+      "id": "hn:51134890",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Claude Sift Beacon Evidence",
+      "description": "An evidence repository documenting Claude's Sift Beacon behaviour, the scanning at the centre of the current dispute over Anthropic's hidden checks.",
+      "content": "An evidence repository documenting Claude's Sift Beacon behaviour, the scanning at the centre of the current dispute over Anthropic's hidden checks.\n\n[Repo on GitHub](https://github.com/DavidBellamy/claude-sift-beacon-evidence)\n\n[HN discussion](https://news.ycombinator.com/item?id=51134890)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "saaaaaam",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "createdAt": "2026-12-31T16:22:24Z",
+      "updatedAt": "2026-12-31T16:22:24Z"
+    },
+    {
+      "id": "hn:51136885",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "description": "River-1-Base is a 2.66-trillion-parameter open-weight model, an unusually large release to put in open hands.",
+      "content": "River-1-Base is a 2.66-trillion-parameter open-weight model, an unusually large release to put in open hands.\n\n[Read the article](https://river.ai/river-1-base)\n\n[HN discussion](https://news.ycombinator.com/item?id=51136885)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "jasondavies",
+      "url": "https://river.ai/river-1-base",
+      "createdAt": "2026-12-31T18:35:42Z",
+      "updatedAt": "2026-12-31T18:35:42Z"
+    },
+    {
+      "id": "hn:51131787",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Performance Prompts",
+      "description": "Brendan Gregg on performance prompts: using AI prompts as a tool for performance engineering work.",
+      "content": "Brendan Gregg on performance prompts: using AI prompts as a tool for performance engineering work.\n\n[Read the article](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51131787)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "mfrw",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "createdAt": "2026-12-31T12:15:39Z",
+      "updatedAt": "2026-12-31T12:15:39Z"
+    },
+    {
+      "id": "hn:51129807",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "description": "Chromium, the open-source browser Google Chrome is built from, is now available through F-Droid.",
+      "content": "Chromium, the open-source browser Google Chrome is built from, is now available through F-Droid.\n\n[Read the article](https://f-droid.org/packages/org.chromium.chrome.fdroid/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51129807)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "_ZeD_",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "createdAt": "2026-12-31T07:49:12Z",
+      "updatedAt": "2026-12-31T07:49:12Z"
+    },
+    {
+      "id": "hn:51132881",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "description": "A practical look at 'good enough' local AI inference on a Mac, and what trade-offs that involves.",
+      "content": "A practical look at 'good enough' local AI inference on a Mac, and what trade-offs that involves.\n\n[Read the article](https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51132881)",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "nwcs",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "createdAt": "2026-12-31T14:04:36Z",
+      "updatedAt": "2026-12-31T14:04:36Z"
+    },
+    {
+      "id": "hn:51133629",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Niri 26.12 Released",
+      "description": "Niri 26.12 is released, a new version of the scrollable-tiling Wayland compositor.",
+      "content": "Niri 26.12 is released, a new version of the scrollable-tiling Wayland compositor.\n\n[Read the article](https://lwn.net/Articles/1117144/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51133629)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "ndr",
+      "url": "https://lwn.net/Articles/1117144/",
+      "createdAt": "2026-12-31T14:58:42Z",
+      "updatedAt": "2026-12-31T14:58:42Z"
+    },
+    {
+      "id": "hn:51140369",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What Do People Do All Day?",
+      "description": "Bryan Cantrill asks what people do all day, reflecting on how engineering time is actually spent.",
+      "content": "Bryan Cantrill asks what people do all day, reflecting on how engineering time is actually spent.\n\n[Read the article](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51140369)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "todsacerdoti",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "createdAt": "2026-12-31T23:45:18Z",
+      "updatedAt": "2026-12-31T23:45:18Z"
+    },
+    {
+      "id": "hn:51135159",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Nimony 6.0.0 – The final evolution of Nim",
+      "description": "Nimony 6.0.0 is presented as the final evolution of Nim, a new major release of the language line.",
+      "content": "Nimony 6.0.0 is presented as the final evolution of Nim, a new major release of the language line.\n\n[Read the article](https://nimony.org/version_6_0_0.html)\n\n[HN discussion](https://news.ycombinator.com/item?id=51135159)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "SJMG",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "createdAt": "2026-12-31T16:39:45Z",
+      "updatedAt": "2026-12-31T16:39:45Z"
+    },
+    {
+      "id": "hn:51103500",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "description": "A researcher used an iPhone camera and AI to reconstruct sound from a vinyl record.",
+      "content": "A researcher used an iPhone camera and AI to reconstruct sound from a vinyl record.\n\n[Read the article](https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51103500)",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "bookofjoe",
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "createdAt": "2026-12-29T13:33:18Z",
+      "updatedAt": "2026-12-29T13:33:18Z"
+    },
+    {
+      "id": "hn:51139415",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "description": "AI audits of scientific papers are raising hard questions about honest errors versus fraud, Science reports.",
+      "content": "AI audits of scientific papers are raising hard questions about honest errors versus fraud, Science reports.\n\n[Read the article](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)\n\n[HN discussion](https://news.ycombinator.com/item?id=51139415)",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "EA-3167",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "createdAt": "2026-12-31T22:05:10Z",
+      "updatedAt": "2026-12-31T22:05:10Z"
+    },
+    {
+      "id": "hn:51137522",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "description": "Anchorsort: a simple, stable, in-place O(n log n) sorting algorithm.",
+      "content": "Anchorsort: a simple, stable, in-place O(n log n) sorting algorithm.\n\n[Read the article](https://orlp.net/blog/anchorsort/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51137522)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "frabjoused",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "createdAt": "2026-12-31T19:20:25Z",
+      "updatedAt": "2026-12-31T19:20:25Z"
+    },
+    {
+      "id": "hn:51139180",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Fil-C Forks",
+      "description": "Fil-C forks: new forks of the memory-safe C implementation project.",
+      "content": "Fil-C forks: new forks of the memory-safe C implementation project.\n\n[Read the article](https://fil-c.org/forks)\n\n[HN discussion](https://news.ycombinator.com/item?id=51139180)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "pizlonator",
+      "url": "https://fil-c.org/forks",
+      "createdAt": "2026-12-31T21:41:33Z",
+      "updatedAt": "2026-12-31T21:41:33Z"
+    },
+    {
+      "id": "hn:51140232",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Plaud – Cybersecurity Incident",
+      "description": "Plaud, the AI note-taking wearable maker, has disclosed a cybersecurity incident.",
+      "content": "Plaud, the AI note-taking wearable maker, has disclosed a cybersecurity incident.\n\n[Read the article](https://security.plaud.ai/notice)\n\n[HN discussion](https://news.ycombinator.com/item?id=51140232)",
+      "topics": [
+        "Wearables",
+        "AI",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "woodylondon",
+      "url": "https://security.plaud.ai/notice",
+      "createdAt": "2026-12-31T23:32:05Z",
+      "updatedAt": "2026-12-31T23:32:05Z"
+    },
+    {
+      "id": "hn:51140099",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Firecracker for macOS",
+      "description": "Firecracker for macOS: bringing the microVM technology to Apple's platform.",
+      "content": "Firecracker for macOS: bringing the microVM technology to Apple's platform.\n\n[Repo on GitHub](https://github.com/exoharness/firecracker-macos)\n\n[HN discussion](https://news.ycombinator.com/item?id=51140099)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "handfuloflight",
+      "url": "https://github.com/exoharness/firecracker-macos",
+      "createdAt": "2026-12-31T23:20:07Z",
+      "updatedAt": "2026-12-31T23:20:07Z"
+    },
+    {
+      "id": "reading:medium-two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to-get-there-d0fe9937b28f",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Two LLMs, Same Answer: One Says “42”, the Other Needs 10,000 Tokens to Get There",
+      "description": "Large reasoning models and plain LLMs have similar training but very different inference-time behaviour: one answers '42', the other spends 10,000 tokens getting there.",
+      "content": "Large reasoning models and plain LLMs have similar training but very different inference-time behaviour: one answers '42', the other spends 10,000 tokens getting there.\n\n[Read the article](https://medium.com/beyond-localhost/two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to-get-there-d0fe9937b28f?source=rss------programming-5)",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/beyond-localhost/two-llms-same-answer-one-says-42-the-other-needs-10-000-tokens-to-get-there-d0fe9937b28f?source=rss------programming-5",
+      "createdAt": "2027-01-01T01:31:01Z",
+      "updatedAt": "2027-01-01T01:31:01Z",
+      "author": "0s & 1s — All About Software ✨"
+    },
+    {
+      "id": "reading:medium-a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db66497b9",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "A Random Byte Modulo 100 Is Not a Fair Number From 0 to 99",
+      "description": "Taking a random byte modulo 100 does not give a fair number from 0 to 99, and the code and its output show why.",
+      "content": "Taking a random byte modulo 100 does not give a fair number from 0 to 99, and the code and its output show why.\n\n[Read the article](https://medium.com/@support_2686/a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db66497b9?source=rss------programming-5)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@support_2686/a-random-byte-modulo-100-is-not-a-fair-number-from-0-to-99-267db66497b9?source=rss------programming-5",
+      "createdAt": "2027-01-01T01:13:44Z",
+      "updatedAt": "2027-01-01T01:13:44Z",
+      "author": "UndiAI Team"
+    },
+    {
+      "id": "reading:medium-debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba5de5",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Debugging and replicating a SwiftUI exclusivity conflict",
+      "description": "Debugging and replicating a SwiftUI exclusivity conflict that, of course, only happens in production.",
+      "content": "Debugging and replicating a SwiftUI exclusivity conflict that, of course, only happens in production.\n\n[Read the article](https://medium.com/@1347/debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba5de5?source=rss------ios-5)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@1347/debugging-and-replicating-a-swiftui-exclusivity-conflict-24fbabba5de5?source=rss------ios-5",
+      "createdAt": "2026-12-31T21:06:52Z",
+      "updatedAt": "2026-12-31T21:06:52Z",
+      "author": "Paul Mihai"
+    },
+    {
+      "id": "reading:medium-core-spotlight-in-practice-indexing-querying-and-maintaining-your-apps-search-data-ab306d203a1e",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Core Spotlight in Practice: Indexing, Querying and Maintaining Your App’s Search Data",
+      "description": "How app content gets into iPhone and Mac search with Core Spotlight, how to query it back, and what probes showed that Apple's docs leave out.",
+      "content": "How app content gets into iPhone and Mac search with Core Spotlight, how to query it back, and what probes showed that Apple's docs leave out.\n\n[Read the article](https://hari51215.medium.com/core-spotlight-in-practice-indexing-querying-and-maintaining-your-apps-search-data-ab306d203a1e?source=rss------ios-5)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://hari51215.medium.com/core-spotlight-in-practice-indexing-querying-and-maintaining-your-apps-search-data-ab306d203a1e?source=rss------ios-5",
+      "createdAt": "2026-12-31T19:31:01Z",
+      "updatedAt": "2026-12-31T19:31:01Z",
+      "author": "Being Hari"
+    },
+    {
+      "id": "reading:medium-why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilobytes-55ec5c197d0d",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Why a 1973 Unix Pipe Still Connects 2026 AI Agents — Inside 4 Kilobytes",
+      "description": "In 1973 Ken Thompson built a 4-kilobyte Unix pipe from eight disk blocks; today AI agents still use that pipe, and pay a JSON-parsing cost for it.",
+      "content": "In 1973 Ken Thompson built a 4-kilobyte Unix pipe from eight disk blocks; today AI agents still use that pipe, and pay a JSON-parsing cost for it.\n\n[Read the article](https://pub.huizhou92.com/why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilobytes-55ec5c197d0d?source=rss------technology-5)",
+      "topics": [
+        "Programming",
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://pub.huizhou92.com/why-a-1973-unix-pipe-still-connects-2026-ai-agents-inside-4-kilobytes-55ec5c197d0d?source=rss------technology-5",
+      "createdAt": "2027-01-01T01:51:52Z",
+      "updatedAt": "2027-01-01T01:51:52Z",
+      "author": "Chris Carmack"
+    },
+    {
+      "id": "reading:wired-nurse-advice-about-ai-medical-scribes",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "description": "AI will likely be in the room to record and transcribe your next doctor's appointment; a nurse explains the benefits, risks, and patient rights.",
+      "content": "AI will likely be in the room to record and transcribe your next doctor's appointment; a nurse explains the benefits, risks, and patient rights.\n\n[Read the article](https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "createdAt": "2026-12-31T10:30:00Z",
+      "updatedAt": "2026-12-31T10:30:00Z",
+      "author": "Joshua Winowiecki"
+    },
+    {
+      "id": "reading:inc-91460716",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Basecamp Just Had a Data Breach. I Wish More Companies Would Respond This Way",
+      "description": "Basecamp had a data breach and emailed customers the bad news directly; the response got the hard part right.",
+      "content": "Basecamp had a data breach and emailed customers the bad news directly; the response got the hard part right.\n\n[Read the article](https://www.inc.com/jason-aten/basecamp-just-had-a-data-breach-i-wish-more-companies-would-respond-this-way/91460716)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.inc.com/jason-aten/basecamp-just-had-a-data-breach-i-wish-more-companies-would-respond-this-way/91460716",
+      "createdAt": "2026-12-31T13:29:55Z",
+      "updatedAt": "2026-12-31T13:29:55Z",
+      "author": "Jason Aten"
+    },
+    {
+      "id": "reading:ft-bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "description": "Groq wants the lawsuit over its $20bn Nvidia licensing deal dismissed, arguing the 'acqui-hire' deal was a windfall traditional M&A law does not cover.",
+      "content": "Groq wants the lawsuit over its $20bn Nvidia licensing deal dismissed, arguing the 'acqui-hire' deal was a windfall traditional M&A law does not cover.\n\n[Read the article](https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "createdAt": "2026-12-31T17:32:38Z",
+      "updatedAt": "2026-12-31T17:32:38Z"
+    },
+    {
+      "id": "reading:tomshardware-high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-per",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+      "description": "Samsung, imec and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, which could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.",
+      "content": "Samsung, imec and ASML demonstrate curvilinear interconnects at 18 nm metal pitch with High-NA EUV, which could raise clock speeds of an A10 logic block by 2.5% and simplify interconnect stacks.\n\n[Read the article](https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+      "createdAt": "2026-12-31T17:00:00Z",
+      "updatedAt": "2026-12-31T17:00:00Z",
+      "author": "Anton Shilov"
+    },
+    {
+      "id": "reading:tomshardware-oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-woul",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Oracle’s $43 billion Michigan data center has 12-year tax break halted — Judge orders freeze just two days before it would have taken effect",
+      "description": "Oracle's $43 billion Michigan data center has had its 12-year tax break halted, with a judge ordering a freeze two days before the approval deadline.",
+      "content": "Oracle's $43 billion Michigan data center has had its 12-year tax break halted, with a judge ordering a freeze two days before the approval deadline.\n\n[Read the article](https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "Reading",
+      "url": "https://www.tomshardware.com/tech-industry/data-centers/oracles-usd43-billion-michigan-data-center-has-12-year-tax-break-halted-judge-orders-freeze-just-two-days-before-it-would-have-taken-effect",
+      "createdAt": "2026-12-31T18:10:58Z",
+      "updatedAt": "2026-12-31T18:10:58Z",
+      "author": "Oliver Haslam"
+    },
+    {
+      "id": "tldr:openai-chip-full-vertical",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OpenAI's chip guru considers going 'full vertical'",
+      "description": "OpenAI's Jalapeño chips could cut inference cost and raise margins, but only if they can be powered and networked efficiently; optical connections and high-bandwidth memory are gaining traction in its data center builds.",
+      "content": "OpenAI's Jalapeño chips could cut inference cost and raise margins, but only if they can be powered and networked efficiently; optical connections and high-bandwidth memory are gaining traction in its data center builds.\n\n[Read the article](https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+      "createdAt": "2026-12-31T11:00:41Z",
+      "updatedAt": "2026-12-31T11:00:41Z"
+    },
+    {
+      "id": "tldr:break-or-die",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Break or die",
+      "description": "Language ecosystems are built by a tiny group of dedicated contributors; AI makes contributing easier, so projects must be willing to break and evolve continuously as languages become a commodity.",
+      "content": "Language ecosystems are built by a tiny group of dedicated contributors; AI makes contributing easier, so projects must be willing to break and evolve continuously as languages become a commodity.\n\n[Read the article](https://fzakaria.com/2026/12/30/break-or-die)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://fzakaria.com/2026/12/30/break-or-die",
+      "createdAt": "2026-12-31T11:00:41Z",
+      "updatedAt": "2026-12-31T11:00:41Z"
+    },
+    {
+      "id": "tldr:qwen-image-3-5",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Qwen-Image-3.5 takes 10 reference images",
+      "description": "Alibaba's new image model combines people, products, backgrounds and styles from up to 10 reference images, and can edit an image more than 100 times while keeping untouched areas consistent.",
+      "content": "Alibaba's new image model combines people, products, backgrounds and styles from up to 10 reference images, and can edit an image more than 100 times while keeping untouched areas consistent.\n\n[Read the article](https://www.qwencloud.com/models/qwen-image-3.5)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://www.qwencloud.com/models/qwen-image-3.5",
+      "createdAt": "2026-12-31T14:00:37Z",
+      "updatedAt": "2026-12-31T14:00:37Z"
+    },
+    {
+      "id": "tldr:heuristic-learning-llm-evaluation",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Heuristic learning as LLM evaluation",
+      "description": "Heuristic learning is a loop where a model writes a program, runs it, reads the result and revises it; this post fixes the tasks, loop and budget and changes only the model to rank models by the programs they wrote.",
+      "content": "Heuristic learning is a loop where a model writes a program, runs it, reads the result and revises it; this post fixes the tasks, loop and budget and changes only the model to rank models by the programs they wrote.\n\n[Read the article](https://www.wangxisen.com/blogs/hl-for-llm-eval)",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://www.wangxisen.com/blogs/hl-for-llm-eval",
+      "createdAt": "2026-12-31T14:00:37Z",
+      "updatedAt": "2026-12-31T14:00:37Z"
+    },
+    {
+      "id": "tldr:whats-left-for-robot-learning",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What's left for robot learning?",
+      "description": "As general AI models improve at spatial reasoning, robotics teams can gain an edge from real deployment data; one robot folded 850 napkins in a day at 99.4% success and about 60% of human speed.",
+      "content": "As general AI models improve at spatial reasoning, robotics teams can gain an edge from real deployment data; one robot folded 850 napkins in a day at 99.4% success and about 60% of human speed.\n\n[Read the article](https://itcanthink.substack.com/p/is-robot-learning-over)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://itcanthink.substack.com/p/is-robot-learning-over",
+      "createdAt": "2026-12-31T14:00:37Z",
+      "updatedAt": "2026-12-31T14:00:37Z"
+    },
+    {
+      "id": "tldr:xiaomi-robots-fold-boxes",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Xiaomi's robots fold 3,294 boxes",
+      "description": "Xiaomi reports robots running its XR-2 model folded 3,294 boxes autonomously in a 20-hour factory run, and followed natural-language instructions for more than 200 tasks in unfamiliar settings without extra training.",
+      "content": "Xiaomi reports robots running its XR-2 model folded 3,294 boxes autonomously in a 20-hour factory run, and followed natural-language instructions for more than 200 tasks in unfamiliar settings without extra training.\n\n[Read the article](https://github.com/XiaomiRobotics/Xiaomi-Robotics-2)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "createdAt": "2026-12-31T14:00:37Z",
+      "updatedAt": "2026-12-31T14:00:37Z"
+    },
+    {
+      "id": "tldr:qwen-audio-4-live",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Qwen-Audio-4-Live listens while it speaks",
+      "description": "Alibaba's new voice model lets users interrupt a reply to change a request, using pauses, intonation and context to tell an interruption from a hesitation or acknowledgment.",
+      "content": "Alibaba's new voice model lets users interrupt a reply to change a request, using pauses, intonation and context to tell an interruption from a hesitation or acknowledgment.\n\n[Read the article](https://www.qwencloud.com/models/qwen-audio-4-live)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://www.qwencloud.com/models/qwen-audio-4-live",
+      "createdAt": "2026-12-31T14:00:37Z",
+      "updatedAt": "2026-12-31T14:00:37Z"
+    },
+    {
+      "id": "tldr:llada-drafts-tokens-in-parallel",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Ant's LLaDA drafts tokens in parallel",
+      "description": "LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model; Ant Group reports the open vision-language model ran 3.27 times as fast on general tasks.",
+      "content": "LLaDA3.0-Air-Preview drafts several tokens at once and checks them in a single pass without a separate draft model; Ant Group reports the open vision-language model ran 3.27 times as fast on general tasks.\n\n[Read the article](https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "createdAt": "2026-12-31T14:00:37Z",
+      "updatedAt": "2026-12-31T14:00:37Z"
+    },
+    {
+      "id": "reading:simplifyingai-unsloth-creative-studio",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Unsloth Releases Creative Studio For Local Media",
+      "description": "Unsloth released Creative Studio, an open-source app for making images, audio and video locally on Mac, Windows and Linux, supporting FLUX 3, Qwen-Image, MiniMax-H3 and Kokoro, with custom kernels reporting 2x faster training at 70% less VRAM.",
+      "content": "Unsloth released Creative Studio, an open-source app for making images, audio and video locally on Mac, Windows and Linux, supporting FLUX 3, Qwen-Image, MiniMax-H3 and Kokoro, with custom kernels reporting 2x faster training at 70% less VRAM.\n\n[Read the article](https://github.com/unslothai/unsloth/)",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "Simplifying AI",
+      "url": "https://github.com/unslothai/unsloth/",
+      "createdAt": "2026-12-31T15:12:53Z",
+      "updatedAt": "2026-12-31T15:12:53Z"
+    },
+    {
+      "id": "reading:abakcus-russell-letter-to-frege",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Russell's Paradox: The Letter to Frege That Broke Arithmetic",
+      "description": "In June 1902 a thirty-year-old Bertrand Russell wrote four polite pages to Gottlob Frege; one paragraph in the middle undid twenty years of work on the foundations of arithmetic.",
+      "content": "In June 1902 a thirty-year-old Bertrand Russell wrote four polite pages to Gottlob Frege; one paragraph in the middle undid twenty years of work on the foundations of arithmetic.\n\n[Read the article](https://abakcus.com/articles/russell-letter-to-frege)",
+      "topics": [
+        "Math"
+      ],
+      "source": "Reading",
+      "url": "https://abakcus.com/articles/russell-letter-to-frege",
+      "createdAt": "2026-12-31T12:00:00Z",
+      "updatedAt": "2026-12-31T12:00:00Z",
+      "author": "Ali Kaya"
     }
   ]
 }
