@@ -1,0 +1,106 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.352
+Good enough local
+
+00:00:01.164 --> 00:00:01.918
+AI on a
+
+00:00:01.730 --> 00:00:02.331
+Mac
+
+00:00:02.862 --> 00:00:04.371
+A consultancy tried
+
+00:00:04.183 --> 00:00:05.385
+local inference on
+
+00:00:05.197 --> 00:00:06.505
+twenty four gigabyte
+
+00:00:06.317 --> 00:00:07.461
+Mac desktops
+
+00:00:07.579 --> 00:00:08.711
+downloading a Qwen
+
+00:00:08.522 --> 00:00:09.666
+three point six
+
+00:00:09.478 --> 00:00:10.668
+thirty five billion
+
+00:00:10.480 --> 00:00:11.895
+parameter model and
+
+00:00:11.730 --> 00:00:12.661
+clicking start
+
+00:00:13.198 --> 00:00:14.271
+They saw seventy
+
+00:00:14.082 --> 00:00:15.084
+to eighty tokens
+
+00:00:14.896 --> 00:00:16.063
+per second while
+
+00:00:15.875 --> 00:00:17.042
+using thirteen to
+
+00:00:16.854 --> 00:00:18.268
+fifteen gigabytes of
+
+00:00:18.080 --> 00:00:19.117
+system memory
+
+00:00:19.256 --> 00:00:20.388
+A smaller draft
+
+00:00:20.200 --> 00:00:21.131
+model helps the
+
+00:00:20.943 --> 00:00:22.204
+main model generate
+
+00:00:22.016 --> 00:00:22.794
+faster
+
+00:00:23.318 --> 00:00:24.438
+Their bottom line
+
+00:00:24.544 --> 00:00:25.534
+this is probably
+
+00:00:25.346 --> 00:00:26.254
+the simplest way
+
+00:00:26.066 --> 00:00:26.820
+to get local
+
+00:00:26.632 --> 00:00:27.940
+inference at roughly
+
+00:00:27.752 --> 00:00:29.072
+where frontier models
+
+00:00:28.908 --> 00:00:29.721
+were six to
+
+00:00:29.533 --> 00:00:30.570
+nine months ago
+
+00:00:30.783 --> 00:00:31.560
+with your data
+
+00:00:31.372 --> 00:00:32.068
+staying on the
+
+00:00:31.879 --> 00:00:32.586
+machine
+
+00:00:33.126 --> 00:00:34.140
+Full story on
+
+00:00:33.951 --> 00:00:34.847
+the dashboard

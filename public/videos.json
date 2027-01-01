@@ -2,6 +2,295 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51103500",
+      "feedId": "hn:51103500",
+      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps",
+        "Technology"
+      ],
+      "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f67ea643d6b8f43592e2f6f97728989ff277e3e4/hn-51103500.mp4",
+      "poster": "media/videos/hn-51103500.jpg",
+      "captions": "media/videos/hn-51103500.vtt",
+      "duration": 33.69,
+      "transcript": "An iPhone camera hears a vinyl record A researcher used an iPhone camera and AI to reconstruct sound from a vinyl record. The grooves in a record are a physical picture of the audio waveform. Photographing that surface closely enough lets software read the groove shape back into sound, turning a phone camera into an optical turntable stylus. It is a neat crossover of imaging, machine learning and audio history, and a reminder that analogue media still hides data digital tools can recover. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:06:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51129807",
+      "feedId": "hn:51129807",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "source": "Hacker News",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f80a2592494a4355157ebbf9cfc12e00d16dbead/hn-51129807.mp4",
+      "poster": "media/videos/hn-51129807.jpg",
+      "captions": "media/videos/hn-51129807.vtt",
+      "duration": 36.11,
+      "transcript": "Chromium arrives in F-Droid Chromium, the open source browser Google Chrome is built from, is now in F-Droid. This is an unofficial Android build, not made or endorsed by Google or the Chromium project. F-Droid builds each stable release from source, usually a day or two after Google, signed to match the source tarball. It needs Android ten or newer, and the download is about three hundred fifty three mebibytes. For users who avoid Google services, a current Chromium through F-Droid is a real option. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:05:59Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-wired-nurse-advice-about-ai-medical-scribes",
+      "feedId": "reading:wired-nurse-advice-about-ai-medical-scribes",
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "source": "Reading",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@e5d8c63950feab05c540adb272ae8e14a55577c1/reading-wired-nurse-advice-about-ai-medical-scribes.mp4",
+      "poster": "media/videos/reading-wired-nurse-advice-about-ai-medical-scribes.jpg",
+      "captions": "media/videos/reading-wired-nurse-advice-about-ai-medical-scribes.vtt",
+      "duration": 34.41,
+      "transcript": "An AI scribe joins your doctor visit A nurse explains what patients should know about AI medical scribes: software that listens to your appointment and drafts notes for your medical record. Researchers on five hospital nursing units estimated nurses using the tool for at least sixty percent of charting could recover about twenty one minutes per twelve hour shift. In a study of about one hundred patients, all but two said knowing who could access the recording mattered to their decision. Consent and access are the real questions. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:05:19Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-break-or-die",
+      "feedId": "tldr:break-or-die",
+      "title": "Break or die",
+      "source": "TLDR",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://fzakaria.com/2026/12/30/break-or-die",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@99cf405df3c5d41faa459dd2de523e62cf9e2d01/tldr-break-or-die.mp4",
+      "poster": "media/videos/tldr-break-or-die.jpg",
+      "captions": "media/videos/tldr-break-or-die.vtt",
+      "duration": 39.86,
+      "transcript": "Break or die, programming languages Backwards compatibility is no longer a prized virtue in programming languages, argues this essay: break, or die. Python three took from two thousand eight to twenty twenty to retire Python two. Language ecosystems follow the one percent rule, built by an incredibly small group of dedicated contributors. AI now makes contributing far easier for far more people. Eight days after the Blood language launched, it had over twenty seven thousand stars. Users will be expected to adapt continuously, leveraging AI to keep up. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:04:42Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-openai-chip-full-vertical",
+      "feedId": "tldr:openai-chip-full-vertical",
+      "title": "OpenAI's chip guru considers going 'full vertical'",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@bf49270564d82ebfca06e23a6233760201422a24/tldr-openai-chip-full-vertical.mp4",
+      "poster": "media/videos/tldr-openai-chip-full-vertical.jpg",
+      "captions": "media/videos/tldr-openai-chip-full-vertical.vtt",
+      "duration": 35.83,
+      "transcript": "OpenAI considers going full vertical OpenAI's chip guru is considering going full vertical. Its Jalapeno chips could cut inference costs and raise margins, but only if they can be powered and networked efficiently. A planned Ohio data center for twenty twenty eight reportedly has eight gigawatts, housing Jalapeno accelerators designed with OpenAI's own models. It may soon be impossible to be just a frontier lab, a chip company, or a hyperscaler. The giants of the future might have to be all three, even building fabs. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:04:03Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-abakcus-russell-letter-to-frege",
+      "feedId": "reading:abakcus-russell-letter-to-frege",
+      "title": "Russell's Paradox: The Letter to Frege That Broke Arithmetic",
+      "source": "Reading",
+      "topics": [
+        "Math"
+      ],
+      "url": "https://abakcus.com/articles/russell-letter-to-frege",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@d8c7edbb600084500b1ffeb1c2e50bee7230ede3/reading-abakcus-russell-letter-to-frege.mp4",
+      "poster": "media/videos/reading-abakcus-russell-letter-to-frege.jpg",
+      "captions": "media/videos/reading-abakcus-russell-letter-to-frege.vtt",
+      "duration": 38.32,
+      "transcript": "One paragraph broke arithmetic's foundations In June nineteen zero two, thirty year old Bertrand Russell wrote four polite pages to Gottlob Frege. One paragraph in the middle undid twenty years of work. Russell asked about a predicate that cannot be predicated of itself. Either answer gives the opposite, and Frege's fifth law guaranteed it existed. Frege replied in six days, conceding his law was false. From a contradiction every statement follows, so the most secure derivation of arithmetic ever built proved everything, and therefore nothing. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:03:22Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51131787",
+      "feedId": "hn:51131787",
+      "title": "Performance Prompts",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@12e39166367d27d6cbb5181276187bec81b3be59/hn-51131787.mp4",
+      "poster": "media/videos/hn-51131787.jpg",
+      "captions": "media/videos/hn-51131787.vtt",
+      "duration": 38.87,
+      "transcript": "Performance engineering enters its prompt era Brendan Gregg says performance engineering has entered a third era, focused on AI prompts, skills and agents, after performance maths and then performance tools. His prompts produce numbered lists of fixes, so he can say fix two, three and seven the usual way, and the agent spins up canary and statistical tests before opening pull requests. Colleagues have built a fully automated system running twenty four seven to find regressions and propose fixes. The craft is shifting from running tools to directing agents well. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:02:44Z",
+      "pinned": false
+    },
+    {
+      "id": "video:reading-inc-91460716",
+      "feedId": "reading:inc-91460716",
+      "title": "Basecamp Just Had a Data Breach. I Wish More Companies Would Respond This Way",
+      "source": "Reading",
+      "topics": [
+        "Technology"
+      ],
+      "url": "https://www.inc.com/jason-aten/basecamp-just-had-a-data-breach-i-wish-more-companies-would-respond-this-way/91460716",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@1fc67cfcf5336ad4dce1e2307c56218141640932/reading-inc-91460716.mp4",
+      "poster": "media/videos/reading-inc-91460716.jpg",
+      "captions": "media/videos/reading-inc-91460716.vtt",
+      "duration": 31.53,
+      "transcript": "Basecamp's breach email got it right Basecamp just had a data breach, and this Inc column wishes more companies would respond the same way: it emailed customers sharing the bad news directly. The company got the hard part right, telling people plainly instead of burying the disclosure or waiting for the story to break elsewhere. Breaches are now routine; honesty about them is not. How a company communicates in the first email shapes whether customers stay or leave. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:02:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-llada-drafts-tokens-in-parallel",
+      "feedId": "tldr:llada-drafts-tokens-in-parallel",
+      "title": "Ant's LLaDA drafts tokens in parallel",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@ed504fcedd20189167f9dec9da8efab0fe024118/tldr-llada-drafts-tokens-in-parallel.mp4",
+      "poster": "media/videos/tldr-llada-drafts-tokens-in-parallel.jpg",
+      "captions": "media/videos/tldr-llada-drafts-tokens-in-parallel.vtt",
+      "duration": 35.08,
+      "transcript": "Drafting tokens in parallel, 3.27x faster Ant Group's LLaDA three point zero Air Preview drafts several tokens at once and checks them in a single pass, without a separate draft model. The open vision language model has over one hundred billion parameters, built on a one hundred twenty four billion parameter mixture of experts base. Self speculative decoding delivered three point two seven times end to end speedup on general tasks, and up to four point zero five times on a maths benchmark. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:01:41Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-qwen-audio-4-live",
+      "feedId": "tldr:qwen-audio-4-live",
+      "title": "Qwen-Audio-4-Live listens while it speaks",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.qwencloud.com/models/qwen-audio-4-live",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@8ae9fa4b39af00832d29058051bb91e5144048aa/tldr-qwen-audio-4-live.mp4",
+      "poster": "media/videos/tldr-qwen-audio-4-live.jpg",
+      "captions": "media/videos/tldr-qwen-audio-4-live.vtt",
+      "duration": 34.96,
+      "transcript": "A voice model that listens while speaking Alibaba's Qwen Audio four Live listens while it speaks. Users can interrupt a reply to change a request or add instructions mid sentence. It uses pauses, intonation and conversational context to distinguish a real interruption from a hesitation or a quick acknowledgment. The update also improves speech naturalness, stability and emotional expressiveness, including dialects and singing. Voice assistants that can be interrupted feel far more human. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:01:06Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-xiaomi-robots-fold-boxes",
+      "feedId": "tldr:xiaomi-robots-fold-boxes",
+      "title": "Xiaomi's robots fold 3,294 boxes",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@55602fdd61555a324d921236becd00ea500c47fc/tldr-xiaomi-robots-fold-boxes.mp4",
+      "poster": "media/videos/tldr-xiaomi-robots-fold-boxes.jpg",
+      "captions": "media/videos/tldr-xiaomi-robots-fold-boxes.vtt",
+      "duration": 38.37,
+      "transcript": "Xiaomi robots fold 3,294 boxes Xiaomi reports two robots running its XR two model folded three thousand two hundred ninety four boxes autonomously in a twenty hour factory run. With a single set of weights and no fine tuning, XR two follows open ended language instructions for more than two hundred tasks in novel environments, including tools and deformable objects. At home, it loaded and stored laundry over more than twenty five minutes without human intervention. Generalist robot models are leaving the lab bench. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:00:36Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-whats-left-for-robot-learning",
+      "feedId": "tldr:whats-left-for-robot-learning",
+      "title": "What's left for robot learning?",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://itcanthink.substack.com/p/is-robot-learning-over",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@534d5b2c3f46b3ce7ba0b2f7a9eaada34ecd48ee/tldr-whats-left-for-robot-learning.mp4",
+      "poster": "media/videos/tldr-whats-left-for-robot-learning.jpg",
+      "captions": "media/videos/tldr-whats-left-for-robot-learning.vtt",
+      "duration": 37.27,
+      "transcript": "850 napkins, folded by robot What is left for robot learning, as general AI models get better at spatial reasoning? One robot folded eight hundred fifty napkins in twenty four hours. It succeeded ninety nine point four percent of the time at about sixty percent of human speed, with zero human interventions. Real deployment data is becoming the edge. Robot models are also growing fast, with thirty five and thirty six billion parameter entries. The bottleneck is shifting from model size to real world experience. Full story on the dashboard.",
+      "createdAt": "2027-01-01T03:00:00Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-heuristic-learning-llm-evaluation",
+      "feedId": "tldr:heuristic-learning-llm-evaluation",
+      "title": "Heuristic learning as LLM evaluation",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning",
+        "Programming"
+      ],
+      "url": "https://www.wangxisen.com/blogs/hl-for-llm-eval",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@f14c8079f559d801116531c6844247d85082617c/tldr-heuristic-learning-llm-evaluation.mp4",
+      "poster": "media/videos/tldr-heuristic-learning-llm-evaluation.jpg",
+      "captions": "media/videos/tldr-heuristic-learning-llm-evaluation.vtt",
+      "duration": 36.71,
+      "transcript": "Judge models by programs they write Heuristic learning is a loop where a model writes a program, runs it, reads the result and revises it. This post turns that loop into an evaluation. Fix tasks, loop and budget; change only the model. In Go, one model's program won seventy five percent of five hundred twelve games, against fifteen point six before. Benchmarks of answers are saturating; benchmarks of building things may last longer. The program a model leaves behind is evidence you can inspect. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:59:21Z",
+      "pinned": false
+    },
+    {
+      "id": "video:tldr-qwen-image-3-5",
+      "feedId": "tldr:qwen-image-3-5",
+      "title": "Qwen-Image-3.5 takes 10 reference images",
+      "source": "TLDR",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "url": "https://www.qwencloud.com/models/qwen-image-3.5",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@18c2a213f4db27920db418be7a03a6466ad2f7e4/tldr-qwen-image-3-5.mp4",
+      "poster": "media/videos/tldr-qwen-image-3-5.jpg",
+      "captions": "media/videos/tldr-qwen-image-3-5.vtt",
+      "duration": 36.38,
+      "transcript": "Qwen-Image-3.5 holds 100 edits Alibaba's Qwen Image three point five combines people, products, backgrounds and styles from up to ten reference images in a single request. It is a unified model for image generation and editing, with significantly faster inference and improved visual consistency compared with its predecessor. Alibaba says users can edit an image more than one hundred times while keeping untouched areas consistent. That stability is what makes iterative design work practical. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:58:43Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51132881",
+      "feedId": "hn:51132881",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "source": "Hacker News",
+      "topics": [
+        "AI",
+        "iOS / Mac Apps",
+        "Machine Learning"
+      ],
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@02c131a3a42cee234778f41569c434a9dcd1d8d2/hn-51132881.mp4",
+      "poster": "media/videos/hn-51132881.jpg",
+      "captions": "media/videos/hn-51132881.vtt",
+      "duration": 35.87,
+      "transcript": "Good enough local AI on a Mac A consultancy tried local inference on twenty four gigabyte Mac desktops, downloading a Qwen three point six thirty five billion parameter model and clicking start. They saw seventy to eighty tokens per second while using thirteen to fifteen gigabytes of system memory. A smaller draft model helps the main model generate faster. Their bottom line: this is probably the simplest way to get local inference at roughly where frontier models were six to nine months ago, with your data staying on the machine. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:58:08Z",
+      "pinned": false
+    },
+    {
+      "id": "video:hn-51133629",
+      "feedId": "hn:51133629",
+      "title": "Niri 26.12 Released",
+      "source": "Hacker News",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "url": "https://lwn.net/Articles/1117144/",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@0c7499adb4555755a60b2d33b34374e565b3c5c6/hn-51133629.mp4",
+      "poster": "media/videos/hn-51133629.jpg",
+      "captions": "media/videos/hn-51133629.vtt",
+      "duration": 38.32,
+      "transcript": "Niri 26.12 brings remote access Niri twenty six point twelve is out, a new release of the scrollable tiling Wayland compositor. Windows scroll sideways in a strip instead of shrinking to fit a fixed grid. Notable changes include new keybinding features for creating shortcuts, remote access features, and enhancements for ultra wide monitors, among many other improvements. For Linux desktop tinkerers, niri keeps its distinct model while filling in practical gaps. Ultra wide support matters as those monitors spread across home offices. Full story on the dashboard.",
+      "createdAt": "2027-01-01T02:57:31Z",
+      "pinned": false
+    },
+    {
       "id": "video:hn-51133672",
       "feedId": "hn:51133672",
       "title": "ChatGPT Desktop uploads local code with training and analytics off",

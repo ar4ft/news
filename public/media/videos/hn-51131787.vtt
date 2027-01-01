@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.859
+Performance engineering
+
+00:00:01.694 --> 00:00:02.767
+enters its prompt
+
+00:00:02.579 --> 00:00:03.144
+era
+
+00:00:03.678 --> 00:00:04.939
+Brendan Gregg says
+
+00:00:04.751 --> 00:00:06.201
+performance engineering
+
+00:00:06.013 --> 00:00:06.826
+has entered a
+
+00:00:06.638 --> 00:00:07.569
+third era
+
+00:00:07.770 --> 00:00:08.972
+focused on AI
+
+00:00:08.784 --> 00:00:09.491
+prompts
+
+00:00:09.574 --> 00:00:10.824
+skills and agents
+
+00:00:10.978 --> 00:00:12.439
+after performance maths
+
+00:00:12.275 --> 00:00:13.536
+and then performance
+
+00:00:13.348 --> 00:00:13.996
+tools
+
+00:00:14.518 --> 00:00:15.602
+His prompts produce
+
+00:00:15.414 --> 00:00:16.322
+numbered lists of
+
+00:00:16.134 --> 00:00:16.793
+fixes
+
+00:00:16.853 --> 00:00:17.595
+so he can
+
+00:00:17.407 --> 00:00:18.444
+say fix two
+
+00:00:18.622 --> 00:00:19.860
+three and seven
+
+00:00:19.671 --> 00:00:20.567
+the usual way
+
+00:00:20.603 --> 00:00:21.416
+and the agent
+
+00:00:21.228 --> 00:00:22.430
+spins up canary
+
+00:00:22.242 --> 00:00:23.704
+and statistical tests
+
+00:00:23.527 --> 00:00:24.624
+before opening pull
+
+00:00:24.435 --> 00:00:25.237
+requests
+
+00:00:25.766 --> 00:00:26.909
+Colleagues have built
+
+00:00:26.757 --> 00:00:27.900
+a fully automated
+
+00:00:27.712 --> 00:00:28.973
+system running twenty
+
+00:00:28.785 --> 00:00:29.869
+four seven to
+
+00:00:29.681 --> 00:00:31.037
+find regressions and
+
+00:00:30.860 --> 00:00:32.016
+propose fixes
+
+00:00:32.155 --> 00:00:33.027
+The craft is
+
+00:00:32.839 --> 00:00:33.982
+shifting from running
+
+00:00:33.794 --> 00:00:34.925
+tools to directing
+
+00:00:34.737 --> 00:00:35.609
+agents well
+
+00:00:36.126 --> 00:00:37.140
+Full story on
+
+00:00:36.951 --> 00:00:37.847
+the dashboard

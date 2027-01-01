@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.543
+Niri 26.12 brings
+
+00:00:02.355 --> 00:00:03.392
+remote access
+
+00:00:03.918 --> 00:00:05.120
+Niri twenty six
+
+00:00:04.932 --> 00:00:05.946
+point twelve is
+
+00:00:05.758 --> 00:00:06.252
+out
+
+00:00:06.371 --> 00:00:07.326
+a new release
+
+00:00:07.137 --> 00:00:08.127
+of the scrollable
+
+00:00:07.939 --> 00:00:09.637
+tiling Wayland compositor
+
+00:00:09.776 --> 00:00:11.285
+Windows scroll sideways
+
+00:00:11.097 --> 00:00:11.839
+in a strip
+
+00:00:11.698 --> 00:00:12.794
+instead of shrinking
+
+00:00:12.606 --> 00:00:13.266
+to fit a
+
+00:00:13.078 --> 00:00:13.997
+fixed grid
+
+00:00:14.518 --> 00:00:16.121
+Notable changes include
+
+00:00:15.933 --> 00:00:17.312
+new keybinding features
+
+00:00:17.124 --> 00:00:18.539
+for creating shortcuts
+
+00:00:18.622 --> 00:00:20.154
+remote access features
+
+00:00:20.096 --> 00:00:21.334
+and enhancements for
+
+00:00:21.157 --> 00:00:22.430
+ultra wide monitors
+
+00:00:22.584 --> 00:00:23.586
+among many other
+
+00:00:23.398 --> 00:00:24.305
+improvements
+
+00:00:24.830 --> 00:00:26.080
+For Linux desktop
+
+00:00:25.891 --> 00:00:26.634
+tinkerers
+
+00:00:26.858 --> 00:00:27.896
+niri keeps its
+
+00:00:27.707 --> 00:00:29.075
+distinct model while
+
+00:00:28.887 --> 00:00:30.148
+filling in practical
+
+00:00:29.960 --> 00:00:30.655
+gaps
+
+00:00:30.794 --> 00:00:32.055
+Ultra wide support
+
+00:00:31.867 --> 00:00:32.975
+matters as those
+
+00:00:32.787 --> 00:00:34.155
+monitors spread across
+
+00:00:33.966 --> 00:00:35.039
+home offices
+
+00:00:35.574 --> 00:00:36.588
+Full story on
+
+00:00:36.399 --> 00:00:37.295
+the dashboard
