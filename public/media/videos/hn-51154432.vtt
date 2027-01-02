@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.036
+Dependent types introduced
+
+00:00:01.848 --> 00:00:02.590
+through Lean
+
+00:00:03.126 --> 00:00:04.482
+This post introduces
+
+00:00:04.293 --> 00:00:05.496
+dependent types using
+
+00:00:05.308 --> 00:00:06.074
+Lean 4
+
+00:00:06.275 --> 00:00:07.135
+where types can
+
+00:00:06.947 --> 00:00:08.067
+depend on values
+
+00:00:07.878 --> 00:00:08.892
+known at compile
+
+00:00:08.704 --> 00:00:09.293
+time
+
+00:00:09.814 --> 00:00:10.733
+A vector with
+
+00:00:10.545 --> 00:00:11.665
+compile-time known
+
+00:00:11.477 --> 00:00:12.703
+size three lets
+
+00:00:12.514 --> 00:00:13.446
+the proof that
+
+00:00:13.257 --> 00:00:14.578
+three equals three
+
+00:00:14.389 --> 00:00:15.356
+be closed by
+
+00:00:15.168 --> 00:00:16.571
+simple reflexivity
+
+00:00:17.102 --> 00:00:18.175
+Zipping vectors of
+
+00:00:17.986 --> 00:00:19.201
+different sizes is
+
+00:00:19.012 --> 00:00:20.344
+rejected at compile
+
+00:00:20.156 --> 00:00:20.698
+time
+
+00:00:20.911 --> 00:00:22.314
+and indexed accesses
+
+00:00:22.126 --> 00:00:23.010
+can be proven
+
+00:00:22.821 --> 00:00:24.236
+correct before running
+
+00:00:24.375 --> 00:00:25.118
+It stood out
+
+00:00:24.929 --> 00:00:26.226
+among today's candidates
+
+00:00:26.050 --> 00:00:26.745
+because it is
+
+00:00:26.557 --> 00:00:27.417
+concrete
+
+00:00:27.488 --> 00:00:28.879
+current and directly
+
+00:00:28.691 --> 00:00:29.787
+useful for people
+
+00:00:29.599 --> 00:00:30.707
+following this space
+
+00:00:30.519 --> 00:00:31.261
+closely
+
+00:00:31.782 --> 00:00:32.796
+Full story on
+
+00:00:32.607 --> 00:00:33.503
+the dashboard

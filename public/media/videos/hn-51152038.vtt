@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.706
+Speech detection in
+
+00:00:01.529 --> 00:00:02.555
+eighteen kilobytes
+
+00:00:02.366 --> 00:00:03.026
+of C
+
+00:00:03.558 --> 00:00:04.607
+Code-vad is a
+
+00:00:04.419 --> 00:00:05.208
+pure-code
+
+00:00:05.327 --> 00:00:06.859
+fully inspectable streaming
+
+00:00:06.671 --> 00:00:08.086
+voice activity detector
+
+00:00:07.898 --> 00:00:09.336
+for sixteen kilohertz
+
+00:00:09.148 --> 00:00:10.562
+conversational audio
+
+00:00:11.086 --> 00:00:12.583
+It claims state-of-the-art
+
+00:00:12.395 --> 00:00:13.751
+competitive accuracy
+
+00:00:13.574 --> 00:00:14.423
+at under one
+
+00:00:14.235 --> 00:00:15.142
+percent of the
+
+00:00:14.954 --> 00:00:15.909
+weight size of
+
+00:00:15.720 --> 00:00:17.147
+Silero version five
+
+00:00:17.678 --> 00:00:18.704
+Because the code
+
+00:00:18.515 --> 00:00:19.364
+is readable
+
+00:00:19.447 --> 00:00:20.449
+the paper also
+
+00:00:20.261 --> 00:00:20.968
+uses it to
+
+00:00:20.779 --> 00:00:22.100
+explain how streaming
+
+00:00:21.912 --> 00:00:23.350
+voice detection actually
+
+00:00:23.162 --> 00:00:23.857
+works
+
+00:00:23.996 --> 00:00:24.738
+It stood out
+
+00:00:24.550 --> 00:00:25.847
+among today's candidates
+
+00:00:25.670 --> 00:00:26.366
+because it is
+
+00:00:26.178 --> 00:00:27.038
+concrete
+
+00:00:27.109 --> 00:00:28.500
+current and directly
+
+00:00:28.312 --> 00:00:29.408
+useful for people
+
+00:00:29.220 --> 00:00:30.328
+following this space
+
+00:00:30.140 --> 00:00:30.882
+closely
+
+00:00:31.422 --> 00:00:32.436
+Full story on
+
+00:00:32.247 --> 00:00:33.143
+the dashboard

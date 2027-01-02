@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.706
+Wi-Fi drivers can
+
+00:00:01.517 --> 00:00:02.743
+run in userspace
+
+00:00:03.270 --> 00:00:04.508
+Kernel drivers are
+
+00:00:04.320 --> 00:00:05.298
+supposed to run
+
+00:00:05.110 --> 00:00:06.218
+inside the kernel
+
+00:00:06.407 --> 00:00:07.255
+but this talk
+
+00:00:07.067 --> 00:00:08.081
+lifts a real
+
+00:00:07.893 --> 00:00:09.343
+Linux Wi-Fi driver
+
+00:00:09.154 --> 00:00:10.180
+into an ordinary
+
+00:00:09.992 --> 00:00:10.793
+process
+
+00:00:11.326 --> 00:00:12.316
+Exsul is a
+
+00:00:12.128 --> 00:00:13.672
+userspace runtime that
+
+00:00:13.484 --> 00:00:14.946
+loads and executes
+
+00:00:14.769 --> 00:00:16.208
+Linux kernel drivers
+
+00:00:16.031 --> 00:00:17.139
+by re-implementing
+
+00:00:16.951 --> 00:00:18.106
+the kernel services
+
+00:00:17.918 --> 00:00:18.943
+they depend on
+
+00:00:19.478 --> 00:00:20.810
+It targets Realtek
+
+00:00:20.622 --> 00:00:22.225
+Wi-Fi 7 chipsets
+
+00:00:22.049 --> 00:00:24.018
+through the rtw89
+
+00:00:23.829 --> 00:00:24.525
+family
+
+00:00:24.737 --> 00:00:26.411
+alongside older Wi-Fi
+
+00:00:26.223 --> 00:00:27.591
+6 and 6E
+
+00:00:27.403 --> 00:00:28.286
+devices
+
+00:00:28.426 --> 00:00:29.168
+It stood out
+
+00:00:28.980 --> 00:00:30.277
+among today's candidates
+
+00:00:30.100 --> 00:00:30.795
+because it is
+
+00:00:30.607 --> 00:00:31.468
+concrete
+
+00:00:31.539 --> 00:00:32.930
+current and directly
+
+00:00:32.742 --> 00:00:33.838
+useful for people
+
+00:00:33.650 --> 00:00:34.758
+following this space
+
+00:00:34.569 --> 00:00:35.312
+closely
+
+00:00:35.838 --> 00:00:36.852
+Full story on
+
+00:00:36.663 --> 00:00:37.559
+the dashboard

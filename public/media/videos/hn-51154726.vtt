@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.543
+Pandas 3.0 fixes
+
+00:00:02.355 --> 00:00:03.817
+its oldest confusion
+
+00:00:04.350 --> 00:00:06.331
+Pandas 3.0 brings
+
+00:00:06.142 --> 00:00:06.649
+some of the
+
+00:00:06.461 --> 00:00:08.005
+most significant changes
+
+00:00:07.817 --> 00:00:08.689
+to the library
+
+00:00:08.501 --> 00:00:09.279
+in years
+
+00:00:09.326 --> 00:00:10.883
+and requires Python
+
+00:00:10.706 --> 00:00:12.793
+3.11 or higher
+
+00:00:13.318 --> 00:00:14.226
+A new pd.
+
+00:00:14.037 --> 00:00:15.075
+col expression
+
+00:00:15.110 --> 00:00:15.912
+lets you reference
+
+00:00:15.724 --> 00:00:16.961
+columns without lambda
+
+00:00:16.773 --> 00:00:17.539
+functions
+
+00:00:17.658 --> 00:00:19.214
+making chained operations
+
+00:00:19.026 --> 00:00:20.075
+cleaner to read
+
+00:00:20.606 --> 00:00:22.091
+Copy-on-write finally
+
+00:00:21.903 --> 00:00:22.905
+settles whether you
+
+00:00:22.717 --> 00:00:23.766
+are modifying a
+
+00:00:23.578 --> 00:00:24.414
+view or a
+
+00:00:24.226 --> 00:00:24.863
+copy
+
+00:00:25.005 --> 00:00:26.042
+ending the famous
+
+00:00:25.854 --> 00:00:27.044
+SettingWithCopyWarning
+
+00:00:26.856 --> 00:00:27.669
+confusion
+
+00:00:27.808 --> 00:00:28.551
+It stood out
+
+00:00:28.363 --> 00:00:29.659
+among today's candidates
+
+00:00:29.483 --> 00:00:30.178
+because it is
+
+00:00:29.990 --> 00:00:30.850
+concrete
+
+00:00:30.922 --> 00:00:32.313
+current and directly
+
+00:00:32.124 --> 00:00:33.221
+useful for people
+
+00:00:33.032 --> 00:00:34.140
+following this space
+
+00:00:33.952 --> 00:00:34.695
+closely
+
+00:00:35.214 --> 00:00:36.228
+Full story on
+
+00:00:36.039 --> 00:00:36.935
+the dashboard
