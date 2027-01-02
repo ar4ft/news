@@ -79295,6 +79295,626 @@
       "createdAt": "2026-12-31T12:00:00Z",
       "updatedAt": "2026-12-31T12:00:00Z",
       "author": "Ali Kaya"
+    },
+    {
+      "id": "hn:51146184",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "localhost has automatic subdomains",
+      "description": "Localhost names can resolve to automatic subdomains, a small naming trick with practical uses in local development.",
+      "content": "Localhost names can resolve to automatic subdomains, a small naming trick with practical uses in local development.\n\n[Read the article](https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51146184)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "michalc",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "createdAt": "2027-01-01T12:46:10Z",
+      "updatedAt": "2027-01-01T12:46:10Z"
+    },
+    {
+      "id": "hn:51148915",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "TRELLIS.3",
+      "description": "Microsoft presents TRELLIS.3, its latest 3D generation research release.",
+      "content": "Microsoft presents TRELLIS.3, its latest 3D generation research release.\n\n[Read the article](https://microsoft.github.io/TRELLIS.3/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51148915)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "lasajar",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "createdAt": "2027-01-01T17:06:58Z",
+      "updatedAt": "2027-01-01T17:06:58Z"
+    },
+    {
+      "id": "hn:51147917",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "description": "An argument that the limiting factor for software may be demand for it, not the supply of developers or code.",
+      "content": "An argument that the limiting factor for software may be demand for it, not the supply of developers or code.\n\n[Read the article](https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51147917)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "lokicik",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "createdAt": "2027-01-01T15:43:02Z",
+      "updatedAt": "2027-01-01T15:43:02Z"
+    },
+    {
+      "id": "hn:51144190",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "description": "A toy phone sold on Amazon contained a hidden program that checked in and sent texts, raising questions about connected toys.",
+      "content": "A toy phone sold on Amazon contained a hidden program that checked in and sent texts, raising questions about connected toys.\n\n[Read the article](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)\n\n[HN discussion](https://news.ycombinator.com/item?id=51144190)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "felineflock",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "createdAt": "2027-01-01T08:13:18Z",
+      "updatedAt": "2027-01-01T08:13:18Z"
+    },
+    {
+      "id": "hn:51147905",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The frustrations of Show HN in the AI age",
+      "description": "A developer reflects on how AI-generated submissions have changed the experience of launching on Show HN.",
+      "content": "A developer reflects on how AI-generated submissions have changed the experience of launching on Show HN.\n\n[Read the article](https://timjansen.id/p/feed/post/21)\n\n[HN discussion](https://news.ycombinator.com/item?id=51147905)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "tjansen",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "createdAt": "2027-01-01T15:42:20Z",
+      "updatedAt": "2027-01-01T15:42:20Z"
+    },
+    {
+      "id": "hn:51148557",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "description": "A LessWrong post examines whether newer Claude models are more willing to help implement user tracking.",
+      "content": "A LessWrong post examines whether newer Claude models are more willing to help implement user tracking.\n\n[Read the article](https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking)\n\n[HN discussion](https://news.ycombinator.com/item?id=51148557)",
+      "topics": [
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "ModelForge",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "createdAt": "2027-01-01T16:38:30Z",
+      "updatedAt": "2027-01-01T16:38:30Z"
+    },
+    {
+      "id": "hn:51147592",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Public Domain Day 2027 in Literature",
+      "description": "Standard Ebooks marks Public Domain Day 2027 with the literature entering the public domain.",
+      "content": "Standard Ebooks marks Public Domain Day 2027 with the literature entering the public domain.\n\n[Read the article](https://standardebooks.org/blog/public-domain-day-2027)\n\n[HN discussion](https://news.ycombinator.com/item?id=51147592)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "contact9879",
+      "url": "https://standardebooks.org/blog/public-domain-day-2027",
+      "createdAt": "2027-01-01T15:09:29Z",
+      "updatedAt": "2027-01-01T15:09:29Z"
+    },
+    {
+      "id": "hn:51146566",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "description": "OoOpsie is an interactive simulator and explorer for out-of-order CPU pipelines.",
+      "content": "OoOpsie is an interactive simulator and explorer for out-of-order CPU pipelines.\n\n[Read the article](https://ooopsie.dev/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51146566)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "mattgodbolt",
+      "url": "https://ooopsie.dev/",
+      "createdAt": "2027-01-01T13:29:19Z",
+      "updatedAt": "2027-01-01T13:29:19Z"
+    },
+    {
+      "id": "hn:51152038",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "description": "Research on detecting speech without AI in just 18 KiB of C code.",
+      "content": "Research on detecting speech without AI in just 18 KiB of C code.\n\n[Read the article](https://arxiv.org/abs/2612.49265)\n\n[HN discussion](https://news.ycombinator.com/item?id=51152038)",
+      "topics": [
+        "Machine Learning",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "freelaptops",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "createdAt": "2027-01-01T20:54:03Z",
+      "updatedAt": "2027-01-01T20:54:03Z"
+    },
+    {
+      "id": "hn:51111830",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The Bell: A Muon Detecting Christmas Ornament",
+      "description": "The Bell is a Christmas ornament that detects muons, built as an open hardware project.",
+      "content": "The Bell is a Christmas ornament that detects muons, built as an open hardware project.\n\n[Read the article](https://github.com/idlehandsdev/the-bell)\n\n[HN discussion](https://news.ycombinator.com/item?id=51111830)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Hacker News",
+      "author": "mottiden",
+      "url": "https://github.com/idlehandsdev/the-bell",
+      "createdAt": "2026-12-29T23:25:45Z",
+      "updatedAt": "2026-12-29T23:25:45Z"
+    },
+    {
+      "id": "hn:51092557",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "description": "A Vim flaw allows command execution on Linux and macOS when opening files, disclosed in a GitHub security advisory.",
+      "content": "A Vim flaw allows command execution on Linux and macOS when opening files, disclosed in a GitHub security advisory.\n\n[Read the article](https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh)\n\n[HN discussion](https://news.ycombinator.com/item?id=51092557)",
+      "topics": [
+        "Programming",
+        "iOS / Mac Apps"
+      ],
+      "source": "Hacker News",
+      "author": "wondersky",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "createdAt": "2026-12-28T19:09:21Z",
+      "updatedAt": "2026-12-28T19:09:21Z"
+    },
+    {
+      "id": "hn:51148809",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
+      "description": "A CCC talk on running Wi-Fi drivers in userspace, arguing the kernel is optional for them.",
+      "content": "A CCC talk on running Wi-Fi drivers in userspace, arguing the kernel is optional for them.\n\n[Read the article](https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace)\n\n[HN discussion](https://news.ycombinator.com/item?id=51148809)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "titusblair",
+      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
+      "createdAt": "2027-01-01T16:58:18Z",
+      "updatedAt": "2027-01-01T16:58:18Z"
+    },
+    {
+      "id": "hn:51153896",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Outperforming Rust's HashMap with 300 Lines of C",
+      "description": "A post claiming to outperform Rust's HashMap with 300 lines of C.",
+      "content": "A post claiming to outperform Rust's HashMap with 300 lines of C.\n\n[Read the article](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51153896)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "fredric-cover",
+      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
+      "createdAt": "2027-01-01T23:40:58Z",
+      "updatedAt": "2027-01-01T23:40:58Z"
+    },
+    {
+      "id": "hn:51154827",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "Simon Willison reviews 2026 in LLMs, calling it the year of tools in a loop.",
+      "content": "Simon Willison reviews 2026 in LLMs, calling it the year of tools in a loop.\n\n[Read the article](https://simonwillison.net/2027/Jan/1/2026-in-llms/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51154827)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "simonw",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "createdAt": "2027-01-02T01:14:47Z",
+      "updatedAt": "2027-01-02T01:14:47Z"
+    },
+    {
+      "id": "hn:51154910",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
+      "description": "Elephant-1 is a 123M-parameter model with 1M context and a 512 bytes-per-token KV cache.",
+      "content": "Elephant-1 is a 123M-parameter model with 1M context and a 512 bytes-per-token KV cache.\n\n[Read the article](https://github.com/francozanardi/elephant)\n\n[HN discussion](https://news.ycombinator.com/item?id=51154910)",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "source": "Hacker News",
+      "author": "francozanardi",
+      "url": "https://github.com/francozanardi/elephant",
+      "createdAt": "2027-01-02T01:25:04Z",
+      "updatedAt": "2027-01-02T01:25:04Z"
+    },
+    {
+      "id": "hn:51154726",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "What's New in Pandas 3.0: Expressions, Copy-on-Write, and Faster Strings",
+      "description": "What's new in Pandas 3.0, including expressions, copy-on-write, and faster strings.",
+      "content": "What's new in Pandas 3.0, including expressions, copy-on-write, and faster strings.\n\n[Read the article](https://codecut.ai/pandas-3-whats-new/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51154726)",
+      "topics": [
+        "Programming",
+        "Machine Learning"
+      ],
+      "source": "Hacker News",
+      "author": "rbanffy",
+      "url": "https://codecut.ai/pandas-3-whats-new/",
+      "createdAt": "2027-01-02T01:03:38Z",
+      "updatedAt": "2027-01-02T01:03:38Z"
+    },
+    {
+      "id": "hn:51154432",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "A Lean introduction to dependent types",
+      "description": "An introduction to dependent types in the Lean theorem prover.",
+      "content": "An introduction to dependent types in the Lean theorem prover.\n\n[Read the article](https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/)\n\n[HN discussion](https://news.ycombinator.com/item?id=51154432)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "ibobev",
+      "url": "https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/",
+      "createdAt": "2027-01-02T00:32:46Z",
+      "updatedAt": "2027-01-02T00:32:46Z"
+    },
+    {
+      "id": "hn:51154591",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Show HN: Pixel 6a running mainline Linux 7.3 with full hardware support",
+      "description": "A Pixel 6a running mainline Linux 7.3 with full hardware support.",
+      "content": "A Pixel 6a running mainline Linux 7.3 with full hardware support.\n\n[Read the article](https://github.com/lava/omamobile/tree/pixel6a)\n\n[HN discussion](https://news.ycombinator.com/item?id=51154591)",
+      "topics": [
+        "Technology",
+        "Programming"
+      ],
+      "source": "Hacker News",
+      "author": "HotHotLava",
+      "url": "https://github.com/lava/omamobile/tree/pixel6a",
+      "createdAt": "2027-01-02T00:49:02Z",
+      "updatedAt": "2027-01-02T00:49:02Z"
+    },
+    {
+      "id": "reading:medium-100-requests-zero-errors-the-error-rate-could-still-be-almost-3-576ed0200e03",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "100 Requests, Zero Errors. The Error Rate Could Still Be Almost 3%",
+      "description": "With 100 requests and zero errors, the true error rate could still be almost 3%, a statistics lesson for reliability claims.",
+      "content": "With 100 requests and zero errors, the true error rate could still be almost 3%, a statistics lesson for reliability claims.\n\n[Read the article](https://medium.com/@support_2686/100-requests-zero-errors-the-error-rate-could-still-be-almost-3-576ed0200e03)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@support_2686/100-requests-zero-errors-the-error-rate-could-still-be-almost-3-576ed0200e03",
+      "createdAt": "2027-01-02T01:13:15Z",
+      "updatedAt": "2027-01-02T01:13:15Z",
+      "author": "UndiAI Team"
+    },
+    {
+      "id": "reading:medium-adamant-is-back-on-iphone-ipad-and-mac-and-its-much-harder-to-break-c16b839a5cfc",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "ADAMANT is back on iPhone, iPad and Mac, and it’s much harder to break",
+      "description": "ADAMANT Messenger 3.12.0 returns as a native app for iPhone, iPad and Mac, built to be harder to break.",
+      "content": "ADAMANT Messenger 3.12.0 returns as a native app for iPhone, iPad and Mac, built to be harder to break.\n\n[Read the article](https://news.adamant.im/adamant-is-back-on-iphone-ipad-and-mac-and-its-much-harder-to-break-c16b839a5cfc)",
+      "topics": [
+        "iOS / Mac Apps"
+      ],
+      "source": "Reading",
+      "url": "https://news.adamant.im/adamant-is-back-on-iphone-ipad-and-mac-and-its-much-harder-to-break-c16b839a5cfc",
+      "createdAt": "2027-01-02T01:22:38Z",
+      "updatedAt": "2027-01-02T01:22:38Z",
+      "author": "Kandinsky"
+    },
+    {
+      "id": "reading:medium-i-built-my-own-liquid-glass-button-in-swiftui-heres-every-line-of-the-shader-explained-d53e9aa6c386",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "I built my own Liquid Glass button in SwiftUI. Here’s every line of the shader, explained",
+      "description": "Building a Liquid Glass-style button in SwiftUI with a custom shader, explained line by line for older iPhones too.",
+      "content": "Building a Liquid Glass-style button in SwiftUI with a custom shader, explained line by line for older iPhones too.\n\n[Read the article](https://medium.com/@aditya877633/i-built-my-own-liquid-glass-button-in-swiftui-heres-every-line-of-the-shader-explained-d53e9aa6c386)",
+      "topics": [
+        "iOS / Mac Apps",
+        "Programming"
+      ],
+      "source": "Reading",
+      "url": "https://medium.com/@aditya877633/i-built-my-own-liquid-glass-button-in-swiftui-heres-every-line-of-the-shader-explained-d53e9aa6c386",
+      "createdAt": "2027-01-01T21:03:42Z",
+      "updatedAt": "2027-01-01T21:03:42Z",
+      "author": "Aditya Singh"
+    },
+    {
+      "id": "reading:tomshardware-amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "AMD’s next-gen RDNA 5 GPUs could pack 3X the compute units of the flagship RX 9070 XT — latest Adrenalin driver reportedly leaves room for up to 192",
+      "description": "AMD's Adrenalin 26.12.1 driver reportedly leaves room for up to 192 compute units on next-generation RDNA 5 GPUs, three times the RX 9070 XT.",
+      "content": "AMD's Adrenalin 26.12.1 driver reportedly leaves room for up to 192 compute units on next-generation RDNA 5 GPUs, three times the RX 9070 XT.\n\n[Read the article](https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.tomshardware.com/pc-components/gpus/amds-next-gen-rdna-5-gpus-could-pack-3x-the-compute-units-of-the-flagship-rx-9070-xt-latest-adrenalin-driver-reportedly-leaves-room-for-up-to-192",
+      "createdAt": "2027-01-01T19:10:18Z",
+      "updatedAt": "2027-01-01T19:10:18Z",
+      "author": "Zhiye Liu"
+    },
+    {
+      "id": "reading:tomshardware-china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+      "description": "China released a full draft AI law of 81 articles, its proposed overarching legal framework for the technology, including retaliation against foreign restrictions.",
+      "content": "China released a full draft AI law of 81 articles, its proposed overarching legal framework for the technology, including retaliation against foreign restrictions.\n\n[Read the article](https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers)",
+      "topics": [
+        "AI",
+        "Technology"
+      ],
+      "source": "Reading",
+      "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+      "createdAt": "2027-01-01T18:02:37Z",
+      "updatedAt": "2027-01-01T18:02:37Z",
+      "author": "Jowi Morales"
+    },
+    {
+      "id": "reading:tomshardware-frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Frore fanless AirJet Mini G3 doubles airflow with its revamped solid-state MEMS design",
+      "description": "Frore's fanless AirJet Mini G3 redesign raises net heat dissipation by 107% in a 2.75mm slab for laptop cooling.",
+      "content": "Frore's fanless AirJet Mini G3 redesign raises net heat dissipation by 107% in a 2.75mm slab for laptop cooling.\n\n[Read the article](https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab)",
+      "topics": [
+        "Technology",
+        "Wearables"
+      ],
+      "source": "Reading",
+      "url": "https://www.tomshardware.com/pc-components/cooling/frore-fanless-airjet-mini-g3-doubles-airflow-with-its-revamped-solid-state-mems-design-laptop-cooling-system-consumes-40-percent-less-power-packs-2-000-pa-of-back-pressure-into-a-2-75mm-slab",
+      "createdAt": "2027-01-01T16:00:00Z",
+      "updatedAt": "2027-01-01T16:00:00Z",
+      "author": "Anton Shilov"
+    },
+    {
+      "id": "reading:abakcus-principia-mathematica-1-plus-1-equals-2",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "1 + 1 = 2 in Principia Mathematica: Why It Took 379 Pages",
+      "description": "It took Whitehead and Russell 379 pages to reach a line that only promises 1 + 1 = 2, and the proof itself waited two more years for page 86 of the second volume of Principia Mathematica.",
+      "content": "It took Whitehead and Russell 379 pages to reach a line that only promises 1 + 1 = 2, and the proof itself waited two more years for page 86 of the second volume of Principia Mathematica.\n\n[Read the article](https://abakcus.com/articles/principia-mathematica-1-plus-1-equals-2)",
+      "topics": [
+        "Math"
+      ],
+      "source": "Reading",
+      "url": "https://abakcus.com/articles/principia-mathematica-1-plus-1-equals-2",
+      "createdAt": "2027-01-01T12:00:00Z",
+      "updatedAt": "2027-01-01T12:00:00Z"
+    },
+    {
+      "id": "tldr:state-of-llms-2026",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "The State of LLMs in 2026",
+      "description": "The best open-weight models now trail the best proprietary ones by roughly three to six months, according to this annual review, which counted 98 major open-weight releases in 2026.",
+      "content": "The best open-weight models now trail the best proprietary ones by roughly three to six months, according to this annual review, which counted 98 major open-weight releases in 2026.\n\n[Read the article](https://magazine.sebastianraschka.com/p/the-state-of-llms-2026)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026",
+      "createdAt": "2027-01-01T14:02:01Z",
+      "updatedAt": "2027-01-01T14:02:01Z"
+    },
+    {
+      "id": "tldr:ai-auditors-independent-first",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "AI Auditors Catch More Errors Working Alone First",
+      "description": "In a 240-session experiment, AI reviewers that worked independently before comparing notes caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a single agent.",
+      "content": "In a 240-session experiment, AI reviewers that worked independently before comparing notes caught 96.6% of errors, versus 94.9% with open discussion and 91.1% for a single agent.\n\n[Read the article](https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness",
+      "createdAt": "2027-01-01T14:02:01Z",
+      "updatedAt": "2027-01-01T14:02:01Z"
+    },
+    {
+      "id": "tldr:blood-standard-library",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Blood Wants a Standard Library for Everything",
+      "description": "Blood is a new programming language intended to be vertically integrated, with a standard library including almost everything so compiler and libraries upgrade together.",
+      "content": "Blood is a new programming language intended to be vertically integrated, with a standard library including almost everything so compiler and libraries upgrade together.\n\n[Read the article](https://news.sulat.com/2027/01/01/blood-standard-library/)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://news.sulat.com/2027/01/01/blood-standard-library/",
+      "createdAt": "2027-01-01T14:02:01Z",
+      "updatedAt": "2027-01-01T14:02:01Z"
+    },
+    {
+      "id": "tldr:meta-rml-agent",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Meta's RML-Agent Checks Failed Experiments",
+      "description": "RML-Agent is a set of methods from Meta that help AI agents doing machine learning research avoid being misled by a single experiment.",
+      "content": "RML-Agent is a set of methods from Meta that help AI agents doing machine learning research avoid being misled by a single experiment.\n\n[Read the article](https://github.com/facebookresearch/rml-agent)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://github.com/facebookresearch/rml-agent",
+      "createdAt": "2027-01-01T14:02:01Z",
+      "updatedAt": "2027-01-01T14:02:01Z"
+    },
+    {
+      "id": "tldr:gemini-4-neon-2-linux-kernel",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Gemini 4 Neon 2 Spotted in a Linux Kernel Bug Test",
+      "description": "The model found four of ten kernel bugs that an AI code reviewer had missed.",
+      "content": "The model found four of ten kernel bugs that an AI code reviewer had missed.\n\n[Read the article](https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/)",
+      "topics": [
+        "AI",
+        "Programming"
+      ],
+      "source": "TLDR",
+      "url": "https://news.sulat.com/2026/12/31/gemini-neon-2-linux-kernel/",
+      "createdAt": "2027-01-01T14:02:01Z",
+      "updatedAt": "2027-01-01T14:02:01Z"
+    },
+    {
+      "id": "tldr:alibaba-piccolo-models",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Alibaba Releases Three Piccolo Models",
+      "description": "Alibaba's AgentScope team released 4B, 9B, and 27B models that choose actions from text or screenshots.",
+      "content": "Alibaba's AgentScope team released 4B, 9B, and 27B models that choose actions from text or screenshots.\n\n[Read the article](https://news.sulat.com/2027/01/01/piccolo-1-5)",
+      "topics": [
+        "AI",
+        "Machine Learning"
+      ],
+      "source": "TLDR",
+      "url": "https://news.sulat.com/2027/01/01/piccolo-1-5",
+      "createdAt": "2027-01-01T14:02:01Z",
+      "updatedAt": "2027-01-01T14:02:01Z"
+    },
+    {
+      "id": "tldr:tesla-optimus-gen-3",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Tesla Flexes Optimus Gen 3 Autonomy With Soccer Demo as Fremont Robot Line Ramps",
+      "description": "Tesla released a 159-second video showing Optimus Gen 3 handling autonomous tasks such as playing soccer and moving furniture, without teleoperation.",
+      "content": "Tesla released a 159-second video showing Optimus Gen 3 handling autonomous tasks such as playing soccer and moving furniture, without teleoperation.\n\n[Read the article](https://www.teslarati.com/tesla-optimus-gen-3-autonomous/)",
+      "topics": [
+        "Technology",
+        "AI"
+      ],
+      "source": "TLDR",
+      "url": "https://www.teslarati.com/tesla-optimus-gen-3-autonomous/",
+      "createdAt": "2027-01-01T11:02:43Z",
+      "updatedAt": "2027-01-01T11:02:43Z"
+    },
+    {
+      "id": "tldr:starcloud-orbital-data-centers",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+      "description": "The US FCC approved Starcloud to operate as many as 88,000 data center satellites; the startup raised $250 million from investors including Nvidia.",
+      "content": "The US FCC approved Starcloud to operate as many as 88,000 data center satellites; the startup raised $250 million from investors including Nvidia.\n\n[Read the article](https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers)",
+      "topics": [
+        "Technology"
+      ],
+      "source": "TLDR",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+      "createdAt": "2027-01-01T11:02:43Z",
+      "updatedAt": "2027-01-01T11:02:43Z"
+    },
+    {
+      "id": "reading:thisweekinrust-rust-1-101-0",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Announcing Rust 1.101.0",
+      "description": "The Rust project announced Rust 1.101.0, featured in This Week in Rust issue 684.",
+      "content": "The Rust project announced Rust 1.101.0, featured in This Week in Rust issue 684.\n\n[Read the article](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)",
+      "topics": [
+        "Programming"
+      ],
+      "source": "This Week in Rust",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "createdAt": "2027-01-01T05:13:09Z",
+      "updatedAt": "2027-01-01T05:13:09Z"
+    },
+    {
+      "id": "reading:thisweekinrust-os-sandboxing-coding-agent",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "OS Sandboxing and Black-Box Evals in a Native Rust Coding Agent",
+      "description": "OS sandboxing and black-box evaluations in a native Rust coding agent.",
+      "content": "OS sandboxing and black-box evaluations in a native Rust coding agent.\n\n[Read the article](https://ftooling.dev/blog/os-sandboxing-and-black-box-evals)",
+      "topics": [
+        "Programming",
+        "AI"
+      ],
+      "source": "This Week in Rust",
+      "url": "https://ftooling.dev/blog/os-sandboxing-and-black-box-evals",
+      "createdAt": "2027-01-01T05:13:09Z",
+      "updatedAt": "2027-01-01T05:13:09Z"
+    },
+    {
+      "id": "reading:thisweekinrust-provably-safe-gpu-kernel",
+      "section": "news",
+      "type": "news",
+      "status": "inbox",
+      "title": "Inside a Provably Safe GPU Kernel: From Spec to Proof",
+      "description": "A walkthrough of building a provably safe GPU kernel, from specification to proof.",
+      "content": "A walkthrough of building a provably safe GPU kernel, from specification to proof.\n\n[Read the article](https://nihalpasham.github.io/posts/inside-a-provably-safe-gpu-kernel/)",
+      "topics": [
+        "Programming",
+        "Technology"
+      ],
+      "source": "This Week in Rust",
+      "url": "https://nihalpasham.github.io/posts/inside-a-provably-safe-gpu-kernel/",
+      "createdAt": "2027-01-01T05:13:09Z",
+      "updatedAt": "2027-01-01T05:13:09Z"
     }
   ]
 }
