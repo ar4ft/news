@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:02.366
+Rust 1.101 is
+
+00:00:02.178 --> 00:00:02.708
+here
+
+00:00:03.246 --> 00:00:04.425
+The Rust project
+
+00:00:04.260 --> 00:00:07.208
+announced Rust 1.101.0
+
+00:00:07.468 --> 00:00:08.399
+featured as the
+
+00:00:08.211 --> 00:00:09.330
+official update in
+
+00:00:09.142 --> 00:00:09.908
+This Week in
+
+00:00:09.720 --> 00:00:11.606
+Rust issue 684
+
+00:00:12.142 --> 00:00:13.450
+The release continues
+
+00:00:13.262 --> 00:00:14.748
+Rust's steady six-week
+
+00:00:14.559 --> 00:00:15.726
+cadence of language
+
+00:00:15.692 --> 00:00:17.106
+and tooling improvements
+
+00:00:16.918 --> 00:00:18.545
+for reliable efficient
+
+00:00:18.357 --> 00:00:19.158
+software
+
+00:00:19.694 --> 00:00:20.743
+The issue also
+
+00:00:20.555 --> 00:00:21.639
+collects community
+
+00:00:21.451 --> 00:00:22.182
+posts
+
+00:00:22.288 --> 00:00:23.844
+walkthroughs and research
+
+00:00:23.656 --> 00:00:24.587
+from across the
+
+00:00:24.399 --> 00:00:25.696
+Rust ecosystem
+
+00:00:25.835 --> 00:00:26.577
+It stood out
+
+00:00:26.389 --> 00:00:27.686
+among today's candidates
+
+00:00:27.510 --> 00:00:28.205
+because it is
+
+00:00:28.017 --> 00:00:28.877
+concrete
+
+00:00:28.948 --> 00:00:30.339
+current and directly
+
+00:00:30.151 --> 00:00:31.247
+useful for people
+
+00:00:31.059 --> 00:00:32.167
+following this space
+
+00:00:31.979 --> 00:00:32.721
+closely
+
+00:00:33.246 --> 00:00:34.260
+Full story on
+
+00:00:34.071 --> 00:00:34.967
+the dashboard

@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:01.505
+A coding agent
+
+00:00:01.317 --> 00:00:02.307
+that cannot read
+
+00:00:02.119 --> 00:00:03.545
+your SSH keys
+
+00:00:04.086 --> 00:00:05.159
+On your computer
+
+00:00:05.348 --> 00:00:07.187
+outside SSH and
+
+00:00:07.034 --> 00:00:08.461
+WSL sessions
+
+00:00:08.673 --> 00:00:09.498
+a command your
+
+00:00:09.310 --> 00:00:10.560
+coding agent runs
+
+00:00:10.371 --> 00:00:11.432
+cannot open your
+
+00:00:11.244 --> 00:00:12.423
+SSH keys
+
+00:00:12.958 --> 00:00:13.995
+The fcode agent
+
+00:00:13.807 --> 00:00:15.340
+runs commands inside
+
+00:00:15.163 --> 00:00:16.283
+an operating system
+
+00:00:16.095 --> 00:00:16.884
+sandbox
+
+00:00:17.015 --> 00:00:17.840
+with the same
+
+00:00:17.651 --> 00:00:18.748
+fence on Linux
+
+00:00:18.783 --> 00:00:20.458
+macOS and Windows
+
+00:00:20.990 --> 00:00:22.287
+Each command starts
+
+00:00:22.099 --> 00:00:22.923
+through a small
+
+00:00:22.735 --> 00:00:23.773
+helper that sets
+
+00:00:23.584 --> 00:00:24.692
+the limits first
+
+00:00:24.716 --> 00:00:26.001
+before cargo or
+
+00:00:25.825 --> 00:00:26.768
+git ever run
+
+00:00:26.907 --> 00:00:27.649
+It stood out
+
+00:00:27.461 --> 00:00:28.758
+among today's candidates
+
+00:00:28.581 --> 00:00:29.277
+because it is
+
+00:00:29.089 --> 00:00:29.949
+concrete
+
+00:00:30.020 --> 00:00:31.411
+current and directly
+
+00:00:31.223 --> 00:00:32.319
+useful for people
+
+00:00:32.131 --> 00:00:33.239
+following this space
+
+00:00:33.051 --> 00:00:33.793
+closely
+
+00:00:34.326 --> 00:00:35.340
+Full story on
+
+00:00:35.151 --> 00:00:36.047
+the dashboard
