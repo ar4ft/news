@@ -1,0 +1,21 @@
+{
+  "hook": "ADAMANT returns to iPhone, iPad and Mac",
+  "hookText": "ADAMANT returns to iPhone, iPad and Mac",
+  "beats": [
+    {
+      "say": "ADAMANT Messenger 3.12.0 is back as a native app for Apple devices, covering iPhone, iPad and Mac.",
+      "visual": 0,
+      "stat": "3.12.0",
+      "statLabel": "ADAMANT Messenger version"
+    },
+    {
+      "say": "The release is pitched as an app that expects trouble and stays calm, and much harder to break than before.",
+      "visual": 0
+    },
+    {
+      "say": "For Apple users who want a native messenger rather than a web wrapper, this is the version to look at. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

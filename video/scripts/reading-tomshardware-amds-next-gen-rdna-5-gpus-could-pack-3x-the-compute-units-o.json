@@ -1,0 +1,21 @@
+{
+  "hook": "RDNA 5 could triple AMD's compute units",
+  "hookText": "RDNA 5 could triple AMD's compute units",
+  "beats": [
+    {
+      "say": "AMD's Adrenalin 26.12.1 driver reportedly leaves room for twelve shader engines on RDNA 5, twice the RDNA 4 limit.",
+      "visual": 0,
+      "stat": "192",
+      "statLabel": "possible compute units"
+    },
+    {
+      "say": "Under the current layout, that works out to 192 compute units, three times the flagship RX 9070 XT.",
+      "visual": 1
+    },
+    {
+      "say": "On paper that could reach RTX 5090 territory, but the report stresses this is an estimate from driver clues. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

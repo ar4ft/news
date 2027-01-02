@@ -1,0 +1,21 @@
+{
+  "hook": "An unreleased model hunted kernel bugs",
+  "hookText": "An unreleased model hunted kernel bugs",
+  "beats": [
+    {
+      "say": "An unreleased Google model, Gemini 4 Neon 2, has been used to look for bugs in the Linux kernel.",
+      "visual": 0,
+      "stat": "4 of 10",
+      "statLabel": "kernel bugs found"
+    },
+    {
+      "say": "It found four of ten kernel bugs that an AI code reviewer had missed in the test.",
+      "visual": 1
+    },
+    {
+      "say": "The pilot was small and outside the usual review system, so false-positive rate, latency and cost remain unmeasured. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

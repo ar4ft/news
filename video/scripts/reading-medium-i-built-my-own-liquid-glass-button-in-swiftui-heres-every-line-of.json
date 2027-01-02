@@ -1,0 +1,19 @@
+{
+  "hook": "Rebuilding Liquid Glass in SwiftUI by hand",
+  "hookText": "Rebuilding Liquid Glass in SwiftUI by hand",
+  "beats": [
+    {
+      "say": "Apple's Liquid Glass only works on iOS 26 and above, so the author built a similar button for older phones too.",
+      "visual": 0
+    },
+    {
+      "say": "The post explains every line of the custom shader behind the effect, rather than treating it as a black box.",
+      "visual": 0
+    },
+    {
+      "say": "It is a practical SwiftUI walkthrough for anyone curious how glassy refraction can be faked convincingly. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

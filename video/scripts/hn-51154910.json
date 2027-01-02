@@ -1,0 +1,21 @@
+{
+  "hook": "A tiny model with a million-token memory",
+  "hookText": "A tiny model with a million-token memory",
+  "beats": [
+    {
+      "say": "Elephant-1 is a 123.5 million parameter hybrid language model that sustains needle retrieval up to about one million tokens.",
+      "visual": 0,
+      "stat": "512 bytes",
+      "statLabel": "of KV cache per token"
+    },
+    {
+      "say": "One shared global KV head costs just 512 bytes per token, for a total KV cache near 513 mebibytes at full context.",
+      "visual": 1
+    },
+    {
+      "say": "It was pre-trained on eight billion tokens, hundreds of times fewer than comparable small models like SmolLM2. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

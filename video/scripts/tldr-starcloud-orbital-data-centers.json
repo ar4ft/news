@@ -1,0 +1,21 @@
+{
+  "hook": "Data centers could orbit Earth by the thousands",
+  "hookText": "Data centers could orbit Earth by the thousands",
+  "beats": [
+    {
+      "say": "The United States FCC approved Starcloud to operate as many as 88,000 data center satellites in orbit.",
+      "visual": 0,
+      "stat": "88,000",
+      "statLabel": "approved data center satellites"
+    },
+    {
+      "say": "Starcloud raised 250 million dollars from investors including Nvidia, and first used an Nvidia H100 chip in space.",
+      "visual": 0
+    },
+    {
+      "say": "It has booked launches with Rocket Lab and Firefly Aerospace to start putting compute above the atmosphere. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

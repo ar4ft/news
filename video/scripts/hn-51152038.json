@@ -1,0 +1,21 @@
+{
+  "hook": "Speech detection in eighteen kilobytes of C",
+  "hookText": "Speech detection in eighteen kilobytes of C",
+  "beats": [
+    {
+      "say": "Code-vad is a pure-code, fully inspectable streaming voice activity detector for sixteen kilohertz conversational audio.",
+      "visual": 0,
+      "stat": "18 KiB",
+      "statLabel": "of C, no AI model"
+    },
+    {
+      "say": "It claims state-of-the-art competitive accuracy at under one percent of the weight size of Silero version five.",
+      "visual": 0
+    },
+    {
+      "say": "Because the code is readable, the paper also uses it to explain how streaming voice detection actually works. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

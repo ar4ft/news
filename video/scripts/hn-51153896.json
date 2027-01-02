@@ -1,0 +1,21 @@
+{
+  "hook": "Three hundred lines of C beat Rust's HashMap",
+  "hookText": "Three hundred lines of C beat Rust's HashMap",
+  "beats": [
+    {
+      "say": "The author set out to outperform Rust's HashMap with three hundred lines of C, using a faster FNV-1a style hash.",
+      "visual": 0,
+      "stat": "300",
+      "statLabel": "lines of C"
+    },
+    {
+      "say": "Rust's default SipHash is slower on purpose, providing security against attackers who craft hash collisions to slow programs down.",
+      "visual": 1
+    },
+    {
+      "say": "The post digs into collisions and the cost of integer division, which can take fifteen to thirty CPU cycles. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

@@ -1,0 +1,19 @@
+{
+  "hook": "Agents can now compose 3D geometry",
+  "hookText": "Agents can now compose 3D geometry",
+  "beats": [
+    {
+      "say": "Microsoft's TRELLIS.3 is a unified, VAE-free 3D flow-matching model that operates directly on explicit geometry.",
+      "visual": 0
+    },
+    {
+      "say": "An agent inspects the current shape, decides what to change, and invokes the model to generate or modify a selected region.",
+      "visual": 1
+    },
+    {
+      "say": "Each result becomes the starting point for the next operation, so creators and agents can compose 3D workflows freely at inference time. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

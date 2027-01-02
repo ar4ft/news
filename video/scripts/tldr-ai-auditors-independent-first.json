@@ -1,0 +1,21 @@
+{
+  "hook": "AI reviewers catch more errors alone first",
+  "hookText": "AI reviewers catch more errors alone first",
+  "beats": [
+    {
+      "say": "In a 240-session experiment, AI reviewers that worked independently before comparing notes caught 96.6 percent of errors.",
+      "visual": 0,
+      "stat": "96.6%",
+      "statLabel": "of errors caught independently"
+    },
+    {
+      "say": "Open discussion reached 94.9 percent, and a single agent managed 91.1 percent, so independence beat conversation.",
+      "visual": 1
+    },
+    {
+      "say": "The independent council also finished twenty-four percent faster than open chat, a useful pattern for agent review design. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

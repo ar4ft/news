@@ -1,0 +1,21 @@
+{
+  "hook": "Open models trail by a few months",
+  "hookText": "Open models trail by a few months",
+  "beats": [
+    {
+      "say": "The best open-weight models now trail the best proprietary ones by roughly three to six months, according to this annual review.",
+      "visual": 0,
+      "stat": "98",
+      "statLabel": "major open-weight releases in 2026"
+    },
+    {
+      "say": "It counted 98 major open-weight releases in 2026, with December the busiest month of the year.",
+      "visual": 1
+    },
+    {
+      "say": "Efficiency drove most of the year's architecture changes, as open labs squeezed more from smaller, faster models. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

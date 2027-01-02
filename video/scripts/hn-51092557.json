@@ -1,0 +1,19 @@
+{
+  "hook": "Opening a file in Vim could run commands",
+  "hookText": "Opening a file in Vim could run commands",
+  "beats": [
+    {
+      "say": "A Vim flaw lets terminal responses turn into key presses, executing commands from an opened file without any user key press.",
+      "visual": 0
+    },
+    {
+      "say": "It works even with modelinestrict on, through options set in the file itself.",
+      "visual": 0
+    },
+    {
+      "say": "Anyone opening an untrusted text file, even a README or Makefile, could run operating-system commands chosen by its author. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

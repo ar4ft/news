@@ -1,0 +1,19 @@
+{
+  "hook": "A Christmas ornament that detects muons",
+  "hookText": "A Christmas ornament that detects muons",
+  "beats": [
+    {
+      "say": "The Bell is a muon-detecting Christmas ornament built around a six by six millimeter silicon photomultiplier sensor.",
+      "visual": 0
+    },
+    {
+      "say": "A peak-hold circuit stretches each roughly hundred-nanosecond pulse to about twenty microseconds so the ESP32 cannot miss it.",
+      "visual": 1
+    },
+    {
+      "say": "The brain is an ESP32-S3 with native USB-C, on a board thirty by ninety-five millimeters. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

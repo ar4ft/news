@@ -1,0 +1,21 @@
+{
+  "hook": "Optimus Gen 3 played soccer autonomously",
+  "hookText": "Optimus Gen 3 played soccer autonomously",
+  "beats": [
+    {
+      "say": "Tesla released a 159-second video showing Optimus Gen 3 handling autonomous tasks without teleoperation.",
+      "visual": 0,
+      "stat": "159 seconds",
+      "statLabel": "of autonomous robot video"
+    },
+    {
+      "say": "The robot plays soccer, navigates outdoor environments and moves furniture using purely onboard cameras and AI compute.",
+      "visual": 0
+    },
+    {
+      "say": "The demonstration arrives as the Fremont robot line ramps, and the team is recruiting engineers. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

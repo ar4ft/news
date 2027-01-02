@@ -1,0 +1,19 @@
+{
+  "hook": "Show HN feels different in the AI age",
+  "hookText": "Show HN feels different in the AI age",
+  "beats": [
+    {
+      "say": "A developer writes about the frustrations of launching on Show HN now that AI-generated submissions are everywhere.",
+      "visual": 0
+    },
+    {
+      "say": "The post reflects on how that flood changes the experience of sharing a project with the Hacker News community.",
+      "visual": 0
+    },
+    {
+      "say": "It is a first-person account of what discovery and feedback feel like when generated work competes for the same attention. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

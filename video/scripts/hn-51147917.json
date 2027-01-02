@@ -1,0 +1,19 @@
+{
+  "hook": "Software's bottleneck may be demand",
+  "hookText": "Software's bottleneck may be demand",
+  "beats": [
+    {
+      "say": "For decades, the argument was that software suffered a supply bottleneck: make code cheaper and unmet demand would absorb it.",
+      "visual": 0
+    },
+    {
+      "say": "App store data tells another story. As additions accelerated, demand barely moved, and users are not downloading more apps.",
+      "visual": 1
+    },
+    {
+      "say": "Faster code generation will not help if demand is absent, because even powerful language models cannot generate demand out of thin air. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

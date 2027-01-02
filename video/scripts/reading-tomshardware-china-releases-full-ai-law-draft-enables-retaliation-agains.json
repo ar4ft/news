@@ -1,0 +1,21 @@
+{
+  "hook": "China published its full draft AI law",
+  "hookText": "China published its full draft AI law",
+  "beats": [
+    {
+      "say": "Beijing released the full draft of its Artificial Intelligence Law, covering nearly every aspect of AI technology in 81 articles.",
+      "visual": 0,
+      "stat": "81",
+      "statLabel": "articles in the draft law"
+    },
+    {
+      "say": "The guidelines have been in the works for nearly ten years, arriving close to new United States export control legislation.",
+      "visual": 1
+    },
+    {
+      "say": "Article 45 is substantive, enabling retaliation against foreign restrictions and tighter guardrails on large language models. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

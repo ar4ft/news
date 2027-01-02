@@ -1,0 +1,21 @@
+{
+  "hook": "A toy phone hid a texting program",
+  "hookText": "A toy phone hid a texting program",
+  "beats": [
+    {
+      "say": "A toy phone bought on Amazon carried a hidden program built to check in with a server and send texts on command.",
+      "visual": 0,
+      "stat": "800+",
+      "statLabel": "bought in the past month"
+    },
+    {
+      "say": "The program waited until the phone had been switched on for twenty days in total before first trying to check in.",
+      "visual": 1
+    },
+    {
+      "say": "The same program appeared in firmware for five other phones, and the listing showed over eight hundred bought in the past month.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

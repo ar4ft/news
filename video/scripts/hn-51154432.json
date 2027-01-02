@@ -1,0 +1,19 @@
+{
+  "hook": "Dependent types, introduced through Lean",
+  "hookText": "Dependent types, introduced through Lean",
+  "beats": [
+    {
+      "say": "This post introduces dependent types using Lean 4, where types can depend on values known at compile time.",
+      "visual": 0
+    },
+    {
+      "say": "A vector with compile-time known size three lets the proof that three equals three be closed by simple reflexivity.",
+      "visual": 0
+    },
+    {
+      "say": "Zipping vectors of different sizes is rejected at compile time, and indexed accesses can be proven correct before running. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

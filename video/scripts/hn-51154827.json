@@ -1,0 +1,21 @@
+{
+  "hook": "2026 was the year of tools in a loop",
+  "hookText": "2026 was the year of tools in a loop",
+  "beats": [
+    {
+      "say": "Simon Willison calls 2026 the year of tools in a loop, in his fourth annual review of large language models.",
+      "visual": 0,
+      "stat": "95%",
+      "statLabel": "AI-written code, no longer surprising"
+    },
+    {
+      "say": "Software development has transformed almost beyond recognition, and saying ninety-five percent of your code was AI-written no longer surprises.",
+      "visual": 0
+    },
+    {
+      "say": "With hindsight, the November 2025 models, GPT-5.1 and Claude Opus 4.5, were the turning point that made agent loops practical. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

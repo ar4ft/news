@@ -1,0 +1,21 @@
+{
+  "hook": "Alibaba's Piccolo models act from screenshots",
+  "hookText": "Alibaba's Piccolo models act from screenshots",
+  "beats": [
+    {
+      "say": "Alibaba's AgentScope team released three Piccolo models, at 4, 9 and 27 billion parameters, that choose actions from text or screenshots.",
+      "visual": 0,
+      "stat": "27B",
+      "statLabel": "largest Piccolo model"
+    },
+    {
+      "say": "At 27 billion parameters, Piccolo scored 73.25 overall, just ahead of a rival system on 72.62.",
+      "visual": 1
+    },
+    {
+      "say": "The smaller models also passed checks quickly, answering in about eight to eleven seconds per question. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

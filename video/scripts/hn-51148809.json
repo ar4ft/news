@@ -1,0 +1,19 @@
+{
+  "hook": "Wi-Fi drivers can run in userspace",
+  "hookText": "Wi-Fi drivers can run in userspace",
+  "beats": [
+    {
+      "say": "Kernel drivers are supposed to run inside the kernel, but this talk lifts a real Linux Wi-Fi driver into an ordinary process.",
+      "visual": 0
+    },
+    {
+      "say": "Exsul is a userspace runtime that loads and executes Linux kernel drivers by re-implementing the kernel services they depend on.",
+      "visual": 0
+    },
+    {
+      "say": "It targets Realtek Wi-Fi 7 chipsets through the rtw89 family, alongside older Wi-Fi 6 and 6E devices. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

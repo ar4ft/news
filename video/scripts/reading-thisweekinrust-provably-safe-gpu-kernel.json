@@ -1,0 +1,19 @@
+{
+  "hook": "Proving a GPU kernel safe with Lean",
+  "hookText": "Proving a GPU kernel safe with Lean",
+  "beats": [
+    {
+      "say": "This post walks through a single Rust GPU kernel while Lean 4 verifies its safety specification, start to finish.",
+      "visual": 0
+    },
+    {
+      "say": "You write safety rules on the kernel, Lean checks them at compile time, and runtime bounds checks are removed before emitting PTX.",
+      "visual": 0
+    },
+    {
+      "say": "A two-line proof shows an indexed access stays in bounds, though Lean's kernel is about a hundred times slower than C. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

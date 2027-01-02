@@ -1,0 +1,19 @@
+{
+  "hook": "Meta teaches agents to distrust single experiments",
+  "hookText": "Meta teaches agents to distrust single experiments",
+  "beats": [
+    {
+      "say": "Machine learning agents often decide from single experiments, and a single experiment can mislead them badly.",
+      "visual": 0
+    },
+    {
+      "say": "RML-Agent collects methods from Meta that make that evidence more reliable before an agent acts on it.",
+      "visual": 0
+    },
+    {
+      "say": "One method finds the cause of a failed experiment before counting it against an idea, instead of discarding it blindly. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

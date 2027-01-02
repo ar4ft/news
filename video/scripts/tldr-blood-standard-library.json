@@ -1,0 +1,19 @@
+{
+  "hook": "Blood wants a standard library for everything",
+  "hookText": "Blood wants a standard library for everything",
+  "beats": [
+    {
+      "say": "Blood is a new programming language designed to be vertically integrated, with a standard library including almost everything.",
+      "visual": 0
+    },
+    {
+      "say": "Compiler and libraries upgrade together, preventing packages from clashing over external library dependencies.",
+      "visual": 1
+    },
+    {
+      "say": "It still relies on outside projects like Clang and OpenSSL for some of the hardest parts underneath. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

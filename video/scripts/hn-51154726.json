@@ -1,0 +1,19 @@
+{
+  "hook": "Pandas 3.0 fixes its oldest confusion",
+  "hookText": "Pandas 3.0 fixes its oldest confusion",
+  "beats": [
+    {
+      "say": "Pandas 3.0 brings some of the most significant changes to the library in years, and requires Python 3.11 or higher.",
+      "visual": 0
+    },
+    {
+      "say": "A new pd.col expression lets you reference columns without lambda functions, making chained operations cleaner to read.",
+      "visual": 1
+    },
+    {
+      "say": "Copy-on-write finally settles whether you are modifying a view or a copy, ending the famous SettingWithCopyWarning confusion. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

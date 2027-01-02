@@ -1,0 +1,21 @@
+{
+  "hook": "A Pixel 6a running mainline Linux",
+  "hookText": "A Pixel 6a running mainline Linux",
+  "beats": [
+    {
+      "say": "This project adds patches for full Pixel 6a hardware support to Omamobile, Arch Linux ARM with Hyprland on a mainline kernel.",
+      "visual": 0,
+      "stat": "7.3",
+      "statLabel": "mainline Linux kernel"
+    },
+    {
+      "say": "The phone runs mainline Linux 7.3, rather than the vendor kernel Android devices usually depend on.",
+      "visual": 0
+    },
+    {
+      "say": "There is no installer or release for the 6a yet, and the author warns not to flash Pixel 7 Pro images onto it. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

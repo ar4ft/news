@@ -1,0 +1,21 @@
+{
+  "hook": "Localhost already has unlimited subdomains",
+  "hookText": "Localhost already has unlimited subdomains",
+  "beats": [
+    {
+      "say": "Anything dot localhost resolves to 127.0.0.1 automatically, and you can nest subdomains even deeper without editing your hosts file.",
+      "visual": 0,
+      "stat": "127.0.0.1",
+      "statLabel": "every localhost subdomain"
+    },
+    {
+      "say": "That is handy for web apps that need several different domains during development, because each service can get its own name.",
+      "visual": 0
+    },
+    {
+      "say": "Browsers also treat these domains as secure even without HTTPS, so features that demand a secure context simply work locally. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

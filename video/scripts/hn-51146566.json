@@ -1,0 +1,21 @@
+{
+  "hook": "Explore an out-of-order CPU pipeline interactively",
+  "hookText": "Explore an out-of-order CPU pipeline interactively",
+  "beats": [
+    {
+      "say": "OoOpsie is an interactive simulator and explorer for out-of-order processor pipelines, built around a Zen 2 style core.",
+      "visual": 0,
+      "stat": "192",
+      "statLabel": "micro-ops in its queue"
+    },
+    {
+      "say": "Its model repeats longer loops from a queue of 192 micro-ops and can take a well-known jump every cycle.",
+      "visual": 0
+    },
+    {
+      "say": "A CoreMark round takes between 173,000 and 184,000 cycles, close to figures reported for the real design in simulators. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

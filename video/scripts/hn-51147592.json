@@ -1,0 +1,21 @@
+{
+  "hook": "Books from 1931 just entered the public domain",
+  "hookText": "Books from 1931 just entered the public domain",
+  "beats": [
+    {
+      "say": "Public Domain Day falls on January first, when copyright expires on older works in many countries around the world.",
+      "visual": 0,
+      "stat": "1931",
+      "statLabel": "books entering US public domain"
+    },
+    {
+      "say": "On January first, 2027, books published in 1931 enter the public domain in the United States.",
+      "visual": 0
+    },
+    {
+      "say": "Standard Ebooks highlights seventeen of the best books entering the public domain this year, ready to read freely. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

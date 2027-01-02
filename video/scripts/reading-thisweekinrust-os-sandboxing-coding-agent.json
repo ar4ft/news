@@ -1,0 +1,19 @@
+{
+  "hook": "A coding agent that cannot read your SSH keys",
+  "hookText": "A coding agent that cannot read your SSH keys",
+  "beats": [
+    {
+      "say": "On your computer, outside SSH and WSL sessions, a command your coding agent runs cannot open your SSH keys.",
+      "visual": 0
+    },
+    {
+      "say": "The fcode agent runs commands inside an operating system sandbox, with the same fence on Linux, macOS and Windows.",
+      "visual": 1
+    },
+    {
+      "say": "Each command starts through a small helper that sets the limits first, before cargo or git ever run. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

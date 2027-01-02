@@ -1,0 +1,21 @@
+{
+  "hook": "One plus one took two volumes",
+  "hookText": "One plus one took two volumes",
+  "beats": [
+    {
+      "say": "On page 379 of Principia Mathematica, Whitehead and Russell only promised that one plus one would follow, once addition was defined.",
+      "visual": 0,
+      "stat": "379",
+      "statLabel": "pages to the famous promise"
+    },
+    {
+      "say": "Addition was not defined in volume one at all; the actual proof arrived two years later, on page 86 of volume two.",
+      "visual": 1
+    },
+    {
+      "say": "They called the result occasionally useful, after hundreds of pages building zero, one, two and the plus sign from logic. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

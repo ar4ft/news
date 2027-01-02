@@ -1,0 +1,21 @@
+{
+  "hook": "A fanless cooler two point seven five millimeters thick",
+  "hookText": "A fanless cooler two point seven five millimeters thick",
+  "beats": [
+    {
+      "say": "Frore's third-generation AirJet Mini G3 is a solid-state active cooling device that can dissipate ten watts of heat.",
+      "visual": 0,
+      "stat": "10W",
+      "statLabel": "of heat dissipated"
+    },
+    {
+      "say": "It measures 27 by 41.5 by 2.75 millimeters, weighs seven grams, and generates two thousand pascals of back pressure.",
+      "visual": 1
+    },
+    {
+      "say": "The first notebooks using the new coolers will be demonstrated at CES 2027 next week. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 2
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

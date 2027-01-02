@@ -1,0 +1,21 @@
+{
+  "hook": "Zero errors proves less than you think",
+  "hookText": "Zero errors proves less than you think",
+  "beats": [
+    {
+      "say": "One hundred requests with zero errors sounds like proof of reliability, but the true error rate could still be almost three percent.",
+      "visual": 0,
+      "stat": "100",
+      "statLabel": "requests, zero errors"
+    },
+    {
+      "say": "Small samples leave wide uncertainty, so a clean test run cannot rule out failures that simply have not appeared yet.",
+      "visual": 0
+    },
+    {
+      "say": "The piece uses the arithmetic to show why reliability claims need sample sizes, not just spotless results. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}

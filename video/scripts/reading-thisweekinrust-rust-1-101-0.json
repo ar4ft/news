@@ -1,0 +1,21 @@
+{
+  "hook": "Rust 1.101 is here",
+  "hookText": "Rust 1.101 is here",
+  "beats": [
+    {
+      "say": "The Rust project announced Rust 1.101.0, featured as the official update in This Week in Rust issue 684.",
+      "visual": 0,
+      "stat": "1.101.0",
+      "statLabel": "new Rust release"
+    },
+    {
+      "say": "The release continues Rust's steady six-week cadence of language and tooling improvements for reliable, efficient software.",
+      "visual": 0
+    },
+    {
+      "say": "The issue also collects community posts, walkthroughs and research from across the Rust ecosystem. It stood out among today's candidates because it is concrete, current and directly useful for people following this space closely.",
+      "visual": 0
+    }
+  ],
+  "outro": "Full story on the dashboard."
+}
