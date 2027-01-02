@@ -10,7 +10,10 @@ from __future__ import annotations
 import math
 import re
 
-from PIL import Image, ImageDraw
+try:
+    from PIL import Image, ImageDraw
+except ImportError:  # validation must run where Pillow is absent (Pages deploy tests)
+    Image = ImageDraw = None
 
 TEAL = (18, 103, 115)
 ACCENT = (255, 214, 92)
@@ -126,7 +129,7 @@ class ScenePainter:
     def __init__(self, font, wrap):
         self.font, self.wrap = font, wrap
 
-    def draw(self, frame: Image.Image, scene: dict, p: float, k: float):
+    def draw(self, frame, scene: dict, p: float, k: float):
         """p: beat progress 0..1. Animation completes by p≈0.65, then holds."""
         W, H = frame.size
         ap = _ease(min(1.0, p / 0.65))

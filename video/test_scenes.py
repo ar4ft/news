@@ -5,7 +5,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from scenes import ScenePainter, validate_scene  # noqa: E402
-from PIL import Image, ImageFont  # noqa: E402
+try:
+    from PIL import Image, ImageFont
+except ImportError:
+    Image = ImageFont = None
 
 
 def _font(size, weight="ExtraBold", ui=False):
@@ -74,6 +77,7 @@ class ValidateSceneTest(unittest.TestCase):
         self.assertLessEqual(len(scene["text"]), 220)
 
 
+@unittest.skipIf(Image is None, 'Pillow not installed')
 class PaintSceneTest(unittest.TestCase):
     def test_every_scene_type_paints_without_crashing(self):
         painter = ScenePainter(_font, _wrap)
