@@ -153,7 +153,7 @@ def main():
         entry = {"id": f"video:{s}", "feedId": item["id"], "title": item["title"], "source": item.get("source"),
                  "topics": item.get("topics", []), "url": item.get("url"),
                  "src": src, "poster": f"{prefix}{poster.name}", "captions": f"{prefix}{mp4.with_suffix('.vtt').name}",
-                 "duration": info["duration"], "transcript": info["captions"][:1200],
+                 "duration": info["duration"], "transcript": info["captions"][:2000],
                  "createdAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                  "pinned": f"video:{s}" in pinned_before}
         prev = next((v for v in manifest["videos"] if v["id"] == entry["id"]), None)

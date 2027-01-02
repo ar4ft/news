@@ -152,3 +152,45 @@ git add public/videos.json public/media/videos video/scripts && git commit -m "V
 - TTS (edge-tts) has a per-voice timeout (`VIDEO_TTS_TIMEOUT`, default 60 s) and one retry per segment.
 - `make.py` detaches its children from stdin (and `--sync-pins` calls `gh` with `stdin=DEVNULL`), so it is safe inside
   `while read …` loops; `< /dev/null` is still recommended.
+
+## Scene-based storytelling (since 2027-01-01)
+
+Scripts are no longer limited to article images. Each beat may carry an optional
+`scene` object; the renderer (`video/scenes.py`, Pillow) draws an animated diagram
+plate over the image plate in the upper-middle safe area, above the captions.
+Beats without a scene — and beats whose scene data is malformed — render exactly
+as before (image plate + optional `stat` callout). A bad scene never crashes a
+render: `validate_scene` normalizes or rejects it, and painting is wrapped so a
+scene error falls back to the plain plate. Long scripts (180–250 words) should
+distribute narration across **5–8 beats**, one scene per beat, varying types.
+
+```json
+{"say": "…", "visual": 1, "scene": {"type": "chart", "title": "KV cache at 1M tokens",
+  "unit": " GiB", "bars": [{"label": "Elephant-1", "value": 0.5},
+                            {"label": "Llama-3.2-1B", "value": 32}]}}
+```
+
+Scene types (animation completes in the first ~65% of the beat, then holds):
+
+- `image` — plain article-image plate (the default; use it for one beat, not all).
+- `stat` — `{"value": "512 bytes", "label": "KV cache per token"}`; number counts up.
+- `chart` — `{"title"?, "unit"?, "bars": [{"label", "value"}]}` (2–6 bars, values ≥ 0),
+  bars grow in sequence; `points` instead of `bars` is accepted with the same shape.
+- `timeline` — `{"title"?, "events": [{"when", "label"}]}` (2–5 events); line draws
+  in, events reveal top to bottom.
+- `flow` — `{"title"?, "steps": ["…", "…"]}` (2–5 steps); boxes reveal with arrows,
+  for mechanisms and pipelines.
+- `quote` — `{"text", "attribution"?}`; large quote fades/slides in.
+- `type` — `{"lines": ["…"]}` (1–4 short lines); kinetic typography, lines stagger in.
+
+Authoring rules: scene content is narration, so the same fact rules apply — every
+number, date, quote and step must be stated in a fetched source (full article,
+corroborating source, or `story.json`); never invent chart values, timeline dates
+or quote wording. Match the scene to the beat's content (comparison → chart,
+sequence of dates → timeline, mechanism → flow, one striking number → stat,
+a real quote → quote, takeaway → type) and vary types across the video. Keep
+labels short; the validator truncates long strings and rejects out-of-range
+counts. When a beat has a scene, the legacy `stat`/`statLabel` callout is
+suppressed for that beat. Auto scripts (`video/autoscript.py`) emit no scenes
+and keep working unchanged. Scene validation/painting tests: `video/test_scenes.py`
+(run by `npm test`).

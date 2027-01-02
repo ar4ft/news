@@ -7,11 +7,19 @@ narrated vertical video per new news story**. Since 2026-11-20 this runs by itse
 ## What you do
 
 1. **Add the news item** to `public/feed.json` as usual (`section: "news"`), `git pull --rebase`, commit, push.
-2. **Optional, recommended: write a script** `video/scripts/<slug>.json` (`<slug>` = the feed ID with `:` → `-`) in the
-   same or a later push. Rules (`video/README.md`): `hook` ≤ 10 words, exactly **3 beats** (`say`, `visual`, optional
-   `stat` + `statLabel`), **70–90 words**, facts only from the real article/post (never invent), numbers spelled the way
-   they are spoken, `outro`: "Full story on the dashboard." Without a script, Actions writes an extractive one
-   (`video/autoscript.py`, marked `"auto": true`) from the story text; stories with too little usable text get no video.
+2. **Optional, recommended: write a script** `video/scripts/<slug>.json` (`<slug>` = the feed ID with `:` → `-`, truncated
+   to 80 characters) in the same or a later push. Rules (`video/README.md`, `docs/video-news.md` › Scene-based
+   storytelling): `hook` ≤ 10 words; **5–8 beats** for long researched scripts (**180–250 words**, full article +
+   corroborating source when warranted; 70–90 words / 3 beats only as a fallback when the full text is unfetchable);
+   each beat `say`, `visual`, optional `stat` + `statLabel`, and an optional `scene` diagram. Facts only from fetched
+   sources (never invent), numbers spelled the way they are spoken, `outro`: "Full story on the dashboard."
+   **Scenes:** give most beats a `scene` matched to the content and vary the types — `chart`
+   (`bars: [{label, value}]`, 2–6), `timeline` (`events: [{when, label}]`, 2–5), `flow` (`steps: [...]`, 2–5),
+   `stat` (`{value, label}`), `quote` (`{text, attribution?}` — real quote only), `type` (`lines: [...]`, 1–4),
+   `image` (plain article plate; one beat, not all). Every chart value, timeline date, quote and step must be stated
+   in a fetched source. Malformed scenes are ignored safely (image-plate fallback), but author them validly.
+   Without a script, Actions writes an extractive one (`video/autoscript.py`, marked `"auto": true`, no scenes) from
+   the story text; stories with too little usable text get no video.
 3. **That's it.** The push (it touches `public/feed.json` or `video/scripts/**`) starts the **Video News** workflow. It
    fetches each news story from the last 3 days that has no video yet (max 20 per run), writes missing scripts, renders,
    uploads the MP4 to `arafkt/dashboard-videos` (jsDelivr), commits `public/videos.json` + poster + captions + script back

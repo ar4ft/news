@@ -11,6 +11,8 @@ from urllib.parse import urlparse
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
+from scenes import ScenePainter, validate_scene
+
 FONT_DIR = Path(os.environ.get("VIDEO_FONT_DIR", "/usr/share/fonts/truetype/sand-box/google"))
 DISPLAY_FONT = os.environ.get("VIDEO_DISPLAY_FONT", str(FONT_DIR / "Bricolage Grotesque/BricolageGrotesque-VariableFont_opsz,wdth,wght.ttf"))
 UI_FONT = os.environ.get("VIDEO_UI_FONT", str(FONT_DIR / "Inter/Inter-VariableFont_opsz,wght.ttf"))
@@ -269,6 +271,10 @@ def render(story: dict, script: dict, out_mp4: Path, poster: Path, size=720, mus
         v = visuals_src[idx % len(visuals_src)] if visuals_src[0] else None
         return Visual(v["path"] if v else None, W, H, v["kind"] if v else "brand")
     plates = [vis(script.get("hookVisual", 0))] + [vis(b.get("visual", i + 1)) for i, b in enumerate(beats)] + [vis(script.get("outroVisual", 0))]
+    # Optional per-beat scenes (diagrams/stats/timelines/...); malformed scene
+    # data validates to None and the beat keeps its plain image plate.
+    beat_scenes = [validate_scene(b.get("scene")) if isinstance(b, dict) else None for b in beats]
+    painter = ScenePainter(font, wrap)
 
     overlay = gradient_overlay(W, H)
     scrim = Image.new("L", (W, H), 0)
@@ -345,7 +351,14 @@ def render(story: dict, script: dict, out_mp4: Path, poster: Path, size=720, mus
             else:
                 # stat callout
                 beat = beats[si - 1] if si - 1 < len(beats) else None
-                if beat and beat.get("stat"):
+                scene = beat_scenes[si - 1] if si - 1 < len(beat_scenes) else None
+                if scene and scene["type"] != "image":
+                    try:
+                        painter.draw(frame, scene, (t - a) / max(0.1, b - a), k)
+                    except Exception:
+                        pass  # a scene must never crash a batch render
+                    d = ImageDraw.Draw(frame)
+                if beat and beat.get("stat") and not scene:
                     p = min(1, (t - a) / 0.35)
                     sfont = font(int(120 * k), "ExtraBold")
                     stat = beat["stat"]

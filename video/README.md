@@ -72,9 +72,13 @@ only with a track whose licence allows reuse (e.g. CC0), and record its source h
 }
 ```
 
-Rules for script writers: hook ≤ 10 words and lands in the first 2 seconds; 3 beats; 70–90 words total
-(25–40 s); only facts present in `story.json` (article excerpt, post text or feed summary); spell numbers
-the way they should be spoken; `visual` indexes `story.visuals` (0 = og:image, then page screenshots, then inline figures).
+Rules for script writers: hook ≤ 10 words and lands in the first 2 seconds; long researched scripts run
+180–250 words across 5–8 beats (70–90 words / 3 beats only as a fallback); only facts from fetched sources
+(full article, corroborating source, or `story.json`); spell numbers the way they should be spoken;
+`visual` indexes `story.visuals` (0 = og:image, then page screenshots, then inline figures). Each beat may
+carry a `scene` diagram (`chart`/`timeline`/`flow`/`stat`/`quote`/`type`/`image`, drawn by `video/scenes.py`
+over the image plate) — schema and authoring rules in `docs/video-news.md` › Scene-based storytelling.
+Malformed scenes fall back to the image plate; auto scripts emit no scenes.
 
 ## Safety
 
