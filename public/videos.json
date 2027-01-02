@@ -2,6 +2,24 @@
   "version": 1,
   "videos": [
     {
+      "id": "video:hn-51154910",
+      "feedId": "hn:51154910",
+      "title": "Show HN: Elephant-1, a 123M model with 1M context and 512 bytes/token KV cache",
+      "source": "Hacker News",
+      "topics": [
+        "Machine Learning",
+        "AI"
+      ],
+      "url": "https://github.com/francozanardi/elephant",
+      "src": "https://cdn.jsdelivr.net/gh/arafkt/dashboard-videos@884412e63018217ed3ee43ec945eabcb0b354b5f/hn-51154910.mp4",
+      "poster": "media/videos/hn-51154910.jpg",
+      "captions": "media/videos/hn-51154910.vtt",
+      "duration": 103.02,
+      "transcript": "A tiny model with a million-token memory Elephant-1 is a 123.5 million parameter hybrid language model that sustains needle retrieval up to 1,048,576 tokens, despite pre-training on only eight billion tokens. The trick is memory sharing. One single global key-value head serves all three global attention layers, costing just 512 bytes of KV cache per token. Local sliding-window layers handle nearby context. One layer writes the shared KV slot, later global layers read it directly, and logarithmic query scaling above 32 thousand tokens keeps attention from diluting. At a full million tokens its KV cache measures about half a gibibyte, versus 12 for Qwen 3.5, 22.5 for SmolLM2, and 32 for Llama 3.2. Peak VRAM is just 1.65 gigabytes. It trained at most on 64 thousand token context, yet extrapolates to a million. On the RULER needle tests it scores 89.7 percent at 4 thousand tokens and still 88.1 at a million, with perfect single-needle retrieval. The trade-off is general ability. Eight billion pre-training tokens is 250 times fewer than SmolLM2, and its general language average trails, 42.4 percent against 50.1. Still, it runs locally and even in the browser, with open weights and raw evaluation files in the repo. What to watch: independent replication, and whether the shared-head trick transfers to bigger models. Full story on the dashboard.",
+      "createdAt": "2027-01-02T02:56:52Z",
+      "pinned": false
+    },
+    {
       "id": "video:tldr-state-of-llms-2026",
       "feedId": "tldr:state-of-llms-2026",
       "title": "The State of LLMs in 2026",
